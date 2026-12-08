@@ -43,6 +43,7 @@ namespace SettlementThreats
 			if (parent is Settlement st && st.Map != null) { Captives.Free(st, st.Map); }
 			Problem p = Problem;
 			if (p == null) { return; }
+			if (parent is Settlement ps && ps.Map != null) { Rewards.SpawnCaptives(ps, ps.Map); }
 			Building b = Problems.SpawnBuilding(p);
 			if (b != null) { Messages.Message($"The {b.LabelNoCount} of {parent.LabelCap} is here. Destroy it to end the problem.", b, MessageTypeDefOf.NeutralEvent, historical: false); }
 		}

@@ -12,17 +12,36 @@ namespace SettlementThreats
 	// Raid strategy of the cannibal problem: never chosen at random (weight 0 in XML), only forced by Problems.Act.
 	public class RaidStrategyWorker_CannibalKidnap : RaidStrategyWorker
 	{
-		protected override LordJob MakeLordJob(IncidentParms parms, Map map, List<Pawn> pawns, int raidSeed) => new LordJob_CannibalRaid(parms.faction);
+		protected override LordJob MakeLordJob(IncidentParms parms, Map map, List<Pawn> pawns, int raidSeed) => new LordJob_CannibalRaid(parms.faction, map.mapPawns.FreeColonistsSpawnedCount / 2);
 	}
 
 	// Assault that does not give up or flee. Raiders carry off downed colonists one by one while the rest
 	// keep fighting (vanilla LordJob_AssaultColony switches the whole raid to kidnap-and-leave instead).
+	// At most half of the colonists present at arrival are taken (none if only one); then the whole raid leaves.
 	public class LordJob_CannibalRaid : LordJob
 	{
 		private Faction faction;
+		public int maxCaptives;
+		public int taken;
+		public List<Pawn> carried = new List<Pawn>();
 
 		public LordJob_CannibalRaid() { }
-		public LordJob_CannibalRaid(Faction faction) { this.faction = faction; }
+		public LordJob_CannibalRaid(Faction faction, int maxCaptives) { this.faction = faction; this.maxCaptives = maxCaptives; }
+
+		public bool Satisfied => maxCaptives > 0 && taken >= maxCaptives;
+		public int Remaining => maxCaptives - taken - carried.Count;
+
+		// Moves carried victims that reached the kidnapped list into the taken count.
+		public void UpdateTaken()
+		{
+			for (int i = carried.Count - 1; i >= 0; i--)
+			{
+				Pawn v = carried[i];
+				if (v == null || v.Dead) { carried.RemoveAt(i); continue; }
+				if (faction != null && faction.kidnapped.KidnappedPawnsListForReading.Contains(v)) { carried.RemoveAt(i); taken++; continue; }
+				if (v.Spawned && v.ParentHolder is Map && !lord.ownedPawns.Any(p => p.CurJob?.targetA.Thing == v)) { carried.RemoveAt(i); }
+			}
+		}
 
 		public override bool GuiltyOnDowned => true;
 
@@ -36,10 +55,21 @@ namespace SettlementThreats
 			var leave = new Transition(assault, exit);
 			leave.AddTrigger(new Trigger_BecameNonHostileToPlayer());
 			graph.AddTransition(leave);
+			var done = new Transition(assault, exit);
+			done.AddTrigger(new Trigger_TickCondition(() => { UpdateTaken(); return Satisfied; }, 60));
+			done.AddPreAction(new TransitionAction_Message($"The cannibals of {faction?.Name} have taken what they came for and are leaving.", MessageTypeDefOf.NegativeEvent));
+			graph.AddTransition(done);
 			return graph;
 		}
 
-		public override void ExposeData() { Scribe_References.Look(ref faction, "faction"); }
+		public override void ExposeData()
+		{
+			Scribe_References.Look(ref faction, "faction");
+			Scribe_Values.Look(ref maxCaptives, "maxCaptives");
+			Scribe_Values.Look(ref taken, "taken");
+			Scribe_Collections.Look(ref carried, "carried", LookMode.Reference);
+			if (Scribe.mode == LoadSaveMode.PostLoadInit) { carried ??= new List<Pawn>(); carried.RemoveAll(x => x == null); }
+		}
 	}
 
 	public class LordToil_CannibalAssault : LordToil_AssaultColony
@@ -53,9 +83,12 @@ namespace SettlementThreats
 			if (Find.TickManager.TicksGame % KidnapCheckInterval == 0) { AssignKidnappers(); }
 		}
 
-		// Public for tests: gives a Kidnap job to the nearest free raider for every downed colonist not yet taken.
+		// Public for tests: gives a Kidnap job to the nearest free raider for every downed colonist not yet taken,
+		// up to the raid's captive limit.
 		public int AssignKidnappers()
 		{
+			var job0 = lord.LordJob as LordJob_CannibalRaid;
+			job0?.UpdateTaken();
 			int started = 0;
 			var taken = new List<Thing>();
 			foreach (Pawn p in lord.ownedPawns)
@@ -64,6 +97,7 @@ namespace SettlementThreats
 			}
 			foreach (Pawn p in lord.ownedPawns.ToList())
 			{
+				if (job0 != null && job0.Remaining <= 0) { break; }
 				if (!p.Spawned || p.Downed || p.CurJobDef == JobDefOf.Kidnap || p.carryTracker.CarriedThing != null) { continue; }
 				if (!KidnapAIUtility.TryFindGoodKidnapVictim(p, KidnapSearchRadius, out Pawn victim, taken)) { continue; }
 				if (!RCellFinder.TryFindBestExitSpot(p, out IntVec3 exit)) { continue; }
@@ -71,6 +105,7 @@ namespace SettlementThreats
 				job.count = 1;
 				p.jobs.StartJob(job, JobCondition.InterruptForced);
 				taken.Add(victim);
+				job0?.carried.Add(victim);
 				started++;
 				ThreatsComponent.Log($"{p.LabelShort} carries off {victim.LabelShort}");
 			}
@@ -102,7 +137,9 @@ namespace SettlementThreats
 			if (s != null) { return s; }
 			Map home = Candidates.MainHome();
 			IEnumerable<Settlement> own = Find.WorldObjects.Settlements.Where(x => x.Faction == f && !x.Destroyed);
-			return home == null ? own.FirstOrDefault() : own.OrderBy(x => Find.WorldGrid.ApproxDistanceInTiles(x.Tile, home.Tile)).FirstOrDefault();
+			if (home == null) { return own.FirstOrDefault(); }
+			// Distance works only within one planet layer (other layers, e.g. orbit, log tile-out-of-range errors).
+			return own.Where(x => x.Tile.Layer == home.Tile.Layer).OrderBy(x => Find.WorldGrid.ApproxDistanceInTiles(x.Tile, home.Tile)).FirstOrDefault() ?? own.FirstOrDefault();
 		}
 
 		public static void Eat(Captive c)

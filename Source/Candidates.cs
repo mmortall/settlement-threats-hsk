@@ -39,9 +39,14 @@ namespace SettlementThreats
 			return ideo.PreceptsListForReading.Any(p => p.def.defName == "Cannibalism_Preferred" || p.def.defName.StartsWith("Cannibalism_Required"));
 		}
 
-		public static ProblemKind PickKind(Faction f)
+		// The cannibal threat needs a colony big enough to lose up to half of it: at least cannibalMinColonists
+		// free colonists on the map. A smaller colony gets one of the generic problems from a cannibal faction too.
+		public static bool CannibalAllowed(Map home) =>
+			home != null && home.mapPawns.FreeColonistsSpawnedCount >= SettlementThreatsMod.Settings.cannibalMinColonists;
+
+		public static ProblemKind PickKind(Faction f, Map home)
 		{
-			if (IsCannibal(f)) { return ProblemKind.Cannibals; }
+			if (IsCannibal(f) && CannibalAllowed(home)) { return ProblemKind.Cannibals; }
 			return new[] { ProblemKind.Battery, ProblemKind.Beacon, ProblemKind.Lair }.RandomElement();
 		}
 

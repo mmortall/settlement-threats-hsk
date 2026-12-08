@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+	<WorldObjectDef>
+		<defName>ST_CrusadeArmy</defName>
+		<label>crusade</label>
+		<description>An army of several factions marching to burn out a heresy.</description>
+		<worldObjectClass>SettlementThreats.CrusadeArmy</worldObjectClass>
+		<texture>World/WorldObjects/Caravan</texture>
+		<useDynamicDrawer>true</useDynamicDrawer>
+		<expandingIcon>true</expandingIcon>
+		<expandingIconTexture>World/WorldObjects/Expanding/Caravan</expandingIconTexture>
+		<expandingIconPriority>110</expandingIconPriority>
+		<expandMore>true</expandMore>
+	</WorldObjectDef>
+
 	<LetterDef ParentName="CustomChoiceLetterBase">
 		<defName>ST_TributeDemand</defName>
 		<letterClass>SettlementThreats.ChoiceLetter_Tribute</letterClass>

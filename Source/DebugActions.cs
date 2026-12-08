@@ -48,5 +48,17 @@ namespace SettlementThreats
 
 		[DebugAction(Cat, "Found settlement", allowedGameStates = AllowedGameStates.Playing)]
 		private static void Found() => NewSettlements.TryFound(ThreatsComponent.Get.StartCounts);
+
+		[DebugAction(Cat, "Start crusade", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void StartCrusade()
+		{
+			if (Crusades.Start(Candidates.MainHome()) == null) { Messages.Message("No crusade: need enough hostile factions at peace with each other and a world path (see the log with debug log on).", MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Crusade arrives now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void CrusadeNow()
+		{
+			foreach (CrusadeArmy a in Find.WorldObjects.AllWorldObjects.OfType<CrusadeArmy>().ToList()) { a.Arrive(); }
+		}
 	}
 }

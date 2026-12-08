@@ -21,6 +21,7 @@ namespace SettlementThreats
 		public HashSet<Pawn> envoys = new HashSet<Pawn>();
 		public List<Captive> captives = new List<Captive>();
 		public int lastDemandTick = -999999;
+		public int lastCrusadeTick = -999999;
 		private int nextNewSettlementCheck;
 		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
 		public Dictionary<Faction, int> StartCounts => startCounts;
@@ -52,6 +53,10 @@ namespace SettlementThreats
 			{
 				TryStartDemand(null, null);
 			}
+			if (st.crusadesEnabled && CanCrusadeNow(now) && Rand.MTBEventOccurs(st.crusadeMtbDays, GenDate.TicksPerDay, CheckInterval))
+			{
+				Crusades.Start(Candidates.MainHome());
+			}
 			if (st.newSettlementsEnabled && now >= nextNewSettlementCheck)
 			{
 				nextNewSettlementCheck = now + GenDate.TicksPerDay;
@@ -69,6 +74,18 @@ namespace SettlementThreats
 				&& now - lastDemandTick >= st.cooldownDays * GenDate.TicksPerDay;
 		}
 
+		// Late and very rare: after crusadeMinDays and crusadeMinWealth, one at a time, crusadeCooldownDays apart.
+		public bool CanCrusadeNow(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			Map home = Candidates.MainHome();
+			return home != null
+				&& GenDate.DaysPassedSinceSettleFloat >= st.crusadeMinDays
+				&& home.wealthWatcher.WealthTotal >= st.crusadeMinWealth
+				&& now - lastCrusadeTick >= st.crusadeCooldownDays * GenDate.TicksPerDay
+				&& !Find.WorldObjects.AllWorldObjects.Any(o => o is CrusadeArmy);
+		}
+
 		// settlement and kind are for debug actions and tests; null picks them.
 		public bool TryStartDemand(Settlement forced, ProblemKind? forcedKind)
 		{
@@ -81,7 +98,7 @@ namespace SettlementThreats
 				if (near.Count == 0) { Log("no hostile settlement in reach"); return false; }
 				s = near.RandomElement().s;
 			}
-			ProblemKind kind = forcedKind ?? Candidates.PickKind(s.Faction);
+			ProblemKind kind = forcedKind ?? Candidates.PickKind(s.Faction, home);
 			int stay = GenDate.TicksPerDay / 2;
 			Pawn messenger = Messenger.Spawn(s.Faction, home, stay);
 			if (messenger == null) { Log("no entry cell for the messenger"); return false; }
@@ -227,6 +244,7 @@ namespace SettlementThreats
 			Scribe_Collections.Look(ref envoys, "envoys", LookMode.Reference);
 			Scribe_Collections.Look(ref captives, "captives", LookMode.Deep);
 			Scribe_Values.Look(ref lastDemandTick, "lastDemandTick", -999999);
+			Scribe_Values.Look(ref lastCrusadeTick, "lastCrusadeTick", -999999);
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
@@ -251,6 +269,7 @@ namespace SettlementThreats
 		public static ThingDef ST_ProblemBattery;
 		public static ThingDef ST_ProblemBeacon;
 		public static RaidStrategyDef ST_CannibalKidnap;
+		public static WorldObjectDef ST_CrusadeArmy;
 		static DefOfs() { DefOfHelper.EnsureInitializedInCtor(typeof(DefOfs)); }
 	}
 }

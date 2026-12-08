@@ -10,12 +10,19 @@ namespace SettlementThreats
 	{
 		public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
 		{
-			Settlement s = MapHeld?.Parent as Settlement;
+			Map map = MapHeld;
+			IntVec3 pos = PositionHeld;
+			Faction owner = Faction;
+			Settlement s = map?.Parent as Settlement;
 			string label = LabelNoCount;
 			base.Destroy(mode);
 			if (s == null || !(mode == DestroyMode.KillFinalize || mode == DestroyMode.KillFinalizeLeavingsOnly || mode == DestroyMode.Deconstruct)) { return; }
 			Problem p = ThreatsComponent.Get?.ProblemOf(s);
-			if (p != null && Problems.BuildingDef(p.kind) == def) { ThreatsComponent.Get.EndProblem(p, $"its {label} was destroyed"); }
+			if (p != null && Problems.BuildingDef(p.kind) == def)
+			{
+				ThreatsComponent.Get.EndProblem(p, $"its {label} was destroyed");
+				Rewards.Trophy(owner ?? p.faction, pos, map);
+			}
 		}
 
 		public override string GetInspectString()
