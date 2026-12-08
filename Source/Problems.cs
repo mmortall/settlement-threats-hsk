@@ -1,5 +1,6 @@
 using System.Linq;
 using RimWorld;
+using RimWorld.Planet;
 using UnityEngine;
 using Verse;
 
@@ -23,8 +24,39 @@ namespace SettlementThreats
 			_ => "cannibal warband",
 		};
 
+		public static ThingDef BuildingDef(ProblemKind kind) => kind switch
+		{
+			ProblemKind.Battery => DefOfs.ST_ProblemBattery,
+			ProblemKind.Beacon => DefOfs.ST_ProblemBeacon,
+			_ => null,
+		};
+
+		// Puts the problem building on the settlement's map, near the middle of the base, owned by the faction.
+		public static Building SpawnBuilding(Problem p)
+		{
+			Settlement s = p.settlement;
+			ThingDef def = BuildingDef(p.kind);
+			Map map = s?.Map;
+			if (def == null || map == null) { return null; }
+			Building existing = map.listerBuildings.AllBuildingsNonColonistOfDef(def).FirstOrDefault();
+			if (existing != null) { return existing; }
+			foreach (IntVec3 c in GenRadial.RadialCellsAround(map.Center, 40f, true))
+			{
+				CellRect rect = GenAdj.OccupiedRect(c, Rot4.North, def.size);
+				if (!rect.All(x => x.InBounds(map) && x.Standable(map) && x.GetEdifice(map) == null && x.GetFirstPawn(map) == null && x.GetFirstItem(map) == null)) { continue; }
+				var b = (Building)ThingMaker.MakeThing(def);
+				b.SetFaction(s.Faction);
+				GenSpawn.Spawn(b, c, map);
+				ThreatsComponent.Log($"{def.defName} spawned at {c} on {s.LabelCap}");
+				return b;
+			}
+			ThreatsComponent.Log($"no room for {def.defName} on {s.LabelCap}");
+			return null;
+		}
+
 		public static void OnStart(Problem p)
 		{
+			if (p.settlement?.HasMap == true) { SpawnBuilding(p); }
 			if (p.kind == ProblemKind.Beacon && p.map != null && !p.map.gameConditionManager.ConditionIsActive(DefOfs.ST_HostileBeacon))
 			{
 				GameCondition c = GameConditionMaker.MakeConditionPermanent(DefOfs.ST_HostileBeacon);

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef Name="ST_ProblemBuildingBase" ParentName="BuildingBase" Abstract="True">
+		<thingClass>SettlementThreats.Building_ProblemSource</thingClass>
+		<size>(2,2)</size>
+		<passability>PassThroughOnly</passability>
+		<pathCost>50</pathCost>
+		<fillPercent>0.5</fillPercent>
+		<rotatable>false</rotatable>
+		<tickerType>Never</tickerType>
+		<useHitPoints>true</useHitPoints>
+		<altitudeLayer>Building</altitudeLayer>
+		<building>
+			<claimable>false</claimable>
+			<deconstructible>false</deconstructible>
+		</building>
+		<statBases>
+			<Flammability>0</Flammability>
+			<Beauty>-10</Beauty>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="ST_ProblemBuildingBase">
+		<defName>ST_ProblemBattery</defName>
+		<label>siege battery</label>
+		<description>The heavy gun this settlement uses to shell a distant colony. Destroy it to stop the shelling.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/TurretMortar_MenuIcon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2.4,2.4)</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>900</MaxHitPoints>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="ST_ProblemBuildingBase">
+		<defName>ST_ProblemBeacon</defName>
+		<label>hostile psychic beacon</label>
+		<description>A psychic emitter tuned to torment a distant colony. Destroy it to end its effect.</description>
+		<graphicData>
+			<texPath>Things/Building/Special/PsychicEmanator</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<color>(220,90,90)</color>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>600</MaxHitPoints>
+		</statBases>
+	</ThingDef>
+</Defs>

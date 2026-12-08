@@ -37,6 +37,15 @@ namespace SettlementThreats
 			yield return cmd;
 		}
 
+		// The settlement map was just generated (the player arrived): place the battery or beacon.
+		public override void PostMapGenerate()
+		{
+			Problem p = Problem;
+			if (p == null) { return; }
+			Building b = Problems.SpawnBuilding(p);
+			if (b != null) { Messages.Message($"The {b.LabelNoCount} of {parent.LabelCap} is here. Destroy it to end the problem.", b, MessageTypeDefOf.NeutralEvent, historical: false); }
+		}
+
 		public override void PostDestroy()
 		{
 			Problem p = Problem;

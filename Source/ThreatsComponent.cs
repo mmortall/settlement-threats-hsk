@@ -152,7 +152,7 @@ namespace SettlementThreats
 			p.nextActionTick = now + FirstDelay(kind);
 			problems.Add(p);
 			Problems.OnStart(p);
-			Find.LetterStack.ReceiveLetter($"Problem settlement: {s.LabelCap}", $"{s.Faction.Name} took the answer ({why}). {s.LabelCap} is now a problem settlement: {Problems.Describe(kind)}\n\nIt lasts {st.problemDays:F0} days. Destroy the settlement to end it sooner, or pay later from its world map button.", LetterDefOf.ThreatBig, new LookTargets(s));
+			Find.LetterStack.ReceiveLetter($"Problem settlement: {s.LabelCap}", $"{s.Faction.Name} took the answer ({why}). {s.LabelCap} is now a problem settlement: {Problems.Describe(kind)}\n\nIt lasts {st.problemDays:F0} days. {(Problems.BuildingDef(kind) != null ? $"Destroy the settlement or its {Problems.BuildingDef(kind).label} to end it sooner" : "Destroy the settlement to end it sooner")}, or pay later from its world map button.", LetterDefOf.ThreatBig, new LookTargets(s));
 			return p;
 		}
 
@@ -224,6 +224,8 @@ namespace SettlementThreats
 	{
 		public static LetterDef ST_TributeDemand;
 		public static GameConditionDef ST_HostileBeacon;
+		public static ThingDef ST_ProblemBattery;
+		public static ThingDef ST_ProblemBeacon;
 		static DefOfs() { DefOfHelper.EnsureInitializedInCtor(typeof(DefOfs)); }
 	}
 }
