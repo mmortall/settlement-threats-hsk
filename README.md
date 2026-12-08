@@ -1,25 +1,80 @@
 # Settlement Threats (HSK)
 
-Hostile settlements near the colony demand tribute and become a problem when refused; factions found new settlements over time. For Hardcore SK on RimWorld 1.7. Own code, Harmony patches only. Works alone; with Fortified Settlements a problem settlement keeps its bunkers and guards.
+**RimWorld 1.7 (Hardcore-SK)** mod that turns nearby hostile settlements into active mid- and late-game threats, adds rare multi-faction crusades, and lets factions expand by founding new settlements over time.
 
-How it works (numbers are defaults, all in mod settings):
+- **Harmony-only**, no core XML overwrites — safe to add to or remove from an existing save.
+- Works standalone or alongside enemy settlement generation overhauls (such as Realistic Bases / RealisticBasesHSK).
+- Every threshold, interval, and multiplier is configurable in **Mod Settings → Settlement Threats**.
 
-- **When:** not before day 60 since settling, colony wealth at least 150 000, at least 75 days since the last demand, then on average one demand per 20 days. Only one demand or problem at a time.
-- **Who:** a settlement of a hostile humanlike faction within 30 world tiles and at most 3 days of caravan travel on the real path (`CaravanArrivalTimeEstimator`).
-- **Messenger:** a pawn of that faction walks in, stands near the colony for half a day and is not hostile while waiting. A choice letter offers: pay the tribute (colony wealth x 2%, 500–10 000 silver, taken from unfogged silver on the map), refuse, or wait. No answer, a dead messenger or harming the messenger counts as a refusal.
-- **Cannibals:** a faction whose ideology has the Cannibal meme or a cannibalism-preferred/required precept demands a colonist, a slave or a prisoner instead of silver, but only when the colony has at least 6 free colonists (setting); a smaller colony gets one of the other problems from them. The pawn leaves with the messenger (kidnapped).
-- **Problem settlement**, for 30 days or until the settlement is destroyed:
-  - battery: an off-map bombardment on a random colony building every ~3 days; stronger at higher tech levels;
-  - beacon: a permanent map condition and a −8 mood thought on the colony;
-  - lair: a raid of this faction every ~6 days;
-  - cannibals: one hard raid (points x 2.5) with its own AI (`LordJob_CannibalRaid`): it never gives up or flees; any free raider near a downed colonist carries them off the map while the rest keep fighting. It takes at most half the colonists present at arrival (none from a single colonist); once that many are gone, the whole raid leaves.
-- **Captives:** anyone the cannibals take (raid or hand-over) is held at their problem settlement (else their nearest one) and eaten after 5 days (setting): a death letter and the pawn dies. If that settlement's map is generated before then (a caravan arrives), the captives are there, free, near the center.
-- **Problem building:** a battery or beacon problem places a 2x2 building of the settlement's faction (siege battery 900 HP, hostile psychic beacon 600 HP) near the center of the settlement map, when the map is generated or at once if it already exists. Killing it ends the problem; it cannot be claimed or deconstructed. Leaving the map does not end the problem.
-- **On the world map:** a pulsing red badge with the problem's icon (battery, beacon, or an attack icon for lair and cannibals) sits on the settlement's icon at every zoom level (setting "Problem badge on the world map"). The settlement's inspect pane shows the problem and the days left. A button pays later (1.5x the tribute) and ends the problem.
-- **Rewards:** a problem settlement's map gets 3x the loot stockpile (`lootMarketValue` of `SymbolResolver_Settlement`) and 2–3 wounded captives of another faction lying downed near the center: rescue them (goodwill with their faction) or capture them. Killing the battery or beacon drops a trophy next to it: gold and silver (medieval and below), components and silver (industrial), spacer components (spacer), an AI persona core (ultra and above).
-- **Crusade** (late and very rare: not before day 300, wealth at least 300 000, 240 days apart, mean 120 days): a hostile faction declares the colony heretical and leads up to 3 allied hostile factions that are not hostile to it or each other; with no such allies the leader marches alone (setting "crusadeMinFactions", default 1). With Ideology the leader is a faction whose ideoligion shares no meme with yours, preferring clashing memes; without it any hostile faction. The army is a world object that marches from the leader's nearest settlement on the real world path at half caravan speed (at least 3 days), with a letter, an inspect pane (armies, days left) and its position on the world map. Members that make peace or are defeated drop out; without the leader the crusade breaks up. On arrival every member raids at once (points x 3 shared, the leader gets a bigger share; vanilla assault: loot and kill).
-- **New settlements:** once per day, with mean 30 days, a faction founds a settlement 3–10 tiles from one of its own and at least 8 tiles from the player, up to its starting count x 1.5.
+---
 
-Debug actions (dev mode, category "Settlement Threats"): a demand of each kind, act problems now, end all problems, found a settlement, start a crusade, crusade arrives now.
+## Features
 
-Build: `dotnet build Source -c Release` writes `1.7/Assemblies/SettlementThreats.dll` (references the game's `Assembly-CSharp.dll`/`UnityStubs.dll` and HSK's `0Harmony.dll`). Test: `tools/run_mod_tests.ps1 -Suite threats` (see `docs/wiki/features/settlement-threats.md`).
+### 1. Tribute Demands & Messengers
+- Triggered only in mid-game and rarely (defaults: **day 60+**, colony wealth **150,000+**, **75-day** cooldown, **20-day** MTB; at most one active demand or problem at a time).
+- Picks a hostile humanlike settlement within **30 world tiles** and **≤ 3 days** of real caravan travel (`CaravanArrivalTimeEstimator`).
+- A non-hostile messenger arrives and waits near the colony for half a day with a choice letter:
+  - **Pay tribute** (2% of colony wealth, clamped to 500–10,000 silver from unfogged silver on the map),
+  - **Refuse**, or **Wait** (no answer, harming, or killing the messenger counts as refusal).
+- **Cannibal factions** (Ideology Cannibal meme or cannibalism-preferred/required precept) demand a colonist, slave, or prisoner instead of silver when your colony has at least **6 free colonists**; smaller colonies get a standard threat instead.
+
+### 2. Problem Settlements
+Refusing a demand turns the settlement into an active problem for **30 days** (or until neutralized / paid off later at **1.5×** tribute):
+- **Siege Battery:** off-map bombardment on a random colony building every ~3 days (scales with faction tech level). Places an unclaimable 2×2 Siege Battery (900 HP) near the settlement center — destroying it ends the threat.
+- **Psychic Beacon:** permanent map condition and −8 mood penalty on your colony. Places an unclaimable 2×2 Hostile Psychic Beacon (600 HP) near the settlement center — destroying it ends the threat.
+- **Raider Lair:** launches a raid from that faction every ~6 days.
+- **Cannibal Raid:** a single high-intensity raid (**2.5×** points) with custom AI (`LordJob_CannibalRaid`) that never flees; raiders carry downed colonists off the map (capped at half the present colonists) and hold captives at their settlement for **5 days** before eating them. Reaching the settlement before then lets you rescue them.
+
+### 3. World Map Feedback & Rewards
+- Pulsing red problem badge on the world map at all zoom levels (toggleable in settings), plus inspect-pane status, remaining days, and a late-pay button.
+- **3× loot stockpile** on problem settlement maps and **2–3 wounded captives** from another faction near the center (rescue for goodwill or capture).
+- Destroying a Siege Battery or Psychic Beacon drops a tech-scaled trophy nearby (gold/silver, components, spacer components, or an AI persona core at Ultra+).
+
+### 4. Crusades (Late Game)
+- Very rare late-game event (defaults: **day 300+**, wealth **300,000+**, **240-day** cooldown, **120-day** MTB).
+- A hostile faction (preferring clashing Ideology memes when Ideology is active) marches a visible world-map army from its nearest settlement at half caravan speed (minimum 3 days), optionally joined by up to 3 allied hostile factions (`crusadeMinFactions`, default 1).
+- Making peace with or defeating members removes them; defeating the leader breaks up the crusade. On arrival, all remaining members assault together (**3×** shared raid points).
+
+### 5. Faction Expansion
+- Factions periodically found new settlements **3–10 tiles** from an existing base and at least **8 tiles** from the player (default MTB **30 days**, capped at **1.5×** starting settlement count).
+
+---
+
+## Requirements & Installation
+
+- **RimWorld:** 1.7 (tested with Hardcore-SK 1.7 Alpha)
+- **Dependencies:** [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) (load before `Settlement Threats (HSK)`)
+
+### Install
+1. Place the `SettlementThreats` folder into your RimWorld `Mods/` directory (so `Mods/SettlementThreats/About/About.xml` exists) and ensure `1.7/Assemblies/SettlementThreats.dll` is present.
+2. Enable **Settlement Threats (HSK)** in Mod Manager after **Harmony**.
+
+---
+
+## Dev Mode Debug Actions
+
+In Dev Mode under **Settlement Threats**:
+- Trigger a tribute demand of each type (Battery, Beacon, Lair, Cannibals)
+- Act all active problems immediately / End all problems
+- Found a new faction settlement
+- Start a crusade / Make active crusade arrive immediately
+
+---
+
+## Building from Source
+
+Requires .NET SDK (`net10.0` target in [SettlementThreats.csproj](Source/SettlementThreats.csproj)) and local RimWorld 1.7 + Harmony assemblies:
+
+```powershell
+dotnet build Source/SettlementThreats.csproj -c Release
+```
+
+Override paths if your RimWorld or HSK Harmony directories differ from the defaults:
+
+```powershell
+dotnet build Source/SettlementThreats.csproj -c Release `
+  -p:RimWorldDir="C:\Path\To\RimWorld" `
+  -p:HSKHarmonyDir="C:\Path\To\Harmony\Assemblies"
+```
+
+Output is written to `1.7/Assemblies/SettlementThreats.dll`.
