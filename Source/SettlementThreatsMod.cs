@@ -53,7 +53,7 @@ namespace SettlementThreats
 			s.captiveDays = l.Slider(s.captiveDays, 1f, 30f);
 			l.CheckboxLabeled("Problem badge on the world map", ref s.worldIcon);
 			l.CheckboxLabeled("Crusades", ref s.crusadesEnabled);
-			l.Label($"Crusade needs at least {s.crusadeMinFactions} hostile factions at peace with each other");
+			l.Label(s.crusadeMinFactions <= 1 ? "Crusade: allies join when at peace with the leader; the leader may march alone" : $"Crusade needs at least {s.crusadeMinFactions} hostile factions at peace with each other");
 			s.crusadeMinFactions = Mathf.RoundToInt(l.Slider(s.crusadeMinFactions, 1f, 4f));
 			l.Label($"Crusade: not before day {s.crusadeMinDays:F0}, wealth {s.crusadeMinWealth:F0}, {s.crusadeCooldownDays:F0} days apart, mean {s.crusadeMtbDays:F0} days");
 			s.crusadeMinDays = l.Slider(s.crusadeMinDays, 0f, 900f);
@@ -98,7 +98,7 @@ namespace SettlementThreats
 		public float captiveDays = 5f;
 		public int cannibalMinColonists = 6;
 		public bool crusadesEnabled = true;
-		public int crusadeMinFactions = 2;
+		public int crusadeMinFactions = 1;
 		public float crusadeMinDays = 300f;
 		public float crusadeMinWealth = 300000f;
 		public float crusadeCooldownDays = 240f;
@@ -133,7 +133,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref captiveDays, "captiveDays", 5f);
 			Scribe_Values.Look(ref cannibalMinColonists, "cannibalMinColonists", 6);
 			Scribe_Values.Look(ref crusadesEnabled, "crusadesEnabled", true);
-			Scribe_Values.Look(ref crusadeMinFactions, "crusadeMinFactions", 2);
+			Scribe_Values.Look(ref crusadeMinFactions, "crusadeMinFactions", 1);
 			Scribe_Values.Look(ref crusadeMinDays, "crusadeMinDays", 300f);
 			Scribe_Values.Look(ref crusadeMinWealth, "crusadeMinWealth", 300000f);
 			Scribe_Values.Look(ref crusadeCooldownDays, "crusadeCooldownDays", 240f);
