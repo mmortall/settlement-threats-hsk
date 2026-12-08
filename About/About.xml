@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Settlement Threats (HSK)</name>
+	<author>rim_modding</author>
+	<packageId>rimmodding.settlementthreats</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>rimmodding.fortifiedsettlements</li>
+	</loadAfter>
+	<description>Hostile faction settlements near your colony can become problems. A messenger demands tribute; refuse, and the settlement shells your colony, raises a psychic beacon, sends raids more often, or (cannibal factions) comes to take your people. Defeat the settlement, or pay later, to end it. Factions also found new settlements over time. Mid game only and rare; all numbers are in mod settings.</description>
+</ModMetaData>

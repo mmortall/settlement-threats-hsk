@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>ST_TributeDemand</defName>
+		<letterClass>SettlementThreats.ChoiceLetter_Tribute</letterClass>
+		<color>(196, 60, 60)</color>
+		<flashColor>(255, 80, 80)</flashColor>
+		<flashInterval>90</flashInterval>
+		<bounce>true</bounce>
+		<arriveSound>LetterArrive_BadUrgent</arriveSound>
+	</LetterDef>
+
+	<GameConditionDef>
+		<defName>ST_HostileBeacon</defName>
+		<conditionClass>GameCondition</conditionClass>
+		<label>hostile psychic beacon</label>
+		<description>A psychic emitter at a nearby hostile settlement weighs on everyone here. It stops when the settlement stops being a problem.</description>
+		<letterText>A hostile psychic emitter has started.</letterText>
+		<letterDef>NegativeEvent</letterDef>
+		<canBePermanent>true</canBePermanent>
+	</GameConditionDef>
+
+	<ThoughtDef>
+		<defName>ST_HostileBeacon</defName>
+		<workerClass>ThoughtWorker_GameCondition</workerClass>
+		<gameCondition>ST_HostileBeacon</gameCondition>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<label>hostile psychic beacon</label>
+				<description>Something out there keeps pressing on my mind. I can't shake it.</description>
+				<baseMoodEffect>-8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

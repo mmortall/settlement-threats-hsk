@@ -1,0 +1,229 @@
+using System.Collections.Generic;
+using System.Linq;
+using RimWorld;
+using RimWorld.Planet;
+using UnityEngine;
+using Verse;
+
+namespace SettlementThreats
+{
+	public class ThreatsComponent : GameComponent
+	{
+		private const int CheckInterval = 2500;
+		private static readonly HashSet<Pawn> NoEnvoys = new HashSet<Pawn>();
+		private static ThreatsComponent instance;
+
+		public static ThreatsComponent Get => instance;
+		public static HashSet<Pawn> Envoys => instance?.envoys ?? NoEnvoys;
+
+		public PendingDemand pending;
+		public List<Problem> problems = new List<Problem>();
+		public HashSet<Pawn> envoys = new HashSet<Pawn>();
+		public int lastDemandTick = -999999;
+		private int nextNewSettlementCheck;
+		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
+		public Dictionary<Faction, int> StartCounts => startCounts;
+		private List<Faction> tmpFactions;
+		private List<int> tmpCounts;
+
+		public ThreatsComponent(Game game) { instance = this; }
+
+		public bool IsProblem(Settlement s) => problems.Any(p => p.settlement == s);
+		public Problem ProblemOf(Settlement s) => problems.FirstOrDefault(p => p.settlement == s);
+
+		public override void GameComponentTick()
+		{
+			int now = Find.TickManager.TicksGame;
+			if (now % CheckInterval != 0) { return; }
+			Settings st = SettlementThreatsMod.Settings;
+
+			if (pending != null)
+			{
+				if (pending.messenger == null || pending.messenger.Dead || pending.messenger.Destroyed) { Refuse("the messenger died"); }
+				else if (now > pending.deadlineTick) { Refuse("no answer"); }
+			}
+			envoys.RemoveWhere(p => p == null || p.Destroyed || p.Dead || !p.Spawned);
+
+			foreach (Problem p in problems.ToList()) { TickProblem(p, now); }
+
+			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now) && Rand.MTBEventOccurs(st.mtbDays, GenDate.TicksPerDay, CheckInterval))
+			{
+				TryStartDemand(null, null);
+			}
+			if (st.newSettlementsEnabled && now >= nextNewSettlementCheck)
+			{
+				nextNewSettlementCheck = now + GenDate.TicksPerDay;
+				if (Rand.MTBEventOccurs(st.newSettlementDays, GenDate.TicksPerDay, GenDate.TicksPerDay)) { NewSettlements.TryFound(startCounts); }
+			}
+		}
+
+		public bool CanDemandNow(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			Map home = Candidates.MainHome();
+			return home != null
+				&& GenDate.DaysPassedSinceSettleFloat >= st.minDaysPassed
+				&& home.wealthWatcher.WealthTotal >= st.minWealth
+				&& now - lastDemandTick >= st.cooldownDays * GenDate.TicksPerDay;
+		}
+
+		// settlement and kind are for debug actions and tests; null picks them.
+		public bool TryStartDemand(Settlement forced, ProblemKind? forcedKind)
+		{
+			Map home = Candidates.MainHome();
+			if (home == null || pending != null) { return false; }
+			Settlement s = forced;
+			if (s == null)
+			{
+				List<(Settlement s, float days)> near = Candidates.Near(home);
+				if (near.Count == 0) { Log("no hostile settlement in reach"); return false; }
+				s = near.RandomElement().s;
+			}
+			ProblemKind kind = forcedKind ?? Candidates.PickKind(s.Faction);
+			int stay = GenDate.TicksPerDay / 2;
+			Pawn messenger = Messenger.Spawn(s.Faction, home, stay);
+			if (messenger == null) { Log("no entry cell for the messenger"); return false; }
+			lastDemandTick = Find.TickManager.TicksGame;
+			pending = new PendingDemand { settlement = s, faction = s.Faction, kind = kind, messenger = messenger, map = home, fee = Candidates.Tribute(home), deadlineTick = Find.TickManager.TicksGame + stay };
+
+			string threat = kind switch
+			{
+				ProblemKind.Battery => "their guns will shell your colony",
+				ProblemKind.Beacon => "they will raise a psychic emitter that torments your people",
+				ProblemKind.Lair => "their raiders will come again and again",
+				_ => "they will come for your people themselves",
+			};
+			string demand = kind == ProblemKind.Cannibals ? "one of your people, a colonist or a prisoner" : $"{pending.fee} silver";
+			string text = $"A messenger of {s.Faction.Name} from {s.LabelCap} ({DaysTo(s, home):F1} days away) has come to your colony. {messenger.LabelShort} demands {demand}.\n\nIf you refuse, {threat}. The settlement stays a threat for {SettlementThreatsMod.Settings.problemDays:F0} days, or until you destroy it.\n\nThe messenger will wait for half a day. Harming the messenger counts as a refusal.";
+			var letter = (ChoiceLetter_Tribute)LetterMaker.MakeLetter($"Demand: {s.Faction.Name}", text, DefOfs.ST_TributeDemand, new LookTargets(messenger), s.Faction);
+			letter.StartTimeout(stay);
+			Find.LetterStack.ReceiveLetter(letter);
+			Log($"demand from {s.LabelCap} ({s.Faction.Name}), kind {kind}, fee {pending.fee}");
+			return true;
+		}
+
+		private static float DaysTo(Settlement s, Map home) => CaravanArrivalTimeEstimator.EstimatedTicksToArrive(s.Tile, home.Tile, null) / (float)GenDate.TicksPerDay;
+
+		public void Pay()
+		{
+			if (pending == null) { return; }
+			Candidates.TakeSilver(pending.map, pending.fee);
+			Messages.Message($"{pending.faction.Name} took the tribute.", MessageTypeDefOf.NeutralEvent);
+			Messenger.SendAway(pending.messenger);
+			pending = null;
+		}
+
+		public void HandOver(Pawn victim)
+		{
+			if (pending == null) { return; }
+			Pawn messenger = pending.messenger;
+			if (victim.Spawned && messenger != null && messenger.Spawned)
+			{
+				if (victim.IsPrisonerOfColony) { victim.guest.SetGuestStatus(null); }
+				pending.faction.kidnapped.Kidnap(victim, messenger);
+			}
+			Messages.Message($"{pending.faction.Name} took {victim.LabelShort}.", MessageTypeDefOf.NegativeEvent);
+			Messenger.SendAway(messenger);
+			pending = null;
+		}
+
+		public void EnvoyAttacked(Pawn envoy)
+		{
+			envoys.Remove(envoy);
+			if (pending != null && pending.messenger == envoy) { Refuse("you attacked the messenger"); }
+		}
+
+		public void Refuse(string why)
+		{
+			PendingDemand d = pending;
+			if (d == null) { return; }
+			pending = null;
+			Messenger.SendAway(d.messenger);
+			Find.LetterStack.LettersListForReading.OfType<ChoiceLetter_Tribute>().ToList().ForEach(l => Find.LetterStack.RemoveLetter(l));
+			if (d.settlement == null || d.settlement.Destroyed || !Candidates.UsableFaction(d.faction)) { return; }
+			StartProblem(d.settlement, d.kind, d.map, d.fee, why);
+		}
+
+		public Problem StartProblem(Settlement s, ProblemKind kind, Map map, int fee, string why)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			int now = Find.TickManager.TicksGame;
+			var p = new Problem { settlement = s, faction = s.Faction, kind = kind, map = map, fee = fee, startTick = now, endTick = now + Mathf.RoundToInt(st.problemDays * GenDate.TicksPerDay) };
+			p.nextActionTick = now + FirstDelay(kind);
+			problems.Add(p);
+			Problems.OnStart(p);
+			Find.LetterStack.ReceiveLetter($"Problem settlement: {s.LabelCap}", $"{s.Faction.Name} took the answer ({why}). {s.LabelCap} is now a problem settlement: {Problems.Describe(kind)}\n\nIt lasts {st.problemDays:F0} days. Destroy the settlement to end it sooner, or pay later from its world map button.", LetterDefOf.ThreatBig, new LookTargets(s));
+			return p;
+		}
+
+		private static int FirstDelay(ProblemKind kind)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			float days = kind switch
+			{
+				ProblemKind.Battery => st.batteryIntervalDays * Rand.Range(0.3f, 0.7f),
+				ProblemKind.Lair => st.lairIntervalDays * Rand.Range(0.3f, 0.7f),
+				ProblemKind.Cannibals => Rand.Range(1f, 2f),
+				_ => 0f,
+			};
+			return Mathf.RoundToInt(days * GenDate.TicksPerDay);
+		}
+
+		private void TickProblem(Problem p, int now)
+		{
+			if (p.settlement == null || p.settlement.Destroyed) { EndProblem(p, "the settlement is gone"); return; }
+			if (!Candidates.UsableFaction(p.faction)) { EndProblem(p, $"{p.faction?.Name} is no longer hostile"); return; }
+			if (now >= p.endTick) { EndProblem(p, "its time ran out"); return; }
+			if (p.map == null || !Find.Maps.Contains(p.map)) { p.map = Candidates.MainHome(); if (p.map == null) { return; } }
+			if (now >= p.nextActionTick) { Problems.Act(p, now); }
+		}
+
+		public void EndProblem(Problem p, string why)
+		{
+			if (!problems.Remove(p)) { return; }
+			Problems.OnEnd(p);
+			Messages.Message($"{p.settlement?.LabelCap ?? "The problem settlement"} is no longer a problem: {why}.", MessageTypeDefOf.PositiveEvent);
+		}
+
+		public void PayLater(Problem p)
+		{
+			Map map = p.map ?? Candidates.MainHome();
+			int fee = Mathf.RoundToInt(p.fee * SettlementThreatsMod.Settings.latePayFactor);
+			if (map == null || Candidates.SilverOn(map) < fee) { return; }
+			Candidates.TakeSilver(map, fee);
+			EndProblem(p, $"you paid {fee} silver");
+		}
+
+		public static void Log(string msg)
+		{
+			if (SettlementThreatsMod.Settings.debugLog) { Verse.Log.Message("[SettlementThreats] " + msg); }
+		}
+
+		public override void ExposeData()
+		{
+			Scribe_Deep.Look(ref pending, "pending");
+			Scribe_Collections.Look(ref problems, "problems", LookMode.Deep);
+			Scribe_Collections.Look(ref envoys, "envoys", LookMode.Reference);
+			Scribe_Values.Look(ref lastDemandTick, "lastDemandTick", -999999);
+			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
+			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
+			if (Scribe.mode == LoadSaveMode.PostLoadInit)
+			{
+				problems ??= new List<Problem>();
+				problems.RemoveAll(p => p.settlement == null);
+				envoys ??= new HashSet<Pawn>();
+				envoys.RemoveWhere(p => p == null);
+				startCounts ??= new Dictionary<Faction, int>();
+				startCounts.RemoveAll(kv => kv.Key == null);
+			}
+		}
+	}
+
+	[DefOf]
+	public static class DefOfs
+	{
+		public static LetterDef ST_TributeDemand;
+		public static GameConditionDef ST_HostileBeacon;
+		static DefOfs() { DefOfHelper.EnsureInitializedInCtor(typeof(DefOfs)); }
+	}
+}
