@@ -19,6 +19,7 @@ namespace SettlementThreats
 		public PendingDemand pending;
 		public List<Problem> problems = new List<Problem>();
 		public HashSet<Pawn> envoys = new HashSet<Pawn>();
+		public List<Captive> captives = new List<Captive>();
 		public int lastDemandTick = -999999;
 		private int nextNewSettlementCheck;
 		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
@@ -45,6 +46,7 @@ namespace SettlementThreats
 			envoys.RemoveWhere(p => p == null || p.Destroyed || p.Dead || !p.Spawned);
 
 			foreach (Problem p in problems.ToList()) { TickProblem(p, now); }
+			TickCaptives(now);
 
 			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now) && Rand.MTBEventOccurs(st.mtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
@@ -91,9 +93,9 @@ namespace SettlementThreats
 				ProblemKind.Battery => "their guns will shell your colony",
 				ProblemKind.Beacon => "they will raise a psychic emitter that torments your people",
 				ProblemKind.Lair => "their raiders will come again and again",
-				_ => "they will come for your people themselves",
+				_ => "they will come, carry off your people and eat them all",
 			};
-			string demand = kind == ProblemKind.Cannibals ? "one of your people, a colonist or a prisoner" : $"{pending.fee} silver";
+			string demand = kind == ProblemKind.Cannibals ? "one of your people: a colonist, a slave or a prisoner" : $"{pending.fee} silver";
 			string text = $"A messenger of {s.Faction.Name} from {s.LabelCap} ({DaysTo(s, home):F1} days away) has come to your colony. {messenger.LabelShort} demands {demand}.\n\nIf you refuse, {threat}. The settlement stays a threat for {SettlementThreatsMod.Settings.problemDays:F0} days, or until you destroy it.\n\nThe messenger will wait for half a day. Harming the messenger counts as a refusal.";
 			var letter = (ChoiceLetter_Tribute)LetterMaker.MakeLetter($"Demand: {s.Faction.Name}", text, DefOfs.ST_TributeDemand, new LookTargets(messenger), s.Faction);
 			letter.StartTimeout(stay);
@@ -178,6 +180,25 @@ namespace SettlementThreats
 			if (now >= p.nextActionTick) { Problems.Act(p, now); }
 		}
 
+		public void TakeCaptive(Pawn pawn, Faction f)
+		{
+			if (captives.Any(c => c.pawn == pawn)) { return; }
+			Settlement s = Captives.HoldingSettlement(f);
+			float days = SettlementThreatsMod.Settings.captiveDays;
+			captives.Add(new Captive { pawn = pawn, faction = f, settlement = s, eatTick = Find.TickManager.TicksGame + Mathf.RoundToInt(days * GenDate.TicksPerDay) });
+			Log($"captive {pawn.LabelShort} held at {s?.LabelCap}");
+			if (s != null) { Find.LetterStack.ReceiveLetter($"{pawn.LabelShort} taken to {s.LabelCap}", $"{f.Name} took {pawn.LabelShort} to {s.LabelCap}. They will eat {pawn.ProObj()} in {days:F0} days.\n\nReach the settlement before that and {pawn.LabelShort} will be there, free to bring home.", LetterDefOf.ThreatBig, new LookTargets(s), f); }
+		}
+
+		private void TickCaptives(int now)
+		{
+			foreach (Captive c in captives.ToList())
+			{
+				if (c.pawn == null || c.pawn.Dead || c.pawn.Spawned || c.faction == null || !c.faction.kidnapped.KidnappedPawnsListForReading.Contains(c.pawn)) { captives.Remove(c); continue; }
+				if (now >= c.eatTick) { captives.Remove(c); Captives.Eat(c); }
+			}
+		}
+
 		public void EndProblem(Problem p, string why)
 		{
 			if (!problems.Remove(p)) { return; }
@@ -204,6 +225,7 @@ namespace SettlementThreats
 			Scribe_Deep.Look(ref pending, "pending");
 			Scribe_Collections.Look(ref problems, "problems", LookMode.Deep);
 			Scribe_Collections.Look(ref envoys, "envoys", LookMode.Reference);
+			Scribe_Collections.Look(ref captives, "captives", LookMode.Deep);
 			Scribe_Values.Look(ref lastDemandTick, "lastDemandTick", -999999);
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
@@ -212,6 +234,8 @@ namespace SettlementThreats
 				problems ??= new List<Problem>();
 				problems.RemoveAll(p => p.settlement == null);
 				envoys ??= new HashSet<Pawn>();
+				captives ??= new List<Captive>();
+				captives.RemoveAll(c => c.pawn == null || c.faction == null);
 				envoys.RemoveWhere(p => p == null);
 				startCounts ??= new Dictionary<Faction, int>();
 				startCounts.RemoveAll(kv => kv.Key == null);
@@ -226,6 +250,7 @@ namespace SettlementThreats
 		public static GameConditionDef ST_HostileBeacon;
 		public static ThingDef ST_ProblemBattery;
 		public static ThingDef ST_ProblemBeacon;
+		public static RaidStrategyDef ST_CannibalKidnap;
 		static DefOfs() { DefOfHelper.EnsureInitializedInCtor(typeof(DefOfs)); }
 	}
 }

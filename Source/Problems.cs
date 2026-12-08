@@ -86,7 +86,7 @@ namespace SettlementThreats
 					p.nextActionTick = now + Mathf.RoundToInt(st.lairIntervalDays * Rand.Range(0.6f, 1.4f) * GenDate.TicksPerDay);
 					break;
 				case ProblemKind.Cannibals:
-					if (!p.raidDone && Raid(p, st.cannibalPointsFactor, RaidStrategyDefOf.ImmediateAttack)) { p.raidDone = true; }
+					if (!p.raidDone && Raid(p, st.cannibalPointsFactor, DefOfs.ST_CannibalKidnap)) { p.raidDone = true; }
 					p.nextActionTick = p.raidDone ? int.MaxValue : now + GenDate.TicksPerHour * 6;
 					break;
 				default:

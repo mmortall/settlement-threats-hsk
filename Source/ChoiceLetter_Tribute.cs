@@ -20,11 +20,11 @@ namespace SettlementThreats
 				}
 				if (d.kind == ProblemKind.Cannibals)
 				{
-					IEnumerable<Pawn> offer = d.map.mapPawns.PrisonersOfColonySpawned.Concat(d.map.mapPawns.FreeColonistsSpawned).Take(8);
+					IEnumerable<Pawn> offer = d.map.mapPawns.PrisonersOfColonySpawned.Concat(d.map.mapPawns.SlavesOfColonySpawned).Concat(d.map.mapPawns.FreeColonistsSpawned).Distinct().Take(10);
 					foreach (Pawn p in offer)
 					{
 						Pawn victim = p;
-						yield return new DiaOption($"Hand over {victim.LabelShort}{(victim.IsPrisonerOfColony ? " (prisoner)" : "")}")
+						yield return new DiaOption($"Hand over {victim.LabelShort}{(victim.IsPrisonerOfColony ? " (prisoner)" : victim.IsSlaveOfColony ? " (slave)" : "")}")
 						{
 							action = () => { ThreatsComponent.Get.HandOver(victim); Find.LetterStack.RemoveLetter(this); },
 							resolveTree = true,

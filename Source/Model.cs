@@ -36,6 +36,23 @@ namespace SettlementThreats
 	}
 
 	// A settlement that is a problem for the player until it is defeated, paid off or its time runs out.
+	// A pawn a cannibal faction took: held at a settlement until eatTick, freed if that settlement's map is generated first.
+	public class Captive : IExposable
+	{
+		public Pawn pawn;
+		public Faction faction;
+		public Settlement settlement;
+		public int eatTick;
+
+		public void ExposeData()
+		{
+			Scribe_References.Look(ref pawn, "pawn", saveDestroyedThings: true);
+			Scribe_References.Look(ref faction, "faction");
+			Scribe_References.Look(ref settlement, "settlement");
+			Scribe_Values.Look(ref eatTick, "eatTick");
+		}
+	}
+
 	public class Problem : IExposable
 	{
 		public Settlement settlement;

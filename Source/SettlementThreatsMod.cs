@@ -47,6 +47,8 @@ namespace SettlementThreats
 			l.Label($"Lair raid points x {s.lairPointsFactor:F1}; cannibal raid points x {s.cannibalPointsFactor:F1}");
 			s.lairPointsFactor = l.Slider(s.lairPointsFactor, 0.3f, 3f);
 			s.cannibalPointsFactor = l.Slider(s.cannibalPointsFactor, 1f, 5f);
+			l.Label($"Cannibals eat a captive after {s.captiveDays:F0} days");
+			s.captiveDays = l.Slider(s.captiveDays, 1f, 30f);
 			l.CheckboxLabeled("Problem badge on the world map", ref s.worldIcon);
 			l.Label($"Loot on a problem settlement x {s.lootFactor:F1}");
 			s.lootFactor = l.Slider(s.lootFactor, 1f, 10f);
@@ -80,6 +82,7 @@ namespace SettlementThreats
 		public float cannibalPointsFactor = 2.5f;
 		public float lootFactor = 3f;
 		public bool worldIcon = true;
+		public float captiveDays = 5f;
 		public bool newSettlementsEnabled = true;
 		public float newSettlementDays = 30f;
 		public float settlementCapFactor = 1.5f;
@@ -105,6 +108,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref cannibalPointsFactor, "cannibalPointsFactor", 2.5f);
 			Scribe_Values.Look(ref lootFactor, "lootFactor", 3f);
 			Scribe_Values.Look(ref worldIcon, "worldIcon", true);
+			Scribe_Values.Look(ref captiveDays, "captiveDays", 5f);
 			Scribe_Values.Look(ref newSettlementsEnabled, "newSettlementsEnabled", true);
 			Scribe_Values.Look(ref newSettlementDays, "newSettlementDays", 30f);
 			Scribe_Values.Look(ref settlementCapFactor, "settlementCapFactor", 1.5f);

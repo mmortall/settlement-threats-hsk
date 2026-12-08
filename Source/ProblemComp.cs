@@ -40,6 +40,7 @@ namespace SettlementThreats
 		// The settlement map was just generated (the player arrived): place the battery or beacon.
 		public override void PostMapGenerate()
 		{
+			if (parent is Settlement st && st.Map != null) { Captives.Free(st, st.Map); }
 			Problem p = Problem;
 			if (p == null) { return; }
 			Building b = Problems.SpawnBuilding(p);
