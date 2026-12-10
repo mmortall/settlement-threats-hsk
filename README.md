@@ -40,6 +40,22 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 
 ---
 
+## Showcase
+
+| Tribute Messenger at Colony Gates | Siege Battery Bombardment on Colony |
+| :---: | :---: |
+| ![Tribute messenger at colony gates](docs/showcase/st_01_messenger.jpg) | ![Siege battery bombardment on colony](docs/showcase/st_02_battery_bombardment.jpg) |
+
+| Problem Settlement: 2×2 Siege Battery & Captives | Cannibal Raid Storming the Perimeter |
+| :---: | :---: |
+| ![Problem settlement siege battery and captives](docs/showcase/st_03_problem_battery_captives.jpg) | ![Cannibal raid storming perimeter](docs/showcase/st_04_cannibal_raid_combat.jpg) |
+
+| Multi-Faction Crusade Joint Assault |
+| :---: |
+| ![Multi-faction crusade joint assault](docs/showcase/st_05_crusade_arrival_combat.jpg) |
+
+---
+
 ## Requirements & Installation
 
 - **RimWorld:** 1.7 (tested with Hardcore-SK 1.7 Alpha)
