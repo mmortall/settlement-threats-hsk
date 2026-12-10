@@ -10,13 +10,9 @@
     <DebugType>none</DebugType>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <OutputPath>..\1.7\Assemblies\</OutputPath>
-    <RimWorldDir>C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldDir>
-    <!-- Mods\Harmony\Assemblies of the HSK 1.7-temp checkout next to this repo; override with -p:HSKHarmonyDir=... -->
-    <HSKHarmonyDir>$(MSBuildThisFileDirectory)..\..\Hardcore-SK\Mods\Harmony\Assemblies</HSKHarmonyDir>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Assembly-CSharp"><HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="UnityStubs"><HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath><Private>false</Private></Reference>
-    <Reference Include="0Harmony"><HintPath>$(HSKHarmonyDir)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5000-unstable" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.10" PrivateAssets="all" ExcludeAssets="runtime" />
   </ItemGroup>
 </Project>

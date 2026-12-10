@@ -1,3 +1,4 @@
+using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -11,6 +12,11 @@ namespace SettlementThreats
 		public SettlementThreatsMod(ModContentPack content) : base(content)
 		{
 			Settings = GetSettings<Settings>();
+			string infoVersion = typeof(SettlementThreatsMod).Assembly
+				.GetCustomAttribute<AssemblyInformationalVersionAttribute>()
+				?.InformationalVersion ?? "dev";
+			string modVersion = content?.ModMetaData?.ModVersion ?? "unknown";
+			Log.Message($"[SettlementThreats] Loaded modVersion={modVersion} build={infoVersion}");
 			new Harmony("rimmodding.settlementthreats").PatchAll(typeof(SettlementThreatsMod).Assembly);
 		}
 

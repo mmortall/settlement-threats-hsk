@@ -3,6 +3,7 @@
 	<name>Settlement Threats (HSK)</name>
 	<author>rim_modding</author>
 	<packageId>rimmodding.settlementthreats</packageId>
+	<modVersion>0.1.0-hsk</modVersion>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>

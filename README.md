@@ -63,18 +63,14 @@ In Dev Mode under **Settlement Threats**:
 
 ## Building from Source
 
-Requires .NET SDK (`net10.0` target in [SettlementThreats.csproj](Source/SettlementThreats.csproj)) and local RimWorld 1.7 + Harmony assemblies:
+Requires .NET 10 SDK (`net10.0` target in [SettlementThreats.csproj](Source/SettlementThreats.csproj)); RimWorld (`Krafs.Rimworld.Ref`) and Harmony (`Lib.Harmony`) references are restored via NuGet:
 
 ```powershell
 dotnet build Source/SettlementThreats.csproj -c Release
 ```
 
-Override paths if your RimWorld or HSK Harmony directories differ from the defaults:
-
-```powershell
-dotnet build Source/SettlementThreats.csproj -c Release `
-  -p:RimWorldDir="C:\Path\To\RimWorld" `
-  -p:HSKHarmonyDir="C:\Path\To\Harmony\Assemblies"
-```
-
 Output is written to `1.7/Assemblies/SettlementThreats.dll`.
+
+Automated GitHub Actions builds (`.github/workflows/release-mod.yml`):
+- **`main`** — publishes rolling `dev-latest` pre-release (`SettlementThreats-HSK-dev.zip`).
+- **`release`** — auto-bumps the patch `<modVersion>` if the current tag already exists and publishes `v<modVersion>` (`SettlementThreats-HSK-<modVersion>.zip`).
