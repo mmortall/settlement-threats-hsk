@@ -7,7 +7,7 @@
   <ST_Cooldown>요구 사이의 최소 간격: {0}일</ST_Cooldown>
   <ST_MeanDemand>발생 조건 충족 후 다음 요구까지 평균 {0}일</ST_MeanDemand>
   <ST_TileRange>후보 정착지까지 최대 {0}칸 (세계 지도)</ST_TileRange>
-  <ST_TravelRange>대상까지의 최대 대상단 이동 시간: {0}일</ST_TravelRange>
+  <ST_TravelRange>대상까지의 최대 상단 이동 시간: {0}일</ST_TravelRange>
   <ST_TributeRate>공물: 식민지 재산 × {0} (은 {1}~{2}개). 나중에 지불하면 × {3}</ST_TributeRate>
   <ST_ProblemDuration>위협 지속 시간: {0}일</ST_ProblemDuration>
   <ST_AttackIntervals>포격 간격: {0}일. 은신처의 습격 간격: {1}일</ST_AttackIntervals>
@@ -19,16 +19,16 @@
   <ST_CrusadeSolo>이단심문: 지도 세력과 평화 관계인 세력이 합류합니다. 지도 세력은 단독 출정할 수 있습니다.</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>이단심문에는 서로 평화 관계인 적대 세력이 최소 {0}개 필요합니다.</ST_CrusadeMinFactions>
   <ST_CrusadeSchedule>이단심문: {0}일째부터, 최소 재산 {1}, 최소 간격 {2}일, 평균 대기 {3}일</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>이단심문 습격 점수 × {0}. 행군 시간: 대상단 이동 시간 × {1}</ST_CrusadeFactors>
+  <ST_CrusadeFactors>이단심문 습격 점수 × {0}. 행군 시간: 상단 이동 시간 × {1}</ST_CrusadeFactors>
   <ST_LootFactor>위협 정착지의 전리품 × {0}</ST_LootFactor>
   <ST_EnableExpansion>세력이 새 정착지를 건설함</ST_EnableExpansion>
   <ST_ExpansionRate>평균 {0}일마다 새 정착지 건설. 최대 초기 정착지 수 × {1}</ST_ExpansionRate>
   <ST_EnableLog>결정 기록 (개발용)</ST_EnableLog>
   <ST_WarningBattery>적이 식민지를 포격합니다</ST_WarningBattery>
-  <ST_WarningBeacon>적이 주민들을 괴롭히는 정신파 발신기를 설치합니다</ST_WarningBeacon>
+  <ST_WarningBeacon>적이 주민들을 괴롭히는 정신 파동 발신기를 설치합니다</ST_WarningBeacon>
   <ST_WarningLair>적 약탈자들이 계속 습격합니다</ST_WarningLair>
   <ST_WarningCannibals>적이 쳐들어와 주민들을 끌고 가 잡아먹습니다</ST_WarningCannibals>
-  <ST_DemandPerson>주민 한 명(정착민, 노예, 포로 중 한 명)</ST_DemandPerson>
+  <ST_DemandPerson>주민 한 명(정착민, 노예, 수감자 중 한 명)</ST_DemandPerson>
   <ST_DemandSilver>은 {0}개</ST_DemandSilver>
   <ST_DemandTitle>공물 요구: {0}</ST_DemandTitle>
   <ST_DemandBody>{1}에서 {0}의 전령이 식민지에 도착했습니다({2}일 거리). {3}의 요구는 {4}입니다.
@@ -42,7 +42,7 @@
   <ST_Refused>요구 거절</ST_Refused>
   <ST_Refuse>거절</ST_Refuse>
   <ST_HandOver>{0} 넘기기</ST_HandOver>
-  <ST_HandOverPrisoner>{0} 넘기기 (포로)</ST_HandOverPrisoner>
+  <ST_HandOverPrisoner>{0} 넘기기 (수감자)</ST_HandOverPrisoner>
   <ST_HandOverSlave>{0} 넘기기 (노예)</ST_HandOverSlave>
   <ST_PaySilver>은 {0}개 지불</ST_PaySilver>
   <ST_NeedMapSilver>지도에 은 {0}개가 필요합니다</ST_NeedMapSilver>
@@ -69,11 +69,11 @@
   <ST_SourceActive>시설을 파괴하면 위협이 끝납니다. {0}일 남았습니다.</ST_SourceActive>
   <ST_SourceInactive>작동하지 않습니다.</ST_SourceInactive>
   <ST_BatteryEffect>이곳의 포대가 주기적으로 식민지를 포격합니다.</ST_BatteryEffect>
-  <ST_BeaconEffect>발신기를 파괴할 때까지 정신파가 정착민들의 기분을 떨어뜨립니다.</ST_BeaconEffect>
+  <ST_BeaconEffect>발신기를 파괴할 때까지 정신 파동이 정착민들의 기분을 떨어뜨립니다.</ST_BeaconEffect>
   <ST_LairEffect>이곳의 약탈자들이 더 자주 습격합니다.</ST_LairEffect>
   <ST_CannibalEffect>이곳의 전투 무리가 주민들을 노리고 다가옵니다.</ST_CannibalEffect>
   <ST_BatteryShort>포대</ST_BatteryShort>
-  <ST_BeaconShort>정신파 송신기</ST_BeaconShort>
+  <ST_BeaconShort>정신 파동 발신기</ST_BeaconShort>
   <ST_LairShort>약탈자 은신처</ST_LairShort>
   <ST_CannibalShort>식인종 전투 무리</ST_CannibalShort>
   <ST_ShellingTitle>{0}의 포격</ST_ShellingTitle>
@@ -116,7 +116,7 @@
   <ST_EnableContraband>밀수품 투하</ST_EnableContraband>
   <ST_EnableRaidMotives>습격 편지에 습격 동기 표시</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>밀수품: {0}일째부터, 최소 간격 {1}일, 평균 대기 {2}일</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>화물 가치 = 식민지 재산 × {0}. 당국의 요구를 거절하면 호감도 {1} 하락. 습격 점수 × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>화물 가치 = 식민지 재산 × {0}. 당국의 요구를 거절하면 우호도 {1} 하락. 습격 점수 × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>장기</ST_CargoOrgans>
   <ST_CargoCybernetics>생체공학 부품</ST_CargoCybernetics>
   <ST_CargoDrugs>약물</ST_CargoDrugs>
@@ -137,7 +137,7 @@
   <ST_ContrabandPoliceTitle>{0} 세력이 화물을 요구함</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>{0} 세력이 도난당한 화물({1})을 식민지까지 추적해 인도를 요구합니다.
 
-넘기면 그들은 고마워하며 평화롭게 돌아가고, {3} 세력은 화물의 행방을 놓칩니다. 가지고 있으면 {0} 세력과의 호감도가 {2} 떨어지며, 그 때문에 적대 관계가 되면 힘으로 빼앗으러 옵니다. 어느 쪽이든 화물을 계속 가지고 있으면 {3} 세력도 찾아옵니다.
+넘기면 그들은 고마워하며 평화롭게 돌아가고, {3} 세력은 화물의 행방을 놓칩니다. 가지고 있으면 {0} 세력과의 우호도가 {2} 떨어지며, 그 때문에 적대 관계가 되면 힘으로 빼앗으러 옵니다. 어느 쪽이든 화물을 계속 가지고 있으면 {3} 세력도 찾아옵니다.
 
 답을 반나절 기다리며, 침묵은 거절로 간주됩니다.</ST_ContrabandPoliceBody>
   <ST_ContrabandHandOver>화물 넘기기</ST_ContrabandHandOver>
@@ -170,12 +170,12 @@
   <ST_ContrabandCargoMissing>화물이 모두 여기 있지 않습니다: {0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>수배된 정착민: 세력이 정착민 한 명을 넘기라고 요구함</ST_EnableWanted>
   <ST_WantedSchedule>수배: {0}일째부터, 최소 간격 {1}일, 평균 대기 {2}일</ST_WantedSchedule>
-  <ST_WantedFactors>수배: 현상금은 가치의 {0}, 호감도 {1}, 사냥꾼 습격 점수 × {2}</ST_WantedFactors>
+  <ST_WantedFactors>수배: 현상금은 가치의 {0}, 우호도 {1}, 사냥꾼 습격 점수 × {2}</ST_WantedFactors>
   <ST_ContrabandBuyback>주인의 재구매 제안: 확률 {0}, 가격은 가치의 {1}</ST_ContrabandBuyback>
-  <ST_CrusadeBattleShare>이단심문군과의 대상단 전투: 전장에 나오는 병력은 전체 전력의 {0}</ST_CrusadeBattleShare>
-  <ST_EnableImperial>제국식 변형 (Royalty): 궤도 포격, 정신파 발신기, 수송 포드</ST_EnableImperial>
+  <ST_CrusadeBattleShare>이단심문군과의 상단 전투: 전장에 나오는 병력은 전체 전력의 {0}</ST_CrusadeBattleShare>
+  <ST_EnableImperial>제국식 변형 (Royalty): 궤도 폭격, 정신 파동 발신기, 수송 포드</ST_EnableImperial>
   <ST_WantedTitle>{0} 수배 중</ST_WantedTitle>
-  <ST_WantedBody>{0} 세력의 사절이 {1}에서 소식을 보냈습니다.\n\n{2}\n\n그들은 {3}을(를) 넘기라고 요구합니다. 넘기면 은 {4}개를 받습니다. 또는 은 {5}개를 내면 사건을 덮습니다. 거절하면 호감도가 {6} 떨어지고 현상금 사냥꾼이 찾아옵니다.\n\n넘긴 정착민은 그들에게 붙잡혀 있으며, 나중에 되찾을 수 있습니다.</ST_WantedBody>
+  <ST_WantedBody>{0} 세력의 사절이 {1}에서 소식을 보냈습니다.\n\n{2}\n\n그들은 {3}을(를) 넘기라고 요구합니다. 넘기면 은 {4}개를 받습니다. 또는 은 {5}개를 내면 사건을 덮습니다. 거절하면 우호도가 {6} 떨어지고 현상금 사냥꾼이 찾아옵니다.\n\n넘긴 정착민은 그들에게 붙잡혀 있으며, 나중에 되찾을 수 있습니다.</ST_WantedBody>
   <ST_WantedDeserter>{0}은(는) 한때 {1} 세력에 복무했고 도망쳤습니다. 그쪽에서는 이를 탈영이라고 부릅니다.</ST_WantedDeserter>
   <ST_WantedCriminal>{0}에게는 범죄 전력이 있습니다. {1}은(는) 그가 자신들을 털었다고 말합니다.</ST_WantedCriminal>
   <ST_WantedGrudge>{1}은(는) 오래된 다툼 때문에 {0}에게 원한을 품고 있습니다.</ST_WantedGrudge>
@@ -203,12 +203,16 @@
   <ST_CrusadeInSettlement>군대가 정착지 안에 있습니다. 행군 중에 길에서 붙잡으십시오</ST_CrusadeInSettlement>
   <ST_CrusadeMovedOn>이단심문군이 더 멀리 이동했습니다. 세계 지도에서 따라붙으십시오.</ST_CrusadeMovedOn>
   <ST_CrusadeBattleTitle>이단심문군과의 전투</ST_CrusadeBattleTitle>
-  <ST_CrusadeBattleBody>대상단이 {0} 세력의 이단심문군을 따라잡았습니다. 선봉 {1}명이 맞서러 나옵니다. 군대의 전력은 {2}입니다.\n\n쓰러뜨린 병사 한 명마다 군대가 약해집니다. 전투가 계속되는 동안 행군은 멈춥니다. 무너진 군대는 돌아갑니다.</ST_CrusadeBattleBody>
+  <ST_CrusadeBattleBody>상단이 {0} 세력의 이단심문군을 따라잡았습니다. 선봉 {1}명이 맞서러 나옵니다. 군대의 전력은 {2}입니다.\n\n쓰러뜨린 병사 한 명마다 군대가 약해집니다. 전투가 계속되는 동안 행군은 멈춥니다. 무너진 군대는 돌아갑니다.</ST_CrusadeBattleBody>
   <ST_CrusadeWeakened>{0} 세력의 이단심문군이 전투에서 병력을 잃었습니다. 전력: {1}.</ST_CrusadeWeakened>
   <ST_CrusadeBroken>{0} 세력의 이단심문군이 전투에서 무너져 돌아갑니다.</ST_CrusadeBroken>
   <ST_CrusadeStrength>전력: {0}</ST_CrusadeStrength>
-  <ST_CrusadeFighting>대상단과 교전 중입니다. 행군이 멈췄습니다.</ST_CrusadeFighting>
-  <ST_OrbitalTitle>{0}의 궤도 포격</ST_OrbitalTitle>
-  <ST_OrbitalBody>{1} 세력이 {0}에서 식민지에 궤도 일제 포격을 요청했습니다. 목표 지역에서 사람들을 대피시키십시오.</ST_OrbitalBody>
+  <ST_CrusadeFighting>상단과 교전 중입니다. 행군이 멈췄습니다.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>{0}의 궤도 폭격</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} 세력이 {0}에서 식민지에 궤도 일제 폭격을 요청했습니다. 목표 지역에서 사람들을 대피시키십시오.</ST_OrbitalBody>
   <ST_DebugNoWanted>지금은 수배 사건에 맞는 세력이나 정착민이 없습니다.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0}이(가) 새 전초기지를 세웠습니다: {1}. 시간이 지나면 완전한 정착지로 성장합니다.</ST_NewOutpost>
+  <ST_OutpostInspect>전초기지: {0}일 후 완전한 정착지가 됩니다</ST_OutpostInspect>
+  <ST_OutpostGrown>{0}({1})이(가) 전초기지에서 완전한 정착지로 성장했습니다.</ST_OutpostGrown>
+  <ST_OutpostSettings>새 정착지는 전초기지로 시작: 성장 {0}일 (0 = 끔), 수비대와 전리품 {1}</ST_OutpostSettings>
 </LanguageData>

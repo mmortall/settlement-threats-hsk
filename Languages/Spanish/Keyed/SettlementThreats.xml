@@ -6,15 +6,15 @@
   <ST_MinWealth>Riqueza mínima de la colonia: {0}</ST_MinWealth>
   <ST_Cooldown>Intervalo mínimo entre exigencias (días): {0}</ST_Cooldown>
   <ST_MeanDemand>Espera media tras cumplir las condiciones (días): {0}</ST_MeanDemand>
-  <ST_TileRange>Buscar asentamientos en un radio de {0} casillas del mapa mundial</ST_TileRange>
+  <ST_TileRange>Buscar asentamientos en un radio de {0} casillas del mapa del mundo</ST_TileRange>
   <ST_TravelRange>y a un máximo de {0} días de viaje en caravana</ST_TravelRange>
   <ST_TributeRate>Tributo: riqueza de la colonia × {0} ({1}–{2} de plata). Pago posterior: × {3}</ST_TributeRate>
   <ST_ProblemDuration>Duración de la amenaza (días): {0}</ST_ProblemDuration>
-  <ST_AttackIntervals>La batería dispara cada {0} días. La guarida envía atacantes cada {1} días.</ST_AttackIntervals>
-  <ST_RaidFactors>Puntos de incursión de la guarida × {0}. Puntos de incursión caníbal × {1}</ST_RaidFactors>
+  <ST_AttackIntervals>La batería dispara cada {0} días. La guarida envía asaltantes cada {1} días.</ST_AttackIntervals>
+  <ST_RaidFactors>Puntos de asalto de la guarida × {0}. Puntos de asalto caníbal × {1}</ST_RaidFactors>
   <ST_CannibalMin>Mínimo de colonos para la amenaza caníbal: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>Los caníbales devoran al cautivo al cabo de {0} días</ST_CaptiveDuration>
-  <ST_EnableBadge>Icono de amenaza en el mapa mundial</ST_EnableBadge>
+  <ST_EnableBadge>Icono de amenaza en el mapa del mundo</ST_EnableBadge>
   <ST_EnableCrusades>Inquisiciones</ST_EnableCrusades>
   <ST_CrusadeSolo>Inquisición: las facciones en paz con el líder pueden unirse. El líder puede marchar solo.</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>La inquisición exige al menos {0} facciones hostiles en paz entre sí.</ST_CrusadeMinFactions>
@@ -25,8 +25,8 @@
   <ST_ExpansionRate>Un nuevo asentamiento cada {0} días de media. Límite: cantidad inicial × {1}</ST_ExpansionRate>
   <ST_EnableLog>Registrar decisiones (desarrollo)</ST_EnableLog>
   <ST_WarningBattery>su artillería bombardeará tu colonia</ST_WarningBattery>
-  <ST_WarningBeacon>instalarán un emisor psíquico para atormentar a tu gente</ST_WarningBeacon>
-  <ST_WarningLair>sus saqueadores atacarán una y otra vez</ST_WarningLair>
+  <ST_WarningBeacon>instalarán un zumbador psíquico para atormentar a tu gente</ST_WarningBeacon>
+  <ST_WarningLair>sus asaltantes atacarán una y otra vez</ST_WarningLair>
   <ST_WarningCannibals>vendrán, secuestrarán a tu gente y se la comerán</ST_WarningCannibals>
   <ST_DemandPerson>una persona de tu colonia: un colono, esclavo o prisionero</ST_DemandPerson>
   <ST_DemandSilver>{0} de plata</ST_DemandSilver>
@@ -52,7 +52,7 @@ El mensajero esperará medio día. Hacerle daño se considerará una negativa.</
   <ST_ProblemTitle>Asentamiento amenazante: {0}</ST_ProblemTitle>
   <ST_ProblemBody>{0} ha recibido la respuesta ({1}). Ahora {2} es un asentamiento amenazante: {3}
 
-La amenaza dura {4} días. {5} También puedes pagar más adelante desde el botón del asentamiento en el mapa mundial.</ST_ProblemBody>
+La amenaza dura {4} días. {5} También puedes pagar más adelante desde el botón del asentamiento en el mapa del mundo.</ST_ProblemBody>
   <ST_DestroySettlement>Destruye el asentamiento para acabar antes con la amenaza.</ST_DestroySettlement>
   <ST_DestroyEither>Para acabar antes con la amenaza, destruye el asentamiento o su estructura: {0}.</ST_DestroyEither>
   <ST_SettlementGone>el asentamiento ya no existe</ST_SettlementGone>
@@ -69,16 +69,16 @@ La amenaza dura {4} días. {5} También puedes pagar más adelante desde el bot�
   <ST_SourceActive>Destruye la estructura para acabar con la amenaza (quedan {0} días).</ST_SourceActive>
   <ST_SourceInactive>Estructura inactiva.</ST_SourceInactive>
   <ST_BatteryEffect>su artillería bombardea tu colonia de vez en cuando.</ST_BatteryEffect>
-  <ST_BeaconEffect>su emisor psíquico empeora el ánimo de tus colonos mientras siga en pie.</ST_BeaconEffect>
-  <ST_LairEffect>sus saqueadores atacan con más frecuencia.</ST_LairEffect>
+  <ST_BeaconEffect>su zumbador psíquico empeora el ánimo de tus colonos mientras siga en pie.</ST_BeaconEffect>
+  <ST_LairEffect>sus asaltantes atacan con más frecuencia.</ST_LairEffect>
   <ST_CannibalEffect>su banda viene a por tu gente.</ST_CannibalEffect>
   <ST_BatteryShort>batería</ST_BatteryShort>
-  <ST_BeaconShort>baliza psíquica</ST_BeaconShort>
-  <ST_LairShort>guarida de saqueadores</ST_LairShort>
+  <ST_BeaconShort>zumbador psíquico</ST_BeaconShort>
+  <ST_LairShort>guarida de asaltantes</ST_LairShort>
   <ST_CannibalShort>banda de caníbales</ST_CannibalShort>
   <ST_ShellingTitle>Bombardeo desde {0}</ST_ShellingTitle>
   <ST_ShellingBody>La artillería de {0} ({1}) está disparando contra tu colonia. Ponte a cubierto.</ST_ShellingBody>
-  <ST_RaidTitle>Incursión desde {0}</ST_RaidTitle>
+  <ST_RaidTitle>Asalto desde {0}</ST_RaidTitle>
   <ST_CannibalsLeaving>Los caníbales de {0} han conseguido lo que buscaban y se retiran.</ST_CannibalsLeaving>
   <ST_CaptiveTakenTitle>{0}: cautiverio en {1}</ST_CaptiveTakenTitle>
   <ST_CaptiveTakenBody>{0} se ha llevado a {1} a {2}. Los caníbales devorarán a su víctima en {3} días.
@@ -96,7 +96,7 @@ Llega a tiempo al asentamiento para traer a {1} de vuelta.</ST_CaptiveTakenBody>
 
 El ejército parte de {2}. Facciones participantes: {3}. Llegará en unos {4} días y atacará con todas sus fuerzas para saquear tu base y matar a tu gente.
 
-Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
+Puedes seguir su avance en el mapa del mundo.</ST_CrusadeBody>
   <ST_CrusadeDisbanded>El ejército de la inquisición de {0} se ha dispersado.</ST_CrusadeDisbanded>
   <ST_CrusadeArrivedTitle>La inquisición ha llegado</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>El ejército que dirige {0} ha llegado a tu colonia. Participantes: {1}.</ST_CrusadeArrivedBody>
@@ -107,16 +107,16 @@ Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
   <ST_NewSettlement>{0} ha fundado un nuevo asentamiento: {1}.</ST_NewSettlement>
   <ST_Trophies>Botín entre los restos: {0}.</ST_Trophies>
   <ST_CaptureReward>Captúralos.</ST_CaptureReward>
-  <ST_RescueReward>Rescátalos para mejorar las relaciones con {0} o hazlos prisioneros.</ST_RescueReward>
+  <ST_RescueReward>Rescátalos para mejorar tu reputación con {0} o hazlos prisioneros.</ST_RescueReward>
   <ST_RewardTitle>Cautivos en {0}</ST_RewardTitle>
   <ST_RewardBody>{0} retiene aquí a {1} cautivos heridos de {2}: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>No hay ningún asentamiento hostil.</ST_DebugNoSettlement>
   <ST_DebugEnded>depuración</ST_DebugEnded>
   <ST_DebugNoCrusade>No hay inquisición: hacen falta suficientes facciones hostiles en paz entre sí y una ruta. Activa y consulta el registro de depuración.</ST_DebugNoCrusade>
   <ST_EnableContraband>Lanzamientos de contrabando</ST_EnableContraband>
-  <ST_EnableRaidMotives>Motivos de ataque en las cartas de incursión</ST_EnableRaidMotives>
+  <ST_EnableRaidMotives>Motivos del asalto en las cartas de asalto</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Contrabando: desde el día {0}, intervalo mínimo {1} días, espera media {2} días</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Valor del cargamento = riqueza de la colonia × {0}; negarse ante las autoridades cuesta {1} de relaciones; puntos de incursión × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Valor del cargamento = riqueza de la colonia × {0}; negarse ante las autoridades cuesta {1} de reputación; puntos de asalto × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>órganos</ST_CargoOrgans>
   <ST_CargoCybernetics>cibernética</ST_CargoCybernetics>
   <ST_CargoDrugs>drogas</ST_CargoDrugs>
@@ -128,16 +128,16 @@ Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
 
 {4} Sus dueños vendrán a por él antes o después.
 
-Si aceptas, las cápsulas caen ahora mismo y el cargamento es tuyo. El contrabandista esperará medio día.</ST_ContrabandOfferBody>
+Si aceptas, las cápsulas de desembarco caen ahora mismo y el cargamento es tuyo. El contrabandista esperará medio día.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Aceptar la entrega</ST_ContrabandAccept>
   <ST_ContrabandDecline>Rechazar</ST_ContrabandDecline>
   <ST_ContrabandDeclined>El contrabandista se lleva el cargamento a otra parte.</ST_ContrabandDeclined>
   <ST_ContrabandDroppedTitle>Contrabando entregado</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>Las cápsulas del contrabandista han caído cerca de tu colonia: {0} por valor de {1} de plata. {2} querrá recuperarlo.</ST_ContrabandDroppedBody>
+  <ST_ContrabandDroppedBody>Las cápsulas de desembarco del contrabandista han caído cerca de tu colonia: {0} por valor de {1} de plata. {2} querrá recuperarlo.</ST_ContrabandDroppedBody>
   <ST_ContrabandPoliceTitle>{0} reclama el cargamento</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>{0} ha rastreado el cargamento robado ({1}) hasta tu colonia y exige que lo entregues.
 
-Si lo entregas, se marcharán en paz y agradecidos, y {3} perderá su pista. Si te lo quedas, tus relaciones con {0} bajarán en {2}; si eso los vuelve hostiles, vendrán a tomarlo por la fuerza. En cualquier caso, quedártelo significa que {3} también vendrá a por él.
+Si lo entregas, se marcharán en paz y agradecidos, y {3} perderá su pista. Si te lo quedas, tu reputación con {0} bajará en {2}; si eso los vuelve hostiles, vendrán a tomarlo por la fuerza. En cualquier caso, quedártelo significa que {3} también vendrá a por él.
 
 Esperan medio día una respuesta; el silencio se considerará una negativa.</ST_ContrabandPoliceBody>
   <ST_ContrabandHandOver>Entregar el cargamento</ST_ContrabandHandOver>
@@ -166,14 +166,14 @@ Esperan medio día una respuesta; el silencio se considerará una negativa.</ST_
   <ST_CrusadeFollowTitle>La inquisición te sigue</ST_CrusadeFollowTitle>
   <ST_CrusadeFollowBody>Tu colonia se marchó, pero la inquisición de {0} no se ha rendido: {1}. Llegará en unos {2} días.</ST_CrusadeFollowBody>
   <ST_CrusadeFollowLand>marcha hacia tu nuevo hogar</ST_CrusadeFollowLand>
-  <ST_CrusadeFollowPods>te sigue en cápsulas de lanzamiento</ST_CrusadeFollowPods>
+  <ST_CrusadeFollowPods>te sigue en cápsulas de desembarco</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>el cargamento no está completo: {0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>Colono buscado: una facción exige que le entregues a uno de tus colonos</ST_EnableWanted>
   <ST_WantedSchedule>Buscado: el primero tras {0} días, intervalo {1} días, de media cada {2} días</ST_WantedSchedule>
-  <ST_WantedFactors>Buscado: recompensa {0} del valor, relaciones {1}, incursión de cazadores × {2}</ST_WantedFactors>
+  <ST_WantedFactors>Buscado: recompensa {0} del valor, relaciones {1}, asalto de cazadores × {2}</ST_WantedFactors>
   <ST_ContrabandBuyback>Los dueños ofrecen recomprarlo: probabilidad {0}, precio {1} del valor</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Batalla de la caravana contra un ejército de la inquisición: sale al campo {0} de su fuerza</ST_CrusadeBattleShare>
-  <ST_EnableImperial>Variantes imperiales (Royalty): ataques orbitales, emisores psíquicos, cápsulas de lanzamiento</ST_EnableImperial>
+  <ST_EnableImperial>Variantes imperiales (Royalty): bombardeos orbitales, zumbadores psíquicos, cápsulas de desembarco</ST_EnableImperial>
   <ST_WantedTitle>Se busca a {0}</ST_WantedTitle>
   <ST_WantedBody>Un enviado de {0} desde {1} ha mandado un mensaje.\n\n{2}\n\nExigen que les entregues a {3}. Si lo haces, recibirás {4} de plata. O paga {5} de plata y cerrarán el caso. Si te niegas, las relaciones bajarán en {6} y vendrán cazarrecompensas.\n\nEl colono entregado quedará preso en sus manos; podrás recuperarlo más adelante.</ST_WantedBody>
   <ST_WantedDeserter>{0} sirvió una vez a {1} y huyó. Allí lo llaman deserción.</ST_WantedDeserter>
@@ -192,7 +192,7 @@ Esperan medio día una respuesta; el silencio se considerará una negativa.</ST_
   <ST_WantedHuntersBody>Los cazadores de {0} han venido a por {1}. Intentarán derribarlo y llevárselo, y se marcharán cuando hayan hecho el trabajo.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>Los cazadores de {0} se marchan: la caza de {1} ha terminado.</ST_HuntersLeaving>
   <ST_ContrabandBuybackTitle>{0} quiere recuperar su cargamento</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>Un correo de {0} ha descubierto que tienes el cargamento ({1}). En lugar de una incursión, ofrecen recomprarlo por {2} de plata. Si te niegas, vendrán a tomarlo por la fuerza.</ST_ContrabandBuybackBody>
+  <ST_ContrabandBuybackBody>Un correo de {0} ha descubierto que tienes el cargamento ({1}). En lugar de un asalto, ofrecen recomprarlo por {2} de plata. Si te niegas, vendrán a tomarlo por la fuerza.</ST_ContrabandBuybackBody>
   <ST_ContrabandSellBack>Devolver el cargamento (+{0} de plata)</ST_ContrabandSellBack>
   <ST_ContrabandSoldBack>{0} ha recomprado su cargamento por {1} de plata.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>{0} se llevará su cargamento por la fuerza.</ST_ContrabandBuybackRefused>
@@ -201,14 +201,18 @@ Esperan medio día una respuesta; el silencio se considerará una negativa.</ST_
   <ST_AttackingCrusade>atacando a la inquisición de {0}</ST_AttackingCrusade>
   <ST_CrusadeNoFighters>aquí no hay ningún colono capaz de luchar</ST_CrusadeNoFighters>
   <ST_CrusadeInSettlement>el ejército está dentro de un asentamiento; atrápalo en el camino</ST_CrusadeInSettlement>
-  <ST_CrusadeMovedOn>El ejército de la inquisición ha seguido su marcha. Alcánzalo en el mapa mundial.</ST_CrusadeMovedOn>
+  <ST_CrusadeMovedOn>El ejército de la inquisición ha seguido su marcha. Alcánzalo en el mapa del mundo.</ST_CrusadeMovedOn>
   <ST_CrusadeBattleTitle>Batalla contra la inquisición</ST_CrusadeBattleTitle>
   <ST_CrusadeBattleBody>Tu caravana ha alcanzado al ejército de la inquisición de {0}. Su vanguardia de {1} combatientes sale a tu encuentro. La fuerza del ejército es de {2}.\n\nCada combatiente que derribes debilita al ejército; mientras dure la batalla, su marcha se detiene. Un ejército deshecho da media vuelta.</ST_CrusadeBattleBody>
   <ST_CrusadeWeakened>La inquisición de {0} ha perdido hombres en la batalla. Su fuerza es de {1}.</ST_CrusadeWeakened>
   <ST_CrusadeBroken>La inquisición de {0} ha sido deshecha en la batalla y da media vuelta.</ST_CrusadeBroken>
   <ST_CrusadeStrength>Fuerza: {0}</ST_CrusadeStrength>
   <ST_CrusadeFighting>Luchando contra tu caravana; la marcha está detenida.</ST_CrusadeFighting>
-  <ST_OrbitalTitle>Ataque orbital desde {0}</ST_OrbitalTitle>
-  <ST_OrbitalBody>{1} ha pedido una salva orbital desde {0} contra tu colonia. Saca a tu gente de la zona del impacto.</ST_OrbitalBody>
+  <ST_OrbitalTitle>Bombardeo orbital desde {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} ha pedido un bombardeo orbital desde {0} contra tu colonia. Saca a tu gente de la zona del impacto.</ST_OrbitalBody>
   <ST_DebugNoWanted>Ahora mismo no hay ninguna facción ni colono que encaje en un caso de búsqueda.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0} ha fundado un nuevo puesto de avanzada: {1}. Con el tiempo crecerá hasta ser un asentamiento completo.</ST_NewOutpost>
+  <ST_OutpostInspect>Puesto de avanzada: será un asentamiento completo en {0} días</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) ha pasado de puesto de avanzada a asentamiento completo.</ST_OutpostGrown>
+  <ST_OutpostSettings>Los nuevos asentamientos empiezan como puestos de avanzada: {0} días para crecer (0 = desactivado), defensores y botín {1}</ST_OutpostSettings>
 </LanguageData>

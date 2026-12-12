@@ -7,11 +7,11 @@
   <ST_Cooldown>两次索要的最短间隔：{0} 天</ST_Cooldown>
   <ST_MeanDemand>满足条件后，平均 {0} 天会收到索要</ST_MeanDemand>
   <ST_TileRange>候选定居点距殖民地最多 {0} 个世界地块</ST_TileRange>
-  <ST_TravelRange>同时，商队行程不超过 {0} 天</ST_TravelRange>
+  <ST_TravelRange>同时，远行队行程不超过 {0} 天</ST_TravelRange>
   <ST_TributeRate>贡品：殖民地财富 × {0}（{1} 至 {2} 白银）。延后支付：× {3}</ST_TributeRate>
   <ST_ProblemDuration>威胁持续 {0} 天</ST_ProblemDuration>
-  <ST_AttackIntervals>炮击间隔：{0} 天。劫掠者据点袭击间隔：{1} 天</ST_AttackIntervals>
-  <ST_RaidFactors>劫掠者袭击点数 × {0}。食人者袭击点数 × {1}</ST_RaidFactors>
+  <ST_AttackIntervals>炮击间隔：{0} 天。袭击者据点袭击间隔：{1} 天</ST_AttackIntervals>
+  <ST_RaidFactors>袭击者袭击点数 × {0}。食人者袭击点数 × {1}</ST_RaidFactors>
   <ST_CannibalMin>出现食人者威胁所需的最低殖民者人数：{0}</ST_CannibalMin>
   <ST_CaptiveDuration>食人者将在 {0} 天后吃掉俘虏</ST_CaptiveDuration>
   <ST_EnableBadge>在世界地图上显示威胁图标</ST_EnableBadge>
@@ -19,14 +19,14 @@
   <ST_CrusadeSolo>宗教裁判：与领袖派系保持和平的派系可以加入。领袖派系也可单独出征。</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>至少需要 {0} 个彼此和平的敌对派系才能发动宗教裁判。</ST_CrusadeMinFactions>
   <ST_CrusadeSchedule>宗教裁判：第 {0} 天起，最低财富 {1}，最短间隔 {2} 天，平均等待 {3} 天</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>宗教裁判袭击点数 × {0}。行军时间：商队行程 × {1}</ST_CrusadeFactors>
+  <ST_CrusadeFactors>宗教裁判袭击点数 × {0}。行军时间：远行队行程 × {1}</ST_CrusadeFactors>
   <ST_LootFactor>威胁定居点战利品 × {0}</ST_LootFactor>
   <ST_EnableExpansion>派系建立新定居点</ST_EnableExpansion>
   <ST_ExpansionRate>平均每 {0} 天建立一个新定居点。上限：初始定居点数量 × {1}</ST_ExpansionRate>
   <ST_EnableLog>记录决策（开发者）</ST_EnableLog>
   <ST_WarningBattery>他们会炮击你的殖民地</ST_WarningBattery>
-  <ST_WarningBeacon>他们会架设心灵发射器折磨你的居民</ST_WarningBeacon>
-  <ST_WarningLair>他们的劫掠者会反复袭击</ST_WarningLair>
+  <ST_WarningBeacon>他们会架设心灵干扰器折磨你的居民</ST_WarningBeacon>
+  <ST_WarningLair>他们的袭击者会反复袭击</ST_WarningLair>
   <ST_WarningCannibals>他们会前来掳走并吃掉你的居民</ST_WarningCannibals>
   <ST_DemandPerson>一个人：殖民者、奴隶或囚犯</ST_DemandPerson>
   <ST_DemandSilver>{0} 白银</ST_DemandSilver>
@@ -69,12 +69,12 @@
   <ST_SourceActive>摧毁设施即可解除威胁（剩余 {0} 天）。</ST_SourceActive>
   <ST_SourceInactive>未激活。</ST_SourceInactive>
   <ST_BatteryEffect>这里的火炮会不时炮击你的殖民地。</ST_BatteryEffect>
-  <ST_BeaconEffect>这里的心灵发射器只要还在，就会影响殖民者的心情。</ST_BeaconEffect>
-  <ST_LairEffect>这里的劫掠者会更频繁地袭击。</ST_LairEffect>
+  <ST_BeaconEffect>这里的心灵干扰器只要还在，就会影响殖民者的心情。</ST_BeaconEffect>
+  <ST_LairEffect>这里的袭击者会更频繁地袭击。</ST_LairEffect>
   <ST_CannibalEffect>这里的战团正冲着你的居民而来。</ST_CannibalEffect>
   <ST_BatteryShort>炮台</ST_BatteryShort>
-  <ST_BeaconShort>心灵信标</ST_BeaconShort>
-  <ST_LairShort>劫掠者据点</ST_LairShort>
+  <ST_BeaconShort>心灵干扰器</ST_BeaconShort>
+  <ST_LairShort>袭击者据点</ST_LairShort>
   <ST_CannibalShort>食人者战团</ST_CannibalShort>
   <ST_ShellingTitle>来自{0}的炮击</ST_ShellingTitle>
   <ST_ShellingBody>{0}（{1}）的火炮正在轰击你的殖民地。快找掩护。</ST_ShellingBody>
@@ -119,7 +119,7 @@
   <ST_ContrabandFactors>货物价值 = 殖民地财富 × {0}；拒绝执法派系损失 {1} 好感度；袭击点数 × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>器官</ST_CargoOrgans>
   <ST_CargoCybernetics>仿生部件</ST_CargoCybernetics>
-  <ST_CargoDrugs>毒品</ST_CargoDrugs>
+  <ST_CargoDrugs>药物</ST_CargoDrugs>
   <ST_CargoWeapons>武器</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>走私者的提议</ST_ContrabandOfferTitle>
   <ST_ContrabandPolice>{0}正在追查这批货物，还会派人上门索要。</ST_ContrabandPolice>
@@ -128,12 +128,12 @@
 
 {4}货物的主人迟早会来讨回。
 
-接受的话，空投舱立刻降落，货物归你。走私者会等半天答复。</ST_ContrabandOfferBody>
+接受的话，运输舱立刻降落，货物归你。走私者会等半天答复。</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>接受空投</ST_ContrabandAccept>
   <ST_ContrabandDecline>拒绝</ST_ContrabandDecline>
   <ST_ContrabandDeclined>走私者把货物运去了别处。</ST_ContrabandDeclined>
   <ST_ContrabandDroppedTitle>走私品已空投</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>走私者的空投舱降落在殖民地附近：{0}，价值 {1} 白银。{2}会想把它拿回去。</ST_ContrabandDroppedBody>
+  <ST_ContrabandDroppedBody>走私者的运输舱降落在殖民地附近：{0}，价值 {1} 白银。{2}会想把它拿回去。</ST_ContrabandDroppedBody>
   <ST_ContrabandPoliceTitle>{0}索要货物</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>{0}一路追查被盗的{1}，查到了你的殖民地，要求你交出货物。
 
@@ -166,14 +166,14 @@
   <ST_CrusadeFollowTitle>宗教裁判军追来了</ST_CrusadeFollowTitle>
   <ST_CrusadeFollowBody>殖民地虽已迁走，但{0}的宗教裁判军没有放弃：{1}。预计约 {2} 天后抵达。</ST_CrusadeFollowBody>
   <ST_CrusadeFollowLand>大军正向你的新家进发</ST_CrusadeFollowLand>
-  <ST_CrusadeFollowPods>大军乘空投舱追来</ST_CrusadeFollowPods>
+  <ST_CrusadeFollowPods>大军乘运输舱追来</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>货物不齐：{0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>通缉殖民者：派系要求交出你的一名殖民者</ST_EnableWanted>
   <ST_WantedSchedule>通缉：第 {0} 天后首次出现，最短间隔 {1} 天，平均每 {2} 天一次</ST_WantedSchedule>
   <ST_WantedFactors>通缉：赏金为其身价的 {0}，好感度 {1}，赏金猎人袭击点数 ×{2}</ST_WantedFactors>
   <ST_ContrabandBuyback>货主提出赎回：概率 {0}，价格为货值的 {1}</ST_ContrabandBuyback>
-  <ST_CrusadeBattleShare>商队与宗教裁判军交战：其兵力的 {0} 会出场</ST_CrusadeBattleShare>
-  <ST_EnableImperial>帝国变体（皇权）：轨道打击、心灵发射器、空投舱</ST_EnableImperial>
+  <ST_CrusadeBattleShare>远行队与宗教裁判军交战：其兵力的 {0} 会出场</ST_CrusadeBattleShare>
+  <ST_EnableImperial>帝国变体（皇权）：轨道轰炸、心灵干扰器、运输舱</ST_EnableImperial>
   <ST_WantedTitle>{0}被通缉</ST_WantedTitle>
   <ST_WantedBody>{0}的使者从{1}送来了消息。\n\n{2}\n\n他们要求交出{3}。交出去，你可得到 {4} 白银；或者支付 {5} 白银，他们就撤案。拒绝的话，好感度下降 {6}，赏金猎人将会前来。\n\n被交出的殖民者会被他们关押，日后仍有机会救回。</ST_WantedBody>
   <ST_WantedDeserter>{0}曾为{1}效力，后来逃走。在那里这叫逃兵。</ST_WantedDeserter>
@@ -203,12 +203,16 @@
   <ST_CrusadeInSettlement>大军正在定居点内；请在路上截击</ST_CrusadeInSettlement>
   <ST_CrusadeMovedOn>宗教裁判军已经继续前进。请在世界地图上追上它。</ST_CrusadeMovedOn>
   <ST_CrusadeBattleTitle>与宗教裁判军交战</ST_CrusadeBattleTitle>
-  <ST_CrusadeBattleBody>你的商队追上了{0}的宗教裁判军。其先锋 {1} 名战士迎面而来。大军兵力：{2}。\n\n每打倒一名战士都会削弱大军；战斗期间大军会停止行军。被击溃的大军将撤回。</ST_CrusadeBattleBody>
+  <ST_CrusadeBattleBody>你的远行队追上了{0}的宗教裁判军。其先锋 {1} 名战士迎面而来。大军兵力：{2}。\n\n每打倒一名战士都会削弱大军；战斗期间大军会停止行军。被击溃的大军将撤回。</ST_CrusadeBattleBody>
   <ST_CrusadeWeakened>{0}的宗教裁判军在战斗中损兵折将。兵力：{1}。</ST_CrusadeWeakened>
   <ST_CrusadeBroken>{0}的宗教裁判军在战斗中被击溃，正在撤回。</ST_CrusadeBroken>
   <ST_CrusadeStrength>兵力：{0}</ST_CrusadeStrength>
-  <ST_CrusadeFighting>正与你的商队交战；行军已停止。</ST_CrusadeFighting>
-  <ST_OrbitalTitle>来自{0}的轨道打击</ST_OrbitalTitle>
-  <ST_OrbitalBody>{1}从{0}呼叫了轨道齐射，轰击你的殖民地。快让居民离开目标区域。</ST_OrbitalBody>
+  <ST_CrusadeFighting>正与你的远行队交战；行军已停止。</ST_CrusadeFighting>
+  <ST_OrbitalTitle>来自{0}的轨道轰炸</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1}从{0}呼叫了轨道轰炸齐射，轰击你的殖民地。快让居民离开目标区域。</ST_OrbitalBody>
   <ST_DebugNoWanted>目前没有合适的派系或殖民者可用于通缉事件。</ST_DebugNoWanted>
+  <ST_NewOutpost>{0}建立了一个新前哨站：{1}。它会随时间发展为完整的定居点。</ST_NewOutpost>
+  <ST_OutpostInspect>前哨站：{0}天后发展为完整定居点</ST_OutpostInspect>
+  <ST_OutpostGrown>{0}（{1}）已从前哨站发展为完整的定居点。</ST_OutpostGrown>
+  <ST_OutpostSettings>新定居点从前哨站开始：发展需{0}天（0 = 关闭），守卫和战利品{1}</ST_OutpostSettings>
 </LanguageData>

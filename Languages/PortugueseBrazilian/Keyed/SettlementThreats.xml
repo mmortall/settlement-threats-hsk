@@ -10,7 +10,7 @@
   <ST_TravelRange>e até {0} dias de viagem em caravana</ST_TravelRange>
   <ST_TributeRate>Tributo: riqueza da colônia × {0} ({1}–{2} de prata). Pagamento posterior: × {3}</ST_TributeRate>
   <ST_ProblemDuration>Duração da ameaça (dias): {0}</ST_ProblemDuration>
-  <ST_AttackIntervals>A bateria dispara a cada {0} dias. O covil envia saqueadores a cada {1} dias.</ST_AttackIntervals>
+  <ST_AttackIntervals>A bateria dispara a cada {0} dias. O covil envia invasores a cada {1} dias.</ST_AttackIntervals>
   <ST_RaidFactors>Pontos de ataque do covil × {0}. Pontos de ataque dos canibais × {1}</ST_RaidFactors>
   <ST_CannibalMin>Mínimo de colonos para a ameaça canibal: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>Os canibais devoram o cativo após {0} dias</ST_CaptiveDuration>
@@ -25,8 +25,8 @@
   <ST_ExpansionRate>Novo assentamento a cada {0} dias, em média. Limite: quantidade inicial × {1}</ST_ExpansionRate>
   <ST_EnableLog>Registrar decisões (desenvolvimento)</ST_EnableLog>
   <ST_WarningBattery>a artilharia deles bombardeará sua colônia</ST_WarningBattery>
-  <ST_WarningBeacon>eles instalarão um emissor psíquico para atormentar seu povo</ST_WarningBeacon>
-  <ST_WarningLair>os saqueadores deles atacarão repetidamente</ST_WarningLair>
+  <ST_WarningBeacon>eles instalarão um drenador psíquico para atormentar seu povo</ST_WarningBeacon>
+  <ST_WarningLair>os invasores deles atacarão repetidamente</ST_WarningLair>
   <ST_WarningCannibals>eles virão, levarão seu povo à força e o devorarão</ST_WarningCannibals>
   <ST_DemandPerson>uma pessoa da sua colônia: um colono, escravo ou prisioneiro</ST_DemandPerson>
   <ST_DemandSilver>{0} de prata</ST_DemandSilver>
@@ -69,12 +69,12 @@ A ameaça dura {4} dias. {5} Você pode pagar depois pelo botão do assentamento
   <ST_SourceActive>Destrua a estrutura para acabar com a ameaça (restam {0} dias).</ST_SourceActive>
   <ST_SourceInactive>Estrutura inativa.</ST_SourceInactive>
   <ST_BatteryEffect>a artilharia de lá bombardeia sua colônia de tempos em tempos.</ST_BatteryEffect>
-  <ST_BeaconEffect>o emissor psíquico afeta o humor dos colonos enquanto estiver de pé.</ST_BeaconEffect>
-  <ST_LairEffect>os saqueadores de lá atacam com maior frequência.</ST_LairEffect>
+  <ST_BeaconEffect>o drenador psíquico afeta o humor dos colonos enquanto estiver de pé.</ST_BeaconEffect>
+  <ST_LairEffect>os invasores de lá atacam com maior frequência.</ST_LairEffect>
   <ST_CannibalEffect>o bando vem atrás do seu povo.</ST_CannibalEffect>
   <ST_BatteryShort>bateria</ST_BatteryShort>
-  <ST_BeaconShort>farol psíquico</ST_BeaconShort>
-  <ST_LairShort>covil de saqueadores</ST_LairShort>
+  <ST_BeaconShort>drenador psíquico</ST_BeaconShort>
+  <ST_LairShort>covil de invasores</ST_LairShort>
   <ST_CannibalShort>bando de canibais</ST_CannibalShort>
   <ST_ShellingTitle>Bombardeio vindo de {0}</ST_ShellingTitle>
   <ST_ShellingBody>A artilharia de {0} ({1}) está disparando contra sua colônia. Procure abrigo.</ST_ShellingBody>
@@ -128,12 +128,12 @@ Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
 
 {4} Os donos virão buscá-la mais cedo ou mais tarde.
 
-Se aceitar, as cápsulas caem agora e a carga fica com você. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
+Se aceitar, as cápsulas de transporte caem agora e a carga fica com você. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Aceitar a entrega</ST_ContrabandAccept>
   <ST_ContrabandDecline>Recusar</ST_ContrabandDecline>
   <ST_ContrabandDeclined>O contrabandista leva a carga para outro lugar.</ST_ContrabandDeclined>
   <ST_ContrabandDroppedTitle>Contrabando entregue</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>As cápsulas do contrabandista caíram perto da sua colônia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
+  <ST_ContrabandDroppedBody>As cápsulas de transporte do contrabandista caíram perto da sua colônia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
   <ST_ContrabandPoliceTitle>{0} exige a carga</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>{0} rastreou a carga roubada ({1}) até sua colônia e exige que você a entregue.
 
@@ -166,14 +166,14 @@ Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_Contraba
   <ST_CrusadeFollowTitle>A inquisição segue atrás</ST_CrusadeFollowTitle>
   <ST_CrusadeFollowBody>Sua colônia partiu, mas a inquisição de {0} não desistiu: {1}. Deve chegar em cerca de {2} dias.</ST_CrusadeFollowBody>
   <ST_CrusadeFollowLand>marcha rumo ao seu novo lar</ST_CrusadeFollowLand>
-  <ST_CrusadeFollowPods>vai atrás de você em cápsulas de lançamento</ST_CrusadeFollowPods>
+  <ST_CrusadeFollowPods>vai atrás de você em cápsulas de transporte</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>a carga não está completa: {0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>Colono procurado: uma facção exige a entrega de um dos seus colonos</ST_EnableWanted>
   <ST_WantedSchedule>Procurado: o primeiro após {0} dias, intervalo {1} dias, em média a cada {2} dias</ST_WantedSchedule>
   <ST_WantedFactors>Procurado: recompensa {0} do valor, boa vontade {1}, ataque dos caçadores ×{2}</ST_WantedFactors>
   <ST_ContrabandBuyback>Os donos oferecem recompra: chance {0}, preço {1} do valor</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Combate da caravana com um exército da inquisição: {0} da força dele entra em campo</ST_CrusadeBattleShare>
-  <ST_EnableImperial>Variantes imperiais (Royalty): ataques orbitais, emissores psíquicos, cápsulas de lançamento</ST_EnableImperial>
+  <ST_EnableImperial>Variantes imperiais (Royalty): bombardeios orbitais, drenadores psíquicos, cápsulas de transporte</ST_EnableImperial>
   <ST_WantedTitle>{0} está na lista de procurados</ST_WantedTitle>
   <ST_WantedBody>Um emissário de {0}, vindo de {1}, mandou uma mensagem.\n\n{2}\n\nEles exigem a entrega de {3}. Se entregar, você recebe {4} de prata. Ou pague {5} de prata e eles arquivam o caso. Se recusar, as relações caem {6} e caçadores de recompensas virão.\n\nO colono entregue fica preso com eles; você pode recuperá-lo mais tarde.</ST_WantedBody>
   <ST_WantedDeserter>{0} serviu {1} no passado e fugiu. Para eles, isso é deserção.</ST_WantedDeserter>
@@ -208,7 +208,11 @@ Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_Contraba
   <ST_CrusadeBroken>A inquisição de {0} foi derrotada no combate e dá meia-volta.</ST_CrusadeBroken>
   <ST_CrusadeStrength>Força: {0}</ST_CrusadeStrength>
   <ST_CrusadeFighting>Em combate com sua caravana; a marcha está parada.</ST_CrusadeFighting>
-  <ST_OrbitalTitle>Ataque orbital de {0}</ST_OrbitalTitle>
-  <ST_OrbitalBody>{1} chamou uma salva orbital de {0} contra sua colônia. Tire seu povo da área do alvo.</ST_OrbitalBody>
+  <ST_OrbitalTitle>Bombardeio orbital de {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} chamou uma salva de bombardeio orbital de {0} contra sua colônia. Tire seu povo da área do alvo.</ST_OrbitalBody>
   <ST_DebugNoWanted>Nenhuma facção ou colono serve para um caso de procurado agora.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0} fundou um novo posto avançado: {1}. Com o tempo, ele vai virar um assentamento completo.</ST_NewOutpost>
+  <ST_OutpostInspect>Posto avançado: vira um assentamento completo em {0} dias</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) passou de posto avançado a assentamento completo.</ST_OutpostGrown>
+  <ST_OutpostSettings>Novos assentamentos começam como postos avançados: {0} dias para crescer (0 = desligado), defensores e saque {1}</ST_OutpostSettings>
 </LanguageData>

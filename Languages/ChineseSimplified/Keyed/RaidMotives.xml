@@ -47,7 +47,7 @@
   <HSK_RaidMotive_BrokenOath>{1}的一名殖民者曾向{0}的人许下诺言，后来却毁约了。他们记着这事，现在要你们的殖民地替别人的忘性付账。</HSK_RaidMotive_BrokenOath>
   <HSK_RaidMotive_DuelChallenge>{0}的首领向你们的殖民地下了挑战。战士们要的是血，不是话——他们每天在议事会上听的话已经够多了。</HSK_RaidMotive_DuelChallenge>
   <HSK_RaidMotive_BloodFeud>{0}的祖辈与在你们之前住在这里的人结了仇。这仇没随他们入土，而是由你们继承，尽管遗嘱里肯定没写这一条。</HSK_RaidMotive_BloodFeud>
-  <HSK_RaidMotive_CaravanClash>你们的商队在路上和{0}的人发生了冲突。他们认为整个殖民地都要为那场打斗负责，尤其是还没道歉的人。</HSK_RaidMotive_CaravanClash>
+  <HSK_RaidMotive_CaravanClash>你们的远行队在路上和{0}的人发生了冲突。他们认为整个殖民地都要为那场打斗负责，尤其是还没道歉的人。</HSK_RaidMotive_CaravanClash>
   <HSK_RaidMotive_Defector>一名从{0}逃出的逃兵藏在你们的人中间。他们不原谅叛徒，更不原谅窝藏叛徒的人，因为那是双份的账。</HSK_RaidMotive_Defector>
   <HSK_RaidMotive_PrisonerKin>你们的一名囚犯是{0}某位要人的亲戚。他们来救人，那架势倒像是你们先挑起了家族风波。</HSK_RaidMotive_PrisonerKin>
   <HSK_RaidMotive_Debt>你们从前的一名商人还欠着{0}的钱。他们认定这笔债由住在这片土地上的人继承——这账算得真方便，只是对你们不方便。</HSK_RaidMotive_Debt>
@@ -114,7 +114,7 @@
   <HSK_RaidMotive_Madness>{0}的首领最近开始说些奇怪的话。他的人跟着他，是因为不敢停下，而不是因为听懂了计划。</HSK_RaidMotive_Madness>
   <HSK_RaidMotive_WeddingFeast>{0}的首领要成亲了，宴席需要肉和粮。他不想动自家的存货，因为婚礼是大家的喜事，而花销不知为何该由你们出。</HSK_RaidMotive_WeddingFeast>
   <HSK_RaidMotive_TreasureMap>{0}买了一张藏宝图，而那个十字正画在你们的地上。你们挡多少他们就挖多少，因为那张图比你们的理由值钱。</HSK_RaidMotive_TreasureMap>
-  <HSK_RaidMotive_Psychoid>你们魔药草田的传闻传到了{0}耳中。他们想要收成，却不想麻烦，也不想种地或征得许可。</HSK_RaidMotive_Psychoid>
+  <HSK_RaidMotive_Psychoid>你们精神叶田的传闻传到了{0}耳中。他们想要收成，却不想麻烦，也不想种地或征得许可。</HSK_RaidMotive_Psychoid>
   <HSK_RaidMotive_Trophy>{0}的指挥官们爱收集战利品。你们的殖民者在他们看来是像样的猎物，尤其是那些看着够英勇、适合摆上架子的。</HSK_RaidMotive_Trophy>
   <HSK_RaidMotive_Training>{0}的一名指挥官认为他的新兵需要一场真刀真枪的仗。你们在距离、实力，以及缺少正经工事这几点上都正合适。</HSK_RaidMotive_Training>
 </LanguageData>

@@ -24,7 +24,7 @@ namespace SettlementThreats
 				&& counts[f] < System.Math.Max(startCounts[f] + 1, (int)(startCounts[f] * st.settlementCapFactor)));
 			foreach (Faction f in pool.InRandomOrder())
 			{
-				Settlement root = Find.WorldObjects.Settlements.Where(s => s.Faction == f).RandomElementWithFallback();
+				Settlement root = Find.WorldObjects.Settlements.Where(s => s.Faction == f && !Outposts.Is(s)).RandomElementWithFallback();
 				if (root == null) { continue; }
 				if (!TileFinder.TryFindPassableTileWithTraversalDistance(root.Tile, 3, 10, out PlanetTile tile, t => TileFinder.IsValidTileForNewSettlement(t) && FarFromPlayer(t))) { continue; }
 				var s = (Settlement)WorldObjectMaker.MakeWorldObject(root.Tile.LayerDef.SettlementWorldObjectDef);
@@ -32,7 +32,8 @@ namespace SettlementThreats
 				s.Tile = tile;
 				s.Name = SettlementNameGenerator.GenerateSettlementName(s);
 				Find.WorldObjects.Add(s);
-				Messages.Message("ST_NewSettlement".Translate(f.Name, s.LabelCap), s, MessageTypeDefOf.NeutralEvent, historical: false);
+				Outposts.Add(s);
+				Messages.Message((Outposts.Enabled ? "ST_NewOutpost" : "ST_NewSettlement").Translate(f.Name, s.LabelCap), s, MessageTypeDefOf.NeutralEvent, historical: false);
 				ThreatsComponent.Log($"new settlement {s.LabelCap} of {f.Name} at {tile}, near {root.LabelCap}");
 				return s;
 			}

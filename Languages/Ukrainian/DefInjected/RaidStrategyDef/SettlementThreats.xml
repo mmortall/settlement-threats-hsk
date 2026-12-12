@@ -4,7 +4,7 @@
   <ST_BountyHunt.arrivalTextEnemy>Вони прийшли за одним із ваших людей. Якщо вдасться, заберуть його живим і підуть.</ST_BountyHunt.arrivalTextEnemy>
   <ST_BountyHunt.letterLabelFriendly>Союзники</ST_BountyHunt.letterLabelFriendly>
   <ST_BountyHunt.arrivalTextFriendly>Вони висуваються.</ST_BountyHunt.arrivalTextFriendly>
-  <ST_GrabCargo.letterLabelEnemy>Напад за вантажем</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.letterLabelEnemy>Рейд за вантажем</ST_GrabCargo.letterLabelEnemy>
   <ST_GrabCargo.arrivalTextEnemy>Вони прийшли за своїм вантажем. Заберуть його й підуть.</ST_GrabCargo.arrivalTextEnemy>
   <ST_GrabCargo.letterLabelFriendly>Союзники</ST_GrabCargo.letterLabelFriendly>
   <ST_GrabCargo.arrivalTextFriendly>Вони висуваються.</ST_GrabCargo.arrivalTextFriendly>

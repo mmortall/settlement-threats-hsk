@@ -3,7 +3,7 @@
 	<name>Settlement Threats (HSK)</name>
 	<author>rim_modding</author>
 	<packageId>rimmodding.settlementthreats</packageId>
-	<modVersion>0.2.0-hsk</modVersion>
+	<modVersion>0.3.0-hsk</modVersion>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
@@ -29,7 +29,7 @@ Wanted colonist: a friendly faction puts a bounty on one of your people for a pa
 
 Raid motives: raids from nearby settlements get a reason in their letter.
 
-Factions also found new settlements over time.
+Factions also found new settlements over time. A new settlement starts as a weak outpost and grows into a full base in 60 days.
 
 Optional support: Royalty (imperial variants of demands and problems, psycasters as witches), Ideology (heresy), Biotech (sanguophages and mechanitors as reasons for the inquisition), Combat Extended (ammo for inquisition weapons). Mid and late game only, rare by default; every event can be turned off and all numbers are in mod settings.</description>
 </ModMetaData>

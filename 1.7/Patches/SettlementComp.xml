@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+	<!-- Every settlement def: the surface Settlement and other layers' settlements (Odyssey SpaceSettlement). Children of Settlement inherit the comp, so they are skipped. -->
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/WorldObjectDef[defName="Settlement"]/comps</xpath>
+		<xpath>Defs/WorldObjectDef[worldObjectClass="Settlement" and not(@ParentName="Settlement")]/comps</xpath>
 		<value>
 			<li Class="WorldObjectCompProperties">
 				<compClass>SettlementThreats.ProblemComp</compClass>
 			</li>
 		</value>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/WorldObjectDef[worldObjectClass="Settlement" and not(@ParentName="Settlement") and not(comps)]</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/WorldObjectDef[worldObjectClass="Settlement" and not(@ParentName="Settlement") and not(comps)]</xpath>
+			<value>
+				<comps>
+					<li Class="WorldObjectCompProperties">
+						<compClass>SettlementThreats.ProblemComp</compClass>
+					</li>
+				</comps>
+			</value>
+		</match>
 	</Operation>
 </Patch>

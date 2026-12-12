@@ -211,4 +211,8 @@ They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandP
   <ST_OrbitalTitle>Orbital strike from {0}</ST_OrbitalTitle>
   <ST_OrbitalBody>{1} called an orbital salvo from {0} on your colony. Get your people out of the target area.</ST_OrbitalBody>
   <ST_DebugNoWanted>No faction or colonist fits a wanted case now.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0} founded a new outpost: {1}. It grows into a full settlement over time.</ST_NewOutpost>
+  <ST_OutpostInspect>Outpost: grows into a full settlement in {0} days</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) has grown from an outpost into a full settlement.</ST_OutpostGrown>
+  <ST_OutpostSettings>New settlements start as outposts: {0} days to grow (0 = off), defenders and loot {1}</ST_OutpostSettings>
 </LanguageData>

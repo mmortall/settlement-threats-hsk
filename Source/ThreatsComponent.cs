@@ -31,6 +31,9 @@ namespace SettlementThreats
 		public Dictionary<Faction, int> StartCounts => startCounts;
 		private List<Faction> tmpFactions;
 		private List<int> tmpCounts;
+		public Dictionary<Settlement, int> outposts = new Dictionary<Settlement, int>();
+		private List<Settlement> tmpOutposts;
+		private List<int> tmpOutpostTicks;
 
 		public ThreatsComponent(Game game) { instance = this; }
 
@@ -74,6 +77,7 @@ namespace SettlementThreats
 			if (st.newSettlementsEnabled && now >= nextNewSettlementCheck)
 			{
 				nextNewSettlementCheck = now + GenDate.TicksPerDay;
+				Outposts.Tick(outposts);
 				if (Rand.MTBEventOccurs(st.newSettlementDays, GenDate.TicksPerDay, GenDate.TicksPerDay)) { NewSettlements.TryFound(startCounts); }
 			}
 		}
@@ -295,6 +299,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref lastWantedTick, "lastWantedTick", -999999);
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
+			Scribe_Collections.Look(ref outposts, "outposts", LookMode.Reference, LookMode.Value, ref tmpOutposts, ref tmpOutpostTicks);
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
 			{
 				problems ??= new List<Problem>();
@@ -305,6 +310,8 @@ namespace SettlementThreats
 				envoys.RemoveWhere(p => p == null);
 				startCounts ??= new Dictionary<Faction, int>();
 				startCounts.RemoveAll(kv => kv.Key == null);
+				outposts ??= new Dictionary<Settlement, int>();
+				outposts.RemoveAll(kv => kv.Key == null);
 			}
 		}
 	}

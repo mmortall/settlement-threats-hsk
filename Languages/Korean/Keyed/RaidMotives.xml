@@ -4,7 +4,7 @@
 
   <!-- ===== Land and territory ===== -->
   <HSK_RaidMotive_NewBase>{0} 세력은 새 정착지를 세울 자리를 찾고 있습니다. 당신의 골짜기는 평평하고 물이 있으며 바람도 막아 주니 완벽합니다. 그들은 이미 건설 계획을 다 그렸는데, 거기에 당신은 각주로도 들어 있지 않습니다.</HSK_RaidMotive_NewBase>
-  <HSK_RaidMotive_TradeRoute>당신의 기지는 오래된 교역로 위에 들어섰고, {0} 세력의 대상단은 멀리 돌아가야 합니다. 그들은 연료비를 더 쓰고 상관에게 초과 지출을 설명하기보다 방해물을 치우는 쪽이 싸다고 결론지었습니다.</HSK_RaidMotive_TradeRoute>
+  <HSK_RaidMotive_TradeRoute>당신의 기지는 오래된 교역로 위에 들어섰고, {0} 세력의 상단은 멀리 돌아가야 합니다. 그들은 연료비를 더 쓰고 상관에게 초과 지출을 설명하기보다 방해물을 치우는 쪽이 싸다고 결론지었습니다.</HSK_RaidMotive_TradeRoute>
   <HSK_RaidMotive_Outpost>{0} 세력은 이 언덕에 전초기지가 필요하지만 강습은 하고 싶지 않습니다. 그래서 서두르지 않습니다. 먼저 당신의 보급이 바닥나고, 덤으로 예의까지 바닥나기를 기다립니다.</HSK_RaidMotive_Outpost>
   <HSK_RaidMotive_Resources>당신의 벽 밑에는 {0} 세력의 정찰병만 알고 있던 광맥이 있습니다. 이제 그들은 그것을 차지하려 하며, 당신의 벽은 엉성한 포장지로 여깁니다.</HSK_RaidMotive_Resources>
   <HSK_RaidMotive_FertileSoil>{0} 세력의 땅은 메말랐고, 당신의 밭은 검고 기름집니다. 농부들은 그냥 거름을 쓰자고 했지만, 족장은 이것을 계시로 받아들였습니다.</HSK_RaidMotive_FertileSoil>
@@ -16,7 +16,7 @@
   <HSK_RaidMotive_Fortress>당신의 벽은 훌륭하고, {0} 세력은 자기 벽을 쌓고 싶지 않습니다. 남의 것을 빼앗은 다음 수리비가 비싸다고 투덜대는 편이 쉽습니다.</HSK_RaidMotive_Fortress>
   <HSK_RaidMotive_GeothermalVent>당신의 기지 밑에는 지열 분출구가 있습니다. {0} 세력은 오래전부터 그런 동력원을 찾고 있었고, 협상은 하지 않을 겁니다. 조약은 지루하고 서명까지 해야 하니까요.</HSK_RaidMotive_GeothermalVent>
   <HSK_RaidMotive_Border>{0} 세력이 이곳에 자기 국경을 선포했습니다. 그 선은 당신의 마당을 곧장 가로지르며, 그들은 국경을 지키러 왔습니다. 당신의 집 같은 사소한 불편은 무시하고요.</HSK_RaidMotive_Border>
-  <HSK_RaidMotive_LandingSite>당신 옆의 평지는 셔틀을 내리기에 딱 좋습니다. {0} 세력은 이미 그곳을 자기 것으로 정했고, 당신의 건물들은 잘못 그린 주차선으로 봅니다.</HSK_RaidMotive_LandingSite>
+  <HSK_RaidMotive_LandingSite>당신 옆의 평지는 왕복선을 내리기에 딱 좋습니다. {0} 세력은 이미 그곳을 자기 것으로 정했고, 당신의 건물들은 잘못 그린 주차선으로 봅니다.</HSK_RaidMotive_LandingSite>
 
   <!-- ===== Greed ===== -->
   <HSK_RaidMotive_RumoredWealth>항구마다 {1}의 재물에 대한 소문이 돌고, 대개 0이 두어 개 붙습니다. {0} 세력은 그게 사실인지 확인해 보기로 했고, 가는 길에 자기들 재정도 손보기로 했습니다.</HSK_RaidMotive_RumoredWealth>
@@ -47,9 +47,9 @@
   <HSK_RaidMotive_BrokenOath>한때 {1}의 정착민이 {0} 세력의 사람들에게 약속을 하고 깼습니다. 그들은 기억하고 있으며, 이제 당신의 식민지가 남의 건망증 값을 치릅니다.</HSK_RaidMotive_BrokenOath>
   <HSK_RaidMotive_DuelChallenge>{0} 세력의 족장이 당신의 식민지에 결투를 신청했습니다. 전사들은 말이 아니라 피를 원합니다. 회의에서 말은 매일 충분히 듣고 있으니까요.</HSK_RaidMotive_DuelChallenge>
   <HSK_RaidMotive_BloodFeud>{0} 세력의 할아버지들은 당신들보다 먼저 이곳에 살던 자들과 반목했습니다. 그 반목은 그들과 함께 죽지 않았고 당신이 상속했습니다. 유언장에 그런 조항은 분명 없었을 텐데요.</HSK_RaidMotive_BloodFeud>
-  <HSK_RaidMotive_CaravanClash>당신의 대상단이 길에서 {0} 세력 사람들과 충돌했습니다. 그들은 그 싸움에 식민지 전체가 책임을 져야 한다고 믿습니다. 특히 아직 사과하지 않은 자들이요.</HSK_RaidMotive_CaravanClash>
+  <HSK_RaidMotive_CaravanClash>당신의 상단이 길에서 {0} 세력 사람들과 충돌했습니다. 그들은 그 싸움에 식민지 전체가 책임을 져야 한다고 믿습니다. 특히 아직 사과하지 않은 자들이요.</HSK_RaidMotive_CaravanClash>
   <HSK_RaidMotive_Defector>{0} 세력에서 탈영한 자가 당신의 사람들 사이에 숨어 있습니다. 그들은 배신자를 용서하지 않고, 숨겨 준 자는 더욱 용서하지 않습니다. 그건 이중 장부니까요.</HSK_RaidMotive_Defector>
-  <HSK_RaidMotive_PrisonerKin>당신의 포로 중 한 명이 {0} 세력 유력자의 친척입니다. 그들은 그를 풀어 주러 왔는데, 마치 가문의 추문을 당신이 먼저 일으킨 것 같은 표정입니다.</HSK_RaidMotive_PrisonerKin>
+  <HSK_RaidMotive_PrisonerKin>당신의 수감자 중 한 명이 {0} 세력 유력자의 친척입니다. 그들은 그를 풀어 주러 왔는데, 마치 가문의 추문을 당신이 먼저 일으킨 것 같은 표정입니다.</HSK_RaidMotive_PrisonerKin>
   <HSK_RaidMotive_Debt>당신의 옛 상인 중 한 명이 아직 {0} 세력에 빚이 있습니다. 그들은 그 빚이 이 땅에 사는 자에게 넘어간다고 결론지었습니다. 편리한 장부 정리죠. 당신을 셈에 넣지 않는다면요.</HSK_RaidMotive_Debt>
 
   <!-- ===== Faith and superstition ===== -->
@@ -101,7 +101,7 @@
   <HSK_RaidMotive_Wildfire>들불이 {0} 세력의 정착지를 태웠습니다. 살아남은 자들은 독이 올라 화풀이 대상을 찾고 있고, 당신의 식민지가 가장 가까운 알맞은 후보입니다.</HSK_RaidMotive_Wildfire>
   <HSK_RaidMotive_Fallout>유독성 낙진이 {0} 세력의 땅을 오염시켰습니다. 그들은 아직 숨 쉴 수 있는 곳으로 향하며, 이미 숨 쉬고 있는 자들에게 허락을 구해야 한다고는 생각하지 않습니다.</HSK_RaidMotive_Fallout>
   <HSK_RaidMotive_Swarm>벌레 떼가 {0} 세력을 집에서 몰아냈습니다. 그들은 남의 집에 들어와 사과하지 않습니다. 이제 공통의 상처와 아주 나쁜 기분을 함께 지고 있으니까요.</HSK_RaidMotive_Swarm>
-  <HSK_RaidMotive_MechRaid>기계족이 {0} 세력의 거주지를 유린했습니다. 살아남은 자들은 새 피난처를 찾으며 윤리는 생각하지 않습니다. 남의 따뜻한 벽이 지평선에 보이면 더욱 그렇습니다.</HSK_RaidMotive_MechRaid>
+  <HSK_RaidMotive_MechRaid>메카노이드이 {0} 세력의 거주지를 유린했습니다. 살아남은 자들은 새 피난처를 찾으며 윤리는 생각하지 않습니다. 남의 따뜻한 벽이 지평선에 보이면 더욱 그렇습니다.</HSK_RaidMotive_MechRaid>
   <HSK_RaidMotive_Shipwreck>{0} 세력의 우주선이 근처에 추락했습니다. 생존자들은 식량과 수리와 쉴 곳이 필요하고, 부탁하는 법은 모르지만 와서 빼앗는 법은 압니다.</HSK_RaidMotive_Shipwreck>
   <HSK_RaidMotive_Exiled>{0} 세력은 자기 사람들에게 추방당했습니다. 그들은 낯선 땅에 와서 잃을 것이 없는 자들처럼 행동합니다. 다만 무언가 얻고 싶은 마음은 아주 강합니다.</HSK_RaidMotive_Exiled>
   <HSK_RaidMotive_PoisonedWells>{0} 세력의 우물에 독이 들었습니다. 그들은 당신을 탓하지만, 원인은 전혀 다른 데 있습니다. 다만 진짜 원인을 찾는 데는 오래 걸리고, 당신은 훨씬 가깝습니다.</HSK_RaidMotive_PoisonedWells>
@@ -114,7 +114,7 @@
   <HSK_RaidMotive_Madness>{0} 세력의 지도자는 요즘 이상한 말을 하고 있습니다. 사람들이 그를 따르는 것은 계획을 이해해서가 아니라 멈추기가 두려워서입니다.</HSK_RaidMotive_Madness>
   <HSK_RaidMotive_WeddingFeast>{0} 세력의 족장이 혼례를 치르는데 잔치에 고기와 곡식이 필요합니다. 자기 저장고를 쓰고 싶지는 않습니다. 혼례는 모두의 잔치이고, 비용은 어째서인지 당신 몫이어야 하니까요.</HSK_RaidMotive_WeddingFeast>
   <HSK_RaidMotive_TreasureMap>{0} 세력이 보물 지도를 샀는데, 표시된 십자가가 바로 당신의 땅 위에 있습니다. 당신이 얼마나 방해하든 그들은 파헤칠 것입니다. 지도가 당신의 주장보다 값지니까요.</HSK_RaidMotive_TreasureMap>
-  <HSK_RaidMotive_Psychoid>당신의 사이코이드 밭에 대한 소문이 {0} 세력에게 닿았습니다. 그들은 수고는 빼고 수확물만 원합니다. 농사도, 허락도 없이요.</HSK_RaidMotive_Psychoid>
+  <HSK_RaidMotive_Psychoid>당신의 광이풀 밭에 대한 소문이 {0} 세력에게 닿았습니다. 그들은 수고는 빼고 수확물만 원합니다. 농사도, 허락도 없이요.</HSK_RaidMotive_Psychoid>
   <HSK_RaidMotive_Trophy>{0} 세력의 지휘관들은 전리품을 수집합니다. 그들에게 당신의 정착민들은 값진 사냥감으로 보입니다. 특히 선반에 올릴 만큼 영웅처럼 보이는 자들이요.</HSK_RaidMotive_Trophy>
   <HSK_RaidMotive_Training>{0} 세력의 어느 지휘관은 신병들에게 실전이 필요하다고 믿습니다. 당신은 거리로 보나 전력으로 보나, 그리고 제대로 된 방어 시설이 없다는 편리한 점으로 보나 딱 맞습니다.</HSK_RaidMotive_Training>
 

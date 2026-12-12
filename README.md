@@ -54,6 +54,7 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 
 ### 9. Faction Expansion
 - Factions periodically found new settlements **3–10 tiles** from an existing base and at least **8 tiles** from the player (default MTB **30 days**, capped at **1.5×** starting settlement count).
+- A new settlement starts as an **outpost**: **40%** of the defenders and loot, no demands or problems from it, no new settlements from it. After **60 days** it grows into a full settlement (both values in the settings; 0 days turns outposts off).
 
 ---
 

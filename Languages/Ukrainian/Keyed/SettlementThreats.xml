@@ -10,8 +10,8 @@
   <ST_TravelRange>і не далі ніж за {0} дн. шляху караваном</ST_TravelRange>
   <ST_TributeRate>Данина: багатство колонії × {0} ({1}–{2} од. срібла). Пізня сплата: × {3}</ST_TributeRate>
   <ST_ProblemDuration>Тривалість загрози (дн.): {0}</ST_ProblemDuration>
-  <ST_AttackIntervals>Інтервал обстрілів (дн.): {0}. Інтервал вилазок із лігва (дн.): {1}</ST_AttackIntervals>
-  <ST_RaidFactors>Очки нападу з лігва × {0}. Очки нападу людожерів × {1}</ST_RaidFactors>
+  <ST_AttackIntervals>Інтервал обстрілів (дн.): {0}. Інтервал рейдів із лігва (дн.): {1}</ST_AttackIntervals>
+  <ST_RaidFactors>Очки рейду з лігва × {0}. Очки рейду людожерів × {1}</ST_RaidFactors>
   <ST_CannibalMin>Мінімум колоністів для загрози від людожерів: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>До загибелі бранця в людожерів (дн.): {0}</ST_CaptiveDuration>
   <ST_EnableBadge>Позначка загрози на мапі світу</ST_EnableBadge>
@@ -19,16 +19,16 @@
   <ST_CrusadeSolo>Інквізиція: ватажок може вирушити сам, до нього приєднуються фракції, з якими в нього мир.</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>Для інквізиції потрібно щонайменше {0} ворожих фракцій, що не воюють між собою.</ST_CrusadeMinFactions>
   <ST_CrusadeSchedule>Інквізиція: із дня {0}, багатство від {1}. Мінімальний інтервал (дн.): {2}, середнє очікування (дн.): {3}</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Очки нападу інквізиції × {0}. Час маршу: шлях каравану × {1}</ST_CrusadeFactors>
+  <ST_CrusadeFactors>Очки рейду інквізиції × {0}. Час маршу: шлях каравану × {1}</ST_CrusadeFactors>
   <ST_LootFactor>Здобич у небезпечному поселенні × {0}</ST_LootFactor>
   <ST_EnableExpansion>Фракції засновують нові поселення</ST_EnableExpansion>
   <ST_ExpansionRate>Нове поселення в середньому кожні {0} дн. Межа: початкова кількість × {1}</ST_ExpansionRate>
   <ST_EnableLog>Записувати рішення в журнал (для розробників)</ST_EnableLog>
   <ST_WarningBattery>вони обстріляють вашу колонію</ST_WarningBattery>
-  <ST_WarningBeacon>вони запустять пси-випромінювач проти ваших людей</ST_WarningBeacon>
-  <ST_WarningLair>їхні нападники повертатимуться знову й знову</ST_WarningLair>
+  <ST_WarningBeacon>вони запустять генератор психічного гулу проти ваших людей</ST_WarningBeacon>
+  <ST_WarningLair>їхні рейдери повертатимуться знову й знову</ST_WarningLair>
   <ST_WarningCannibals>вони нападуть, викрадуть ваших людей і з’їдять їх</ST_WarningCannibals>
-  <ST_DemandPerson>одну людину: колоніста, раба або полоненого</ST_DemandPerson>
+  <ST_DemandPerson>одну людину: колоніста, раба або в’язня</ST_DemandPerson>
   <ST_DemandSilver>{0} од. срібла</ST_DemandSilver>
   <ST_DemandTitle>Вимога данини: {0}</ST_DemandTitle>
   <ST_DemandBody>До колонії прибув посланець фракції «{0}» з поселення «{1}» ({2} дн. шляху). {3} вимагає данину: {4}.
@@ -42,7 +42,7 @@
   <ST_Refused>ви відмовилися</ST_Refused>
   <ST_Refuse>Відмовити</ST_Refuse>
   <ST_HandOver>Видати: {0}</ST_HandOver>
-  <ST_HandOverPrisoner>Видати: {0} (полонений)</ST_HandOverPrisoner>
+  <ST_HandOverPrisoner>Видати: {0} (в’язень)</ST_HandOverPrisoner>
   <ST_HandOverSlave>Видати: {0} (раб)</ST_HandOverSlave>
   <ST_PaySilver>Сплатити {0} од. срібла</ST_PaySilver>
   <ST_NeedMapSilver>на мапі потрібно {0} од. срібла</ST_NeedMapSilver>
@@ -69,16 +69,16 @@
   <ST_SourceActive>Знищіть споруду, щоб усунути загрозу. Залишилося (дн.): {0}.</ST_SourceActive>
   <ST_SourceInactive>Неактивно.</ST_SourceInactive>
   <ST_BatteryEffect>його гармати час від часу обстрілюють вашу колонію.</ST_BatteryEffect>
-  <ST_BeaconEffect>пси-випромінювач погіршує настрій колоністів, доки його не знищать.</ST_BeaconEffect>
-  <ST_LairEffect>його нападники навідуються частіше.</ST_LairEffect>
+  <ST_BeaconEffect>генератор психічного гулу погіршує настрій колоністів, доки його не знищать.</ST_BeaconEffect>
+  <ST_LairEffect>його рейдери навідуються частіше.</ST_LairEffect>
   <ST_CannibalEffect>його загін іде по ваших людей.</ST_CannibalEffect>
   <ST_BatteryShort>батарея</ST_BatteryShort>
-  <ST_BeaconShort>пси-маяк</ST_BeaconShort>
-  <ST_LairShort>лігво нападників</ST_LairShort>
+  <ST_BeaconShort>генератор психічного гулу</ST_BeaconShort>
+  <ST_LairShort>лігво рейдерів</ST_LairShort>
   <ST_CannibalShort>загін людожерів</ST_CannibalShort>
   <ST_ShellingTitle>Обстріл із поселення «{0}»</ST_ShellingTitle>
   <ST_ShellingBody>Гармати поселення «{0}» (фракція «{1}») обстрілюють вашу колонію. Сховайтеся в укритті.</ST_ShellingBody>
-  <ST_RaidTitle>Напад із поселення «{0}»</ST_RaidTitle>
+  <ST_RaidTitle>Рейд із поселення «{0}»</ST_RaidTitle>
   <ST_CannibalsLeaving>Людожери з фракції «{0}» забрали те, по що прийшли, і йдуть.</ST_CannibalsLeaving>
   <ST_CaptiveTakenTitle>{0} — полон у поселенні «{1}»</ST_CaptiveTakenTitle>
   <ST_CaptiveTakenBody>Фракція «{0}» забрала бранця ({1}) до поселення «{2}». До того, як людожери з’їдять бранця, залишилося {3} дн.
@@ -107,16 +107,16 @@
   <ST_NewSettlement>Фракція «{0}» заснувала нове поселення: {1}.</ST_NewSettlement>
   <ST_Trophies>Здобич із руїн: {0}.</ST_Trophies>
   <ST_CaptureReward>Візьміть їх у полон.</ST_CaptureReward>
-  <ST_RescueReward>Визволіть їх, щоб покращити відносини з фракцією «{0}», або візьміть їх у полон.</ST_RescueReward>
+  <ST_RescueReward>Визволіть їх, щоб покращити прихильність фракції «{0}», або візьміть їх у полон.</ST_RescueReward>
   <ST_RewardTitle>Полонені в поселенні «{0}»</ST_RewardTitle>
   <ST_RewardBody>Фракція «{0}» тримає тут поранених полонених фракції «{2}». Кількість: {1}. Імена: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>Немає ворожого поселення.</ST_DebugNoSettlement>
   <ST_DebugEnded>зневадження</ST_DebugEnded>
   <ST_DebugNoCrusade>Інквізиція неможлива: потрібен маршрут і достатньо ворожих фракцій, що не воюють між собою. Подробиці в журналі зневадження.</ST_DebugNoCrusade>
   <ST_EnableContraband>Скидання контрабанди</ST_EnableContraband>
-  <ST_EnableRaidMotives>Мотиви нападу в листах про напади</ST_EnableRaidMotives>
+  <ST_EnableRaidMotives>Мотиви рейду в листах про рейди</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Контрабанда: не раніше дня {0}, мінімальний інтервал (дн.): {1}, середнє очікування (дн.): {2}</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Вартість вантажу = багатство колонії × {0}; відмова владі коштує {1} відносин; очки нападу × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Вартість вантажу = багатство колонії × {0}; відмова владі коштує {1} прихильності; очки рейду × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>органи</ST_CargoOrgans>
   <ST_CargoCybernetics>кібернетика</ST_CargoCybernetics>
   <ST_CargoDrugs>наркотики</ST_CargoDrugs>
@@ -128,16 +128,16 @@
 
 {4} Господарі вантажу рано чи пізно прийдуть за ним.
 
-Якщо погодитеся, капсули впадуть одразу, і вантаж залишиться вам. Контрабандист чекає відповіді пів дня.</ST_ContrabandOfferBody>
+Якщо погодитеся, транспортні капсули впадуть одразу, і вантаж залишиться вам. Контрабандист чекає відповіді пів дня.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Прийняти скидання</ST_ContrabandAccept>
   <ST_ContrabandDecline>Відмовитися</ST_ContrabandDecline>
   <ST_ContrabandDeclined>Контрабандист повіз вантаж в інше місце.</ST_ContrabandDeclined>
   <ST_ContrabandDroppedTitle>Контрабанду скинуто</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>Капсули контрабандиста впали біля вашої колонії: {0} на {1} од. срібла. Фракція «{2}» захоче повернути своє.</ST_ContrabandDroppedBody>
+  <ST_ContrabandDroppedBody>Транспортні капсули контрабандиста впали біля вашої колонії: {0} на {1} од. срібла. Фракція «{2}» захоче повернути своє.</ST_ContrabandDroppedBody>
   <ST_ContrabandPoliceTitle>Фракція «{0}» вимагає вантаж</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>Фракція «{0}» відстежила крадений вантаж ({1}) до вашої колонії й вимагає його видати.
 
-Видасте — вони підуть із миром і вдячністю, а фракція «{3}» втратить слід вантажу. Залишите собі — відносини з фракцією «{0}» впадуть на {2}; якщо це зробить її ворогом, вона прийде забрати вантаж силою. Та й у будь-якому разі за вантажем прийде фракція «{3}».
+Видасте — вони підуть із миром і вдячністю, а фракція «{3}» втратить слід вантажу. Залишите собі — прихильність фракції «{0}» впаде на {2}; якщо це зробить її ворогом, вона прийде забрати вантаж силою. Та й у будь-якому разі за вантажем прийде фракція «{3}».
 
 Відповіді чекають пів дня; тиша вважається відмовою.</ST_ContrabandPoliceBody>
   <ST_ContrabandHandOver>Видати вантаж</ST_ContrabandHandOver>
@@ -166,14 +166,14 @@
   <ST_CrusadeFollowTitle>Інквізиція йде слідом</ST_CrusadeFollowTitle>
   <ST_CrusadeFollowBody>Колонія пішла, але інквізиція фракції «{0}» не здалася: {1}. Прибуття приблизно через {2} дн.</ST_CrusadeFollowBody>
   <ST_CrusadeFollowLand>військо йде до вашого нового дому</ST_CrusadeFollowLand>
-  <ST_CrusadeFollowPods>військо летить за вами в капсулах</ST_CrusadeFollowPods>
+  <ST_CrusadeFollowPods>військо летить за вами в транспортних капсулах</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>вантаж зібрано не весь: {0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>Розшук колоніста: фракція вимагає видати одного з колоністів</ST_EnableWanted>
   <ST_WantedSchedule>Розшук: перший через {0} дн., перерва {1} дн., у середньому раз на {2} дн.</ST_WantedSchedule>
-  <ST_WantedFactors>Розшук: винагорода {0} вартості, відносини {1}, напад мисливців ×{2}</ST_WantedFactors>
+  <ST_WantedFactors>Розшук: винагорода {0} вартості, прихильність {1}, рейд мисливців ×{2}</ST_WantedFactors>
   <ST_ContrabandBuyback>Господарі пропонують викуп: шанс {0}, ціна {1} вартості</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Бій каравану з військом інквізиції: у поле виходить {0} його сили</ST_CrusadeBattleShare>
-  <ST_EnableImperial>Імперські варіанти (Royalty): орбітальні удари, пси-випромінювачі, капсули</ST_EnableImperial>
+  <ST_EnableImperial>Імперські варіанти (Royalty): орбітальні бомбардування, генератори психічного гулу, транспортні капсули</ST_EnableImperial>
   <ST_WantedTitle>{0} у розшуку</ST_WantedTitle>
   <ST_WantedBody>Посланець фракції «{0}» з поселення «{1}» передав вість.\n\n{2}\n\nВони вимагають видати {3}. Видасте — отримаєте {4} од. срібла. Або сплатите {5} од. срібла, і справу закриють. Відмовите — відносини впадуть на {6}, і прийдуть мисливці за головами.\n\nВиданий колоніст буде в них у полоні, його можна буде повернути пізніше.</ST_WantedBody>
   <ST_WantedDeserter>{0} має за собою службу у фракції «{1}» і втечу звідти. Там це називають дезертирством.</ST_WantedDeserter>
@@ -192,7 +192,7 @@
   <ST_WantedHuntersBody>Мисливці фракції «{0}» прийшли за {1}. Вони спробують звалити ціль і забрати її з собою, а зроблять своє — підуть.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>Мисливці фракції «{0}» ідуть: полювання на {1} закінчено.</ST_HuntersLeaving>
   <ST_ContrabandBuybackTitle>Фракція «{0}» хоче повернути вантаж</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>Кур’єр фракції «{0}» знайшов у вас вантаж: {1}. Замість нападу вони пропонують викупити його за {2} од. срібла. Відмовите — прийдуть забрати силою.</ST_ContrabandBuybackBody>
+  <ST_ContrabandBuybackBody>Кур’єр фракції «{0}» знайшов у вас вантаж: {1}. Замість рейду вони пропонують викупити його за {2} од. срібла. Відмовите — прийдуть забрати силою.</ST_ContrabandBuybackBody>
   <ST_ContrabandSellBack>Продати вантаж назад (+{0} од. срібла)</ST_ContrabandSellBack>
   <ST_ContrabandSoldBack>Фракція «{0}» викупила свій вантаж за {1} од. срібла.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>Фракція «{0}» забере вантаж силою.</ST_ContrabandBuybackRefused>
@@ -208,7 +208,11 @@
   <ST_CrusadeBroken>Інквізицію фракції «{0}» розбито в бою, і вона повертає назад.</ST_CrusadeBroken>
   <ST_CrusadeStrength>Сила: {0}</ST_CrusadeStrength>
   <ST_CrusadeFighting>Б’ється з вашим караваном; марш зупинено.</ST_CrusadeFighting>
-  <ST_OrbitalTitle>Орбітальний удар із поселення «{0}»</ST_OrbitalTitle>
-  <ST_OrbitalBody>Фракція «{1}» викликала орбітальний залп із поселення «{0}» по вашій колонії. Виведіть людей із зони удару.</ST_OrbitalBody>
+  <ST_OrbitalTitle>Орбітальне бомбардування з поселення «{0}»</ST_OrbitalTitle>
+  <ST_OrbitalBody>Фракція «{1}» викликала орбітальне бомбардування з поселення «{0}» по вашій колонії. Виведіть людей із зони удару.</ST_OrbitalBody>
   <ST_DebugNoWanted>Зараз немає підходящої фракції або колоніста для розшуку.</ST_DebugNoWanted>
+  <ST_NewOutpost>Фракція «{0}» заснувала новий форпост: {1}. З часом він виросте в повноцінне поселення.</ST_NewOutpost>
+  <ST_OutpostInspect>Форпост: стане повноцінним поселенням через {0} дн.</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) виріс з форпосту в повноцінне поселення.</ST_OutpostGrown>
+  <ST_OutpostSettings>Нові поселення починають як форпости: ріст {0} дн. (0 = вимк.), захисники та здобич {1}</ST_OutpostSettings>
 </LanguageData>

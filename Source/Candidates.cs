@@ -21,7 +21,7 @@ namespace SettlementThreats
 			PlanetTile homeTile = home.Tile;
 			foreach (Settlement s in Find.WorldObjects.Settlements)
 			{
-				if (!UsableFaction(s.Faction) || s.Tile.Layer != homeTile.Layer || ThreatsComponent.Get.IsProblem(s)) { continue; }
+				if (!UsableFaction(s.Faction) || s.Tile.Layer != homeTile.Layer || ThreatsComponent.Get.IsProblem(s) || Outposts.Is(s)) { continue; }
 				if (Find.WorldGrid.ApproxDistanceInTiles(homeTile, s.Tile) > st.maxTiles) { continue; }
 				int ticks = CaravanArrivalTimeEstimator.EstimatedTicksToArrive(s.Tile, homeTile, null);
 				float days = ticks / (float)GenDate.TicksPerDay;

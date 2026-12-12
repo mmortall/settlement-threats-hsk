@@ -4,7 +4,7 @@
   <ST_BountyHunt.arrivalTextEnemy>Han venido a por una de tus personas. Intentarán llevársela con vida y marcharse.</ST_BountyHunt.arrivalTextEnemy>
   <ST_BountyHunt.letterLabelFriendly>Aliados</ST_BountyHunt.letterLabelFriendly>
   <ST_BountyHunt.arrivalTextFriendly>Están avanzando.</ST_BountyHunt.arrivalTextFriendly>
-  <ST_GrabCargo.letterLabelEnemy>Incursión por el cargamento</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.letterLabelEnemy>Asalto por el cargamento</ST_GrabCargo.letterLabelEnemy>
   <ST_GrabCargo.arrivalTextEnemy>Han venido a por su cargamento. Se lo llevarán y se marcharán.</ST_GrabCargo.arrivalTextEnemy>
   <ST_GrabCargo.letterLabelFriendly>Aliados</ST_GrabCargo.letterLabelFriendly>
   <ST_GrabCargo.arrivalTextFriendly>Están avanzando.</ST_GrabCargo.arrivalTextFriendly>

@@ -102,6 +102,9 @@ namespace SettlementThreats
 			l.Label("ST_ExpansionRate".Translate(s.newSettlementDays.ToString("F0"), s.settlementCapFactor.ToString("F1")));
 			s.newSettlementDays = l.Slider(s.newSettlementDays, 3f, 120f);
 			s.settlementCapFactor = l.Slider(s.settlementCapFactor, 1f, 3f);
+			l.Label("ST_OutpostSettings".Translate(s.outpostGrowDays.ToString("F0"), s.outpostDefenderShare.ToStringPercent()));
+			s.outpostGrowDays = Mathf.Round(l.Slider(s.outpostGrowDays, 0f, 180f));
+			s.outpostDefenderShare = l.Slider(s.outpostDefenderShare, 0.1f, 1f);
 			l.CheckboxLabeled("ST_EnableLog".Translate(), ref s.debugLog);
 			l.End();
 		}
@@ -159,6 +162,8 @@ namespace SettlementThreats
 		public bool newSettlementsEnabled = true;
 		public float newSettlementDays = 30f;
 		public float settlementCapFactor = 1.5f;
+		public float outpostGrowDays = 60f;
+		public float outpostDefenderShare = 0.4f;
 		public bool debugLog = false;
 
 		public override void ExposeData()
@@ -213,6 +218,8 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref newSettlementsEnabled, "newSettlementsEnabled", true);
 			Scribe_Values.Look(ref newSettlementDays, "newSettlementDays", 30f);
 			Scribe_Values.Look(ref settlementCapFactor, "settlementCapFactor", 1.5f);
+			Scribe_Values.Look(ref outpostGrowDays, "outpostGrowDays", 60f);
+			Scribe_Values.Look(ref outpostDefenderShare, "outpostDefenderShare", 0.4f);
 			Scribe_Values.Look(ref debugLog, "debugLog", false);
 		}
 	}

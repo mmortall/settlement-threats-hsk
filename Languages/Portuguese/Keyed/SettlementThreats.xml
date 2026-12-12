@@ -6,15 +6,15 @@
   <ST_MinWealth>Riqueza mínima da colónia: {0}</ST_MinWealth>
   <ST_Cooldown>Intervalo mínimo entre exigências (dias): {0}</ST_Cooldown>
   <ST_MeanDemand>Espera média após cumprir as condições (dias): {0}</ST_MeanDemand>
-  <ST_TileRange>Busca por povoações até {0} quadrículas do mapa-múndi</ST_TileRange>
+  <ST_TileRange>Busca por povoações até {0} quadrículas do mapa mundial</ST_TileRange>
   <ST_TravelRange>e até {0} dias de viagem em caravana</ST_TravelRange>
   <ST_TributeRate>Tributo: riqueza da colónia × {0} ({1}–{2} de prata). Pagamento posterior: × {3}</ST_TributeRate>
   <ST_ProblemDuration>Duração da ameaça (dias): {0}</ST_ProblemDuration>
-  <ST_AttackIntervals>A bateria dispara de {0} em {0} dias. O covil envia saqueadores de {1} em {1} dias.</ST_AttackIntervals>
+  <ST_AttackIntervals>A bateria dispara de {0} em {0} dias. O covil envia atacantes de {1} em {1} dias.</ST_AttackIntervals>
   <ST_RaidFactors>Pontos de ataque do covil × {0}. Pontos de ataque dos canibais × {1}</ST_RaidFactors>
   <ST_CannibalMin>Mínimo de colonos para a ameaça canibal: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>Os canibais devoram o cativo ao fim de {0} dias</ST_CaptiveDuration>
-  <ST_EnableBadge>Ícone de ameaça no mapa-múndi</ST_EnableBadge>
+  <ST_EnableBadge>Ícone de ameaça no mapa mundial</ST_EnableBadge>
   <ST_EnableCrusades>Inquisições</ST_EnableCrusades>
   <ST_CrusadeSolo>Inquisição: fações em paz com o líder podem juntar-se a ele. O líder pode marchar sozinho.</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>A inquisição exige pelo menos {0} fações hostis em paz entre si.</ST_CrusadeMinFactions>
@@ -25,8 +25,8 @@
   <ST_ExpansionRate>Nova povoação a cada {0} dias, em média. Limite: número inicial × {1}</ST_ExpansionRate>
   <ST_EnableLog>Registar decisões (desenvolvimento)</ST_EnableLog>
   <ST_WarningBattery>a artilharia deles bombardeará a sua colónia</ST_WarningBattery>
-  <ST_WarningBeacon>instalarão um emissor psíquico para atormentar a sua gente</ST_WarningBeacon>
-  <ST_WarningLair>os saqueadores deles atacarão repetidamente</ST_WarningLair>
+  <ST_WarningBeacon>instalarão um emissor de zumbido psíquico para atormentar a sua gente</ST_WarningBeacon>
+  <ST_WarningLair>os atacantes deles atacarão repetidamente</ST_WarningLair>
   <ST_WarningCannibals>virão raptar e devorar a sua gente</ST_WarningCannibals>
   <ST_DemandPerson>uma pessoa da sua colónia: um colono, escravo ou prisioneiro</ST_DemandPerson>
   <ST_DemandSilver>{0} de prata</ST_DemandSilver>
@@ -52,7 +52,7 @@ O mensageiro esperará meio dia. Ferir o mensageiro conta como recusa.</ST_Deman
   <ST_ProblemTitle>Povoação ameaçadora: {0}</ST_ProblemTitle>
   <ST_ProblemBody>{0} recebeu a resposta ({1}). Agora {2} é uma povoação ameaçadora: {3}
 
-A ameaça dura {4} dias. {5} Também pode pagar mais tarde no botão da povoação no mapa-múndi.</ST_ProblemBody>
+A ameaça dura {4} dias. {5} Também pode pagar mais tarde no botão da povoação no mapa mundial.</ST_ProblemBody>
   <ST_DestroySettlement>Destrua a povoação para pôr fim à ameaça mais cedo.</ST_DestroySettlement>
   <ST_DestroyEither>Para pôr fim à ameaça mais cedo, destrua a povoação ou esta estrutura: {0}.</ST_DestroyEither>
   <ST_SettlementGone>a povoação deixou de existir</ST_SettlementGone>
@@ -69,12 +69,12 @@ A ameaça dura {4} dias. {5} Também pode pagar mais tarde no botão da povoaç�
   <ST_SourceActive>Destrua a estrutura para pôr fim à ameaça (faltam {0} dias).</ST_SourceActive>
   <ST_SourceInactive>Estrutura inativa.</ST_SourceInactive>
   <ST_BatteryEffect>a artilharia de lá bombardeia a sua colónia de tempos a tempos.</ST_BatteryEffect>
-  <ST_BeaconEffect>o emissor psíquico afeta o humor dos colonos enquanto estiver de pé.</ST_BeaconEffect>
-  <ST_LairEffect>os saqueadores de lá atacam com maior frequência.</ST_LairEffect>
+  <ST_BeaconEffect>o emissor de zumbido psíquico afeta o humor dos colonos enquanto estiver de pé.</ST_BeaconEffect>
+  <ST_LairEffect>os atacantes de lá atacam com maior frequência.</ST_LairEffect>
   <ST_CannibalEffect>o bando vem atrás da sua gente.</ST_CannibalEffect>
   <ST_BatteryShort>bateria</ST_BatteryShort>
-  <ST_BeaconShort>farol psíquico</ST_BeaconShort>
-  <ST_LairShort>covil de saqueadores</ST_LairShort>
+  <ST_BeaconShort>emissor de zumbido psíquico</ST_BeaconShort>
+  <ST_LairShort>covil de atacantes</ST_LairShort>
   <ST_CannibalShort>bando de canibais</ST_CannibalShort>
   <ST_ShellingTitle>Bombardeamento vindo de {0}</ST_ShellingTitle>
   <ST_ShellingBody>A artilharia de {0} ({1}) está a disparar contra a sua colónia. Procure abrigo.</ST_ShellingBody>
@@ -96,7 +96,7 @@ Chegue à povoação a tempo de trazer {1} de volta.</ST_CaptiveTakenBody>
 
 O exército parte de {2} com as seguintes fações: {3}. Dentro de cerca de {4} dias, atacará com todas as forças para saquear a base e matar a sua gente.
 
-Pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
+Pode acompanhar o avanço no mapa mundial.</ST_CrusadeBody>
   <ST_CrusadeDisbanded>O exército da inquisição de {0} dispersou-se.</ST_CrusadeDisbanded>
   <ST_CrusadeArrivedTitle>A inquisição chegou</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>O exército liderado por {0} chegou à sua colónia. Participantes: {1}.</ST_CrusadeArrivedBody>
@@ -128,12 +128,12 @@ Pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
 
 {4} Os donos da carga virão buscá-la mais cedo ou mais tarde.
 
-Se aceitar, as cápsulas caem já e a carga fica para si. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
+Se aceitar, as cápsulas de transporte caem já e a carga fica para si. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Aceitar a largada</ST_ContrabandAccept>
   <ST_ContrabandDecline>Recusar</ST_ContrabandDecline>
   <ST_ContrabandDeclined>O contrabandista leva a carga para outro lado.</ST_ContrabandDeclined>
   <ST_ContrabandDroppedTitle>Contrabando largado</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>As cápsulas do contrabandista caíram perto da sua colónia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
+  <ST_ContrabandDroppedBody>As cápsulas de transporte do contrabandista caíram perto da sua colónia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
   <ST_ContrabandPoliceTitle>{0} exige a carga</ST_ContrabandPoliceTitle>
   <ST_ContrabandPoliceBody>{0} seguiu o rasto da carga roubada ({1}) até à sua colónia e exige que a entregue.
 
@@ -166,14 +166,14 @@ Esperam meio dia pela resposta; o silêncio conta como recusa.</ST_ContrabandPol
   <ST_CrusadeFollowTitle>A inquisição segue atrás</ST_CrusadeFollowTitle>
   <ST_CrusadeFollowBody>A sua colónia partiu, mas a inquisição de {0} não desistiu: {1}. Chegará dentro de cerca de {2} dias.</ST_CrusadeFollowBody>
   <ST_CrusadeFollowLand>marcha para a sua nova casa</ST_CrusadeFollowLand>
-  <ST_CrusadeFollowPods>vai atrás de si em cápsulas de lançamento</ST_CrusadeFollowPods>
+  <ST_CrusadeFollowPods>vai atrás de si em cápsulas de transporte</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>a carga não está toda aqui: {0}</ST_ContrabandCargoMissing>
   <ST_EnableWanted>Colono procurado: uma fação exige a entrega de um dos seus colonos</ST_EnableWanted>
   <ST_WantedSchedule>Procurado: o primeiro após {0} dias, intervalo {1} dias, em média a cada {2} dias</ST_WantedSchedule>
   <ST_WantedFactors>Procurado: recompensa {0} do valor, boa vontade {1}, ataque dos caçadores ×{2}</ST_WantedFactors>
   <ST_ContrabandBuyback>Os donos propõem recomprar: probabilidade {0}, preço {1} do valor</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Combate de caravana com um exército da inquisição: {0} da força dele entra em campo</ST_CrusadeBattleShare>
-  <ST_EnableImperial>Variantes imperiais (Royalty): ataques orbitais, emissores psíquicos, cápsulas de lançamento</ST_EnableImperial>
+  <ST_EnableImperial>Variantes imperiais (Royalty): bombardeamentos orbitais, emissores de zumbido psíquico, cápsulas de transporte</ST_EnableImperial>
   <ST_WantedTitle>Procura-se {0}</ST_WantedTitle>
   <ST_WantedBody>Um enviado de {0}, vindo de {1}, mandou aviso.\n\n{2}\n\nQuerem que entregue {3}. Se entregar, recebe {4} de prata. Ou pague {5} de prata e o caso é arquivado. Se recusar, a boa vontade cai {6} e virão caçadores de prémios.\n\nUm colono entregue fica preso por eles; poderá recuperá-lo mais tarde.</ST_WantedBody>
   <ST_WantedDeserter>{0} já serviu {1} e fugiu. Lá a isso chamam deserção.</ST_WantedDeserter>
@@ -201,14 +201,18 @@ Esperam meio dia pela resposta; o silêncio conta como recusa.</ST_ContrabandPol
   <ST_AttackingCrusade>a atacar a inquisição de {0}</ST_AttackingCrusade>
   <ST_CrusadeNoFighters>nenhum colono aqui é capaz de lutar</ST_CrusadeNoFighters>
   <ST_CrusadeInSettlement>o exército está dentro de uma povoação; apanhe-o na estrada</ST_CrusadeInSettlement>
-  <ST_CrusadeMovedOn>O exército da inquisição seguiu caminho. Alcance-o no mapa-múndi.</ST_CrusadeMovedOn>
+  <ST_CrusadeMovedOn>O exército da inquisição seguiu caminho. Alcance-o no mapa mundial.</ST_CrusadeMovedOn>
   <ST_CrusadeBattleTitle>Combate com a inquisição</ST_CrusadeBattleTitle>
   <ST_CrusadeBattleBody>A sua caravana alcançou o exército da inquisição de {0}. A vanguarda dele, com {1} combatentes, volta-se para a enfrentar. O exército está com {2} da sua força.\n\nCada combatente que abater enfraquece o exército; enquanto o combate durar, a marcha fica parada. Um exército derrotado volta para trás.</ST_CrusadeBattleBody>
   <ST_CrusadeWeakened>A inquisição de {0} perdeu homens no combate e está com {1} da sua força.</ST_CrusadeWeakened>
   <ST_CrusadeBroken>A inquisição de {0} foi derrotada no combate e volta para trás.</ST_CrusadeBroken>
   <ST_CrusadeStrength>Força: {0}</ST_CrusadeStrength>
   <ST_CrusadeFighting>A combater a sua caravana; a marcha está parada.</ST_CrusadeFighting>
-  <ST_OrbitalTitle>Ataque orbital de {0}</ST_OrbitalTitle>
-  <ST_OrbitalBody>{1} chamou uma salva orbital de {0} sobre a sua colónia. Retire a sua gente da zona do alvo.</ST_OrbitalBody>
+  <ST_OrbitalTitle>Bombardeamento orbital de {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} chamou uma salva de bombardeamento orbital de {0} sobre a sua colónia. Retire a sua gente da zona do alvo.</ST_OrbitalBody>
   <ST_DebugNoWanted>Não há agora nenhuma fação ou colono adequado para um caso de procurado.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0} fundou um novo posto avançado: {1}. Com o tempo, tornar-se-á uma povoação completa.</ST_NewOutpost>
+  <ST_OutpostInspect>Posto avançado: torna-se uma povoação completa em {0} dias</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) passou de posto avançado a povoação completa.</ST_OutpostGrown>
+  <ST_OutpostSettings>Novas povoações começam como postos avançados: {0} dias para crescer (0 = desligado), defensores e saque {1}</ST_OutpostSettings>
 </LanguageData>

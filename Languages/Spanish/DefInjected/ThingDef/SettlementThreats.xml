@@ -2,8 +2,8 @@
 <LanguageData>
   <ST_ProblemBattery.label>batería de asedio</ST_ProblemBattery.label>
   <ST_ProblemBattery.description>El cañón pesado con el que el asentamiento bombardea una colonia lejana. Destrúyelo para detener el bombardeo.</ST_ProblemBattery.description>
-  <ST_ProblemBeacon.label>baliza psíquica hostil</ST_ProblemBeacon.label>
-  <ST_ProblemBeacon.description>Un emisor psíquico sintonizado para atormentar a una colonia lejana. Destrúyelo para acabar con su efecto.</ST_ProblemBeacon.description>
-  <ST_ProblemDronerImperial.label>emisor psíquico imperial</ST_ProblemDronerImperial.label>
-  <ST_ProblemDronerImperial.description>Un emisor psíquico imperial apuntado a una colonia lejana. Destrúyelo para acabar con el zumbido psíquico.</ST_ProblemDronerImperial.description>
+  <ST_ProblemBeacon.label>zumbador psíquico hostil</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>Un zumbador psíquico sintonizado para atormentar a una colonia lejana. Destrúyelo para acabar con su efecto.</ST_ProblemBeacon.description>
+  <ST_ProblemDronerImperial.label>zumbador psíquico imperial</ST_ProblemDronerImperial.label>
+  <ST_ProblemDronerImperial.description>Un zumbador psíquico imperial apuntado a una colonia lejana. Destrúyelo para acabar con el zumbido psíquico.</ST_ProblemDronerImperial.description>
 </LanguageData>

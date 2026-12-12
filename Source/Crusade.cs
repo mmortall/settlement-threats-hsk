@@ -43,7 +43,10 @@ namespace SettlementThreats
 		{
 			var result = new List<Faction>();
 			List<Faction> able = Find.FactionManager.AllFactionsListForReading.Where(CanMarch).ToList();
-			Faction leader = forcedLeader ?? able.Where(f => HeresyScore(f) > 0).OrderByDescending(HeresyScore).ThenBy(_ => Rand.Value).FirstOrDefault();
+			// The leader must reach the colony over land; allies march with it. Path checks run only for the best candidates.
+			Map home = Candidates.MainHome();
+			Faction leader = forcedLeader ?? able.Where(f => HeresyScore(f) > 0).OrderByDescending(HeresyScore).ThenBy(_ => Rand.Value)
+				.FirstOrDefault(f => home == null || TryFindRoute(f, home, out _, out _));
 			if (leader == null) { return result; }
 			result.Add(leader);
 			foreach (Faction f in able.Where(f => f != leader).InRandomOrder())

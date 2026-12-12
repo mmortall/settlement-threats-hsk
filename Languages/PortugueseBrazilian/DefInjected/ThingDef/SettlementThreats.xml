@@ -2,8 +2,8 @@
 <LanguageData>
   <ST_ProblemBattery.label>bateria de cerco</ST_ProblemBattery.label>
   <ST_ProblemBattery.description>A arma pesada que o assentamento usa para bombardear uma colônia distante. Destrua-a para deter o bombardeio.</ST_ProblemBattery.description>
-  <ST_ProblemBeacon.label>farol psíquico hostil</ST_ProblemBeacon.label>
-  <ST_ProblemBeacon.description>Um emissor psíquico ajustado para atormentar uma colônia distante. Destrua-o para cessar o efeito.</ST_ProblemBeacon.description>
-  <ST_ProblemDronerImperial.label>emissor psíquico imperial</ST_ProblemDronerImperial.label>
-  <ST_ProblemDronerImperial.description>Um emissor psíquico imperial apontado para uma colônia distante. Destrua-o para cessar o zumbido psíquico.</ST_ProblemDronerImperial.description>
+  <ST_ProblemBeacon.label>drenador psíquico hostil</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>Um drenador psíquico ajustado para atormentar uma colônia distante. Destrua-o para cessar o efeito.</ST_ProblemBeacon.description>
+  <ST_ProblemDronerImperial.label>drenador psíquico imperial</ST_ProblemDronerImperial.label>
+  <ST_ProblemDronerImperial.description>Um drenador psíquico imperial apontado para uma colônia distante. Destrua-o para cessar o zumbido psíquico.</ST_ProblemDronerImperial.description>
 </LanguageData>

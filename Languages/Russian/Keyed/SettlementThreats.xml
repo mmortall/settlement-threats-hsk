@@ -211,4 +211,8 @@
   <ST_OrbitalTitle>Орбитальный удар от {0}</ST_OrbitalTitle>
   <ST_OrbitalBody>{1} вызвали орбитальный залп с {0} по вашей колонии. Уведите людей из зоны удара.</ST_OrbitalBody>
   <ST_DebugNoWanted>Сейчас нет подходящей фракции или колониста для розыска.</ST_DebugNoWanted>
+  <ST_NewOutpost>Фракция «{0}» основала новый аванпост: {1}. Со временем он вырастет в полноценное поселение.</ST_NewOutpost>
+  <ST_OutpostInspect>Аванпост: станет полноценным поселением через {0} дн.</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) вырос из аванпоста в полноценное поселение.</ST_OutpostGrown>
+  <ST_OutpostSettings>Новые поселения начинают как аванпосты: рост {0} дн. (0 = выкл.), защитники и добыча {1}</ST_OutpostSettings>
 </LanguageData>
