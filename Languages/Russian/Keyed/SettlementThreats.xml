@@ -17,9 +17,9 @@
   <ST_EnableBadge>Значок угрозы на карте мира</ST_EnableBadge>
   <ST_EnableCrusades>Инквизиция</ST_EnableCrusades>
   <ST_CrusadeSolo>Инквизиция: предводитель может выступить один, к нему присоединяются фракции, с которыми у него мир.</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>Для похода нужно не менее {0} враждебных фракций, которые не воюют друг с другом.</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>Поход: с дня {0}, богатство от {1}. Минимальный интервал (дн.): {2}, среднее ожидание (дн.): {3}</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Очки атаки в походе × {0}. Время марша: путь каравана × {1}</ST_CrusadeFactors>
+  <ST_CrusadeMinFactions>Для инквизиции нужно не менее {0} враждебных фракций, которые не воюют друг с другом.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Инквизиция: не раньше дня {0}, богатство от {1}. Минимальный интервал (дн.): {2}, среднее ожидание (дн.): {3}</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Очки атаки инквизиции × {0}. Время марша: путь каравана × {1}</ST_CrusadeFactors>
   <ST_LootFactor>Добыча в опасном поселении × {0}</ST_LootFactor>
   <ST_EnableExpansion>Фракции основывают новые поселения</ST_EnableExpansion>
   <ST_ExpansionRate>Новое поселение в среднем каждые {0} дн. Предел: исходное количество × {1}</ST_ExpansionRate>
