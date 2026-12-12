@@ -168,4 +168,47 @@ They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandP
   <ST_CrusadeFollowLand>marches on your new home</ST_CrusadeFollowLand>
   <ST_CrusadeFollowPods>follows you by drop pods</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>the cargo is not all here: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Wanted colonist: a faction asks for one of your colonists</ST_EnableWanted>
+  <ST_WantedSchedule>Wanted: first after {0} days, cooldown {1} days, mean every {2} days</ST_WantedSchedule>
+  <ST_WantedFactors>Wanted: bounty {0} of value, goodwill {1}, hunter raid x{2}</ST_WantedFactors>
+  <ST_ContrabandBuyback>Owners offer to buy back: chance {0}, price {1} of value</ST_ContrabandBuyback>
+  <ST_CrusadeBattleShare>Caravan battle with an inquisition army: {0} of its strength on the field</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Imperial variants (Royalty): orbital strikes, psychic droners, drop pods</ST_EnableImperial>
+  <ST_WantedTitle>{0} is wanted</ST_WantedTitle>
+  <ST_WantedBody>An envoy of {0} from {1} sent word.\n\n{2}\n\nThey want {3} handed over. Hand them over and you get {4} silver. Or pay {5} silver and they drop the case. Refuse and relations fall by {6}, and bounty hunters will come.\n\nA handed-over colonist is held by them; you may get them back later.</ST_WantedBody>
+  <ST_WantedDeserter>{0} once served {1} and ran away. They call it desertion.</ST_WantedDeserter>
+  <ST_WantedCriminal>{0} has a criminal past. {1} says they robbed it.</ST_WantedCriminal>
+  <ST_WantedGrudge>{1} holds a grudge against {0} for an old quarrel.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Hand over {0} (+{1} silver)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Pay {0} silver to close the case</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Refuse</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} is not on a home map, or cannot be taken now</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} was handed over to {1}. You got {2} silver.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0} took {1} silver and dropped the case of {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>you refused to hand over {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>You refused to hand over {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>{0} is angry that you protect {1}. Its bounty of {3} silver is now open: {2} will send hunters for {1}. They want to take them alive.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Bounty hunters: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Hunters of {0} came for {1}. They will try to down and carry them away, and will leave when the job is done.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>The hunters of {0} are leaving: the hunt for {1} is over.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackTitle>{0} wants its cargo back</ST_ContrabandBuybackTitle>
+  <ST_ContrabandBuybackBody>A courier of {0} found the {1} you keep. Instead of a raid they offer to buy it back for {2} silver. Refuse and they will come to take it by force.</ST_ContrabandBuybackBody>
+  <ST_ContrabandSellBack>Sell the cargo back (+{0} silver)</ST_ContrabandSellBack>
+  <ST_ContrabandSoldBack>{0} bought its cargo back for {1} silver.</ST_ContrabandSoldBack>
+  <ST_ContrabandBuybackRefused>{0} will take its cargo by force.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0} got its cargo and is leaving.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Attack the inquisition of {0}</ST_AttackCrusade>
+  <ST_AttackingCrusade>attacking the inquisition of {0}</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>no colonist here can fight</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>the army is inside a settlement; catch it on the road</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>The inquisition army has moved on. Catch up with it on the world map.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Battle with the inquisition</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Your caravan caught the inquisition army of {0}. Its vanguard of {1} fighters turns to meet you. The army is at {2} strength.\n\nEvery fighter you put down weakens the army; it stops its march while the battle lasts. A broken army turns back.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>The inquisition of {0} lost men in battle and is at {1} strength.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>The inquisition of {0} was broken in battle and turns back.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Strength: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Fighting your caravan; the march has stopped.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Orbital strike from {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} called an orbital salvo from {0} on your colony. Get your people out of the target area.</ST_OrbitalBody>
+  <ST_DebugNoWanted>No faction or colonist fits a wanted case now.</ST_DebugNoWanted>
 </LanguageData>

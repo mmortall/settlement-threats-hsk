@@ -4,4 +4,6 @@
   <ST_ProblemBattery.description>Тяжёлое орудие, из которого поселение обстреливает далёкую колонию. Уничтожьте орудие, чтобы прекратить обстрел.</ST_ProblemBattery.description>
   <ST_ProblemBeacon.label>враждебный пси-маяк</ST_ProblemBeacon.label>
   <ST_ProblemBeacon.description>Пси-излучатель, настроенный на далёкую колонию, чтобы мучить её жителей. Уничтожьте его, чтобы устранить эффект.</ST_ProblemBeacon.description>
+  <ST_ProblemDronerImperial.label>имперский пси-излучатель</ST_ProblemDronerImperial.label>
+  <ST_ProblemDronerImperial.description>Имперский пси-излучатель, направленный на далёкую колонию. Уничтожьте его, чтобы прекратить пси-гул.</ST_ProblemDronerImperial.description>
 </LanguageData>

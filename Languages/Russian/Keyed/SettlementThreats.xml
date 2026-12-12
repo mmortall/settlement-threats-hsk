@@ -168,4 +168,47 @@
   <ST_CrusadeFollowLand>войско идёт к вашему новому дому</ST_CrusadeFollowLand>
   <ST_CrusadeFollowPods>войско летит за вами в капсулах</ST_CrusadeFollowPods>
   <ST_ContrabandCargoMissing>груз собран не весь: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Беглый колонист: фракция требует выдать одного из колонистов</ST_EnableWanted>
+  <ST_WantedSchedule>Беглый: первый через {0} дн., перерыв {1} дн., в среднем раз в {2} дн.</ST_WantedSchedule>
+  <ST_WantedFactors>Беглый: награда {0} стоимости, отношения {1}, рейд охотников x{2}</ST_WantedFactors>
+  <ST_ContrabandBuyback>Хозяева предлагают выкуп: шанс {0}, цена {1} стоимости</ST_ContrabandBuyback>
+  <ST_CrusadeBattleShare>Бой каравана с армией инквизиции: в поле выходит {0} её силы</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Имперские варианты (Royalty): орбитальные удары, пси-излучатели, капсулы</ST_EnableImperial>
+  <ST_WantedTitle>{0} в розыске</ST_WantedTitle>
+  <ST_WantedBody>Посланник фракции {0} из поселения {1} передал весть.\n\n{2}\n\nОни требуют выдать {3}. Выдадите — получите {4} серебра. Или заплатите {5} серебра, и дело закроют. Откажете — отношения упадут на {6}, и придут охотники за головами.\n\nВыданный колонист будет у них в плену, его можно будет вернуть позже.</ST_WantedBody>
+  <ST_WantedDeserter>{0} когда-то служил фракции {1} и сбежал. Там это зовут дезертирством.</ST_WantedDeserter>
+  <ST_WantedCriminal>У {0} преступное прошлое. Поселение {1} говорит, что {0} его ограбил.</ST_WantedCriminal>
+  <ST_WantedGrudge>Поселение {1} держит зло на {0} за старую ссору.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Выдать {0} (+{1} серебра)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Заплатить {0} серебра и закрыть дело</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Отказать</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} не на домашней карте или его сейчас нельзя забрать</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} выдан фракции {1}. Получено {2} серебра.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0} взяли {1} серебра и закрыли дело {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>вы отказались выдать {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>Вы не выдали {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>{0} злится, что вы укрываете {1}. Награда в {3} серебра объявлена: {2} пришлёт охотников за {1}. Они хотят взять живым.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Охотники за головами: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Охотники фракции {0} пришли за {1}. Они попробуют свалить и унести цель и уйдут, когда сделают дело.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>Охотники фракции {0} уходят: охота на {1} окончена.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackTitle>{0} хотят вернуть груз</ST_ContrabandBuybackTitle>
+  <ST_ContrabandBuybackBody>Курьер фракции {0} нашёл у вас груз: {1}. Вместо налёта они предлагают выкупить его за {2} серебра. Откажете — придут забрать силой.</ST_ContrabandBuybackBody>
+  <ST_ContrabandSellBack>Продать груз обратно (+{0} серебра)</ST_ContrabandSellBack>
+  <ST_ContrabandSoldBack>{0} выкупили свой груз за {1} серебра.</ST_ContrabandSoldBack>
+  <ST_ContrabandBuybackRefused>{0} заберут груз силой.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0} забрали свой груз и уходят.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Атаковать инквизицию фракции {0}</ST_AttackCrusade>
+  <ST_AttackingCrusade>атакует инквизицию фракции {0}</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>здесь нет колониста, способного драться</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>армия стоит в поселении; перехватите её в пути</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>Армия инквизиции ушла дальше. Догоните её на карте мира.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Бой с инквизицией</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Ваш караван настиг армию инквизиции фракции {0}. Навстречу выходит её авангард: {1} бойцов. Сила армии: {2}.\n\nКаждый сваленный боец ослабляет армию; пока идёт бой, она стоит. Разбитая армия поворачивает назад.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>Инквизиция фракции {0} потеряла людей в бою. Сила армии: {1}.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>Инквизиция фракции {0} разбита в бою и поворачивает назад.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Сила: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Бьётся с вашим караваном; марш остановлен.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Орбитальный удар от {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} вызвали орбитальный залп с {0} по вашей колонии. Уведите людей из зоны удара.</ST_OrbitalBody>
+  <ST_DebugNoWanted>Сейчас нет подходящей фракции или колониста для розыска.</ST_DebugNoWanted>
 </LanguageData>

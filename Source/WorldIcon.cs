@@ -12,9 +12,9 @@ namespace SettlementThreats
 	{
 		private static Texture2D attackIcon;
 
-		public static Texture2D IconFor(ProblemKind kind)
+		public static Texture2D IconFor(ProblemKind kind, Faction faction = null)
 		{
-			ThingDef def = Problems.BuildingDef(kind);
+			ThingDef def = Problems.BuildingDef(kind, faction);
 			if (def?.uiIcon != null && def.uiIcon != BaseContent.BadTex) { return def.uiIcon; }
 			if (attackIcon == null) { attackIcon = ContentFinder<Texture2D>.Get("UI/Commands/Attack", false) ?? BaseContent.BadTex; }
 			return attackIcon;
@@ -41,7 +41,7 @@ namespace SettlementThreats
 				GUI.color = new Color(1f, 0.35f, 0.3f);
 				Widgets.DrawBox(r, 1);
 				GUI.color = Color.white;
-				GUI.DrawTexture(r.ContractedBy(r.width * 0.12f), IconFor(p.kind), ScaleMode.ScaleToFit);
+				GUI.DrawTexture(r.ContractedBy(r.width * 0.12f), IconFor(p.kind, p.faction), ScaleMode.ScaleToFit);
 			}
 			GUI.color = Color.white;
 		}

@@ -76,12 +76,26 @@ namespace SettlementThreats
 		}
 
 		// Combat Extended: a gun made after spawn starts with an empty magazine. Fill it, if CE is there.
-		private static void LoadCeAmmo(ThingWithComps w)
+		// Also puts two more magazines of the same ammo in the pawn's inventory, so a launcher is not empty after one load.
+		private static void LoadCeAmmo(ThingWithComps w, Pawn holder)
 		{
 			ThingComp ammo = w.AllComps.FirstOrDefault(c => c.GetType().Name == "CompAmmoUser");
 			if (ammo == null) { return; }
-			try { AccessTools.GetDeclaredMethods(ammo.GetType()).FirstOrDefault(m => m.Name == "ResetAmmoCount" && m.GetParameters().Length == 1)?.Invoke(ammo, new object[] { null }); }
-			catch (Exception e) { ThreatsComponent.Log("CE ammo reset failed: " + e.Message); }
+			try
+			{
+				AccessTools.GetDeclaredMethods(ammo.GetType()).FirstOrDefault(m => m.Name == "ResetAmmoCount" && m.GetParameters().Length == 1)?.Invoke(ammo, new object[] { null });
+				var type = ammo.GetType();
+				ThingDef ammoDef = AccessTools.Property(type, "CurrentAmmo")?.GetValue(ammo) as ThingDef;
+				object mag = AccessTools.Property(type, "MagSize")?.GetValue(ammo);
+				int count = Mathf.Max(1, mag is int m ? m : 1) * 2;
+				if (ammoDef != null && holder?.inventory != null)
+				{
+					Thing spare = ThingMaker.MakeThing(ammoDef);
+					spare.stackCount = Mathf.Min(count, Mathf.Max(1, ammoDef.stackLimit));
+					holder.inventory.innerContainer.TryAdd(spare);
+				}
+			}
+			catch (Exception e) { ThreatsComponent.Log("CE ammo setup failed: " + e.Message); }
 		}
 
 		// Part of the leader's raiders get incendiary weapons: molotovs, or an incendiary launcher where the tech allows.
@@ -90,15 +104,18 @@ namespace SettlementThreats
 			ThingDef molotov = DefDatabase<ThingDef>.GetNamedSilentFail("Weapon_GrenadeMolotov");
 			ThingDef launcher = DefDatabase<ThingDef>.GetNamedSilentFail("Gun_IncendiaryLauncher");
 			int armed = 0;
-			foreach (Pawn p in raiders)
+			// About a third get fire, and at least one when anyone can fight.
+			List<Pawn> able = raiders.Where(p => p.equipment != null && !p.WorkTagIsDisabled(WorkTags.Violent)).ToList();
+			Pawn sure = able.RandomElementWithFallback();
+			foreach (Pawn p in able)
 			{
-				if (p.equipment == null || p.WorkTagIsDisabled(WorkTags.Violent) || !Rand.Chance(0.35f)) { continue; }
+				if (p != sure && !Rand.Chance(0.35f)) { continue; }
 				ThingDef def = tech >= TechLevel.Industrial && launcher != null && Rand.Chance(0.4f) ? launcher : molotov;
 				if (def == null) { continue; }
 				p.equipment.DestroyAllEquipment();
 				var w = (ThingWithComps)ThingMaker.MakeThing(def, def.MadeFromStuff ? GenStuff.DefaultStuffFor(def) : null);
 				p.equipment.AddEquipment(w);
-				LoadCeAmmo(w);
+				LoadCeAmmo(w, p);
 				armed++;
 			}
 			return armed;

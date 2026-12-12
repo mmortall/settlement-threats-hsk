@@ -48,4 +48,19 @@
 			<MaxHitPoints>600</MaxHitPoints>
 		</statBases>
 	</ThingDef>
+
+	<!-- Imperial-tech factions (Royalty): the beacon is a psychic droner and drives a real psychic drone. -->
+	<ThingDef ParentName="ST_ProblemBuildingBase" MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>ST_ProblemDronerImperial</defName>
+		<label>imperial psychic droner</label>
+		<description>An imperial psychic droner aimed at a distant colony. Destroy it to end the drone.</description>
+		<graphicData>
+			<texPath>Things/Building/Misc/PsychicDroner</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2.6,2.6)</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>900</MaxHitPoints>
+		</statBases>
+	</ThingDef>
 </Defs>

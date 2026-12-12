@@ -23,4 +23,50 @@
 		<letterLabelFriendly>Friendlies</letterLabelFriendly>
 		<arrivalTextFriendly>They are moving in.</arrivalTextFriendly>
 	</RaidStrategyDef>
+
+	<!-- Wanted colonist: bounty hunters down one named colonist, carry them off and leave. Forced only. -->
+	<RaidStrategyDef>
+		<defName>ST_BountyHunt</defName>
+		<workerClass>SettlementThreats.RaidStrategyWorker_BountyHunt</workerClass>
+		<selectionWeightPerPointsCurve>
+			<points>
+				<li>(0, 0)</li>
+			</points>
+		</selectionWeightPerPointsCurve>
+		<pointsFactorCurve>
+			<points>
+				<li>0, 1</li>
+			</points>
+		</pointsFactorCurve>
+		<arriveModes>
+			<li>EdgeWalkIn</li>
+		</arriveModes>
+		<letterLabelEnemy>Bounty hunters</letterLabelEnemy>
+		<arrivalTextEnemy>They have come for one of your people. They will take them alive if they can and leave.</arrivalTextEnemy>
+		<letterLabelFriendly>Friendlies</letterLabelFriendly>
+		<arrivalTextFriendly>They are moving in.</arrivalTextFriendly>
+	</RaidStrategyDef>
+
+	<!-- Contraband owners: fight their way to the stolen cargo, carry it off and leave. Forced only. -->
+	<RaidStrategyDef>
+		<defName>ST_GrabCargo</defName>
+		<workerClass>SettlementThreats.RaidStrategyWorker_GrabCargo</workerClass>
+		<selectionWeightPerPointsCurve>
+			<points>
+				<li>(0, 0)</li>
+			</points>
+		</selectionWeightPerPointsCurve>
+		<pointsFactorCurve>
+			<points>
+				<li>0, 1</li>
+			</points>
+		</pointsFactorCurve>
+		<arriveModes>
+			<li>EdgeWalkIn</li>
+		</arriveModes>
+		<letterLabelEnemy>Cargo raid</letterLabelEnemy>
+		<arrivalTextEnemy>They have come for their cargo. They will carry it off and leave.</arrivalTextEnemy>
+		<letterLabelFriendly>Friendlies</letterLabelFriendly>
+		<arrivalTextFriendly>They are moving in.</arrivalTextFriendly>
+	</RaidStrategyDef>
 </Defs>

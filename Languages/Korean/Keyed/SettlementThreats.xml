@@ -15,11 +15,11 @@
   <ST_CannibalMin>식인종 위협이 발생하는 최소 정착민 수: {0}명</ST_CannibalMin>
   <ST_CaptiveDuration>식인종이 포로를 잡아먹기까지 {0}일</ST_CaptiveDuration>
   <ST_EnableBadge>세계 지도에 위협 아이콘 표시</ST_EnableBadge>
-  <ST_EnableCrusades>성전</ST_EnableCrusades>
-  <ST_CrusadeSolo>성전: 지도 세력과 평화 관계인 세력이 합류합니다. 지도 세력은 단독 출정할 수 있습니다.</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>성전에는 서로 평화 관계인 적대 세력이 최소 {0}개 필요합니다.</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>성전: {0}일째부터, 최소 재산 {1}, 최소 간격 {2}일, 평균 대기 {3}일</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>성전 습격 점수 × {0}. 행군 시간: 대상단 이동 시간 × {1}</ST_CrusadeFactors>
+  <ST_EnableCrusades>이단심문</ST_EnableCrusades>
+  <ST_CrusadeSolo>이단심문: 지도 세력과 평화 관계인 세력이 합류합니다. 지도 세력은 단독 출정할 수 있습니다.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>이단심문에는 서로 평화 관계인 적대 세력이 최소 {0}개 필요합니다.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>이단심문: {0}일째부터, 최소 재산 {1}, 최소 간격 {2}일, 평균 대기 {3}일</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>이단심문 습격 점수 × {0}. 행군 시간: 대상단 이동 시간 × {1}</ST_CrusadeFactors>
   <ST_LootFactor>위협 정착지의 전리품 × {0}</ST_LootFactor>
   <ST_EnableExpansion>세력이 새 정착지를 건설함</ST_EnableExpansion>
   <ST_ExpansionRate>평균 {0}일마다 새 정착지 건설. 최대 초기 정착지 수 × {1}</ST_ExpansionRate>
@@ -89,18 +89,18 @@
   <ST_CaptiveLocationFallback>자신들의 정착지</ST_CaptiveLocationFallback>
   <ST_FoundTitle>{0} 발견</ST_FoundTitle>
   <ST_FoundBody>{0}은(는) 살아 있으며 {1}에서 {2} 세력에 붙잡혀 있습니다. 구출하십시오.</ST_FoundBody>
-  <ST_CrusadeTitle>성전</ST_CrusadeTitle>
+  <ST_CrusadeTitle>이단심문</ST_CrusadeTitle>
   <ST_CrusadeIdeology>적의 대사제들은 {0} 사상이 {1}에 대한 이단이라고 선포했습니다.</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>적은 식민지를 이단으로 규정하고 불태우려 합니다.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>{0} 세력이 식민지에 대한 성전을 선포했습니다. {1}
+  <ST_CrusadeBody>{0} 세력이 식민지에 대한 이단심문을 선포했습니다. {1}
 
 연합군이 {2}에서 출발합니다. 참여 세력: {3}. 약 {4}일 뒤 도착하여 총공격으로 기지를 약탈하고 주민들을 죽이려 합니다.
 
 세계 지도에서 이동 경로를 확인할 수 있습니다.</ST_CrusadeBody>
-  <ST_CrusadeDisbanded>{0} 세력의 성전군이 해산했습니다.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>성전군 도착</ST_CrusadeArrivedTitle>
-  <ST_CrusadeArrivedBody>{0} 세력이 이끄는 성전군이 식민지에 도착했습니다. 참여 세력: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>성전 목표: {0}</ST_CrusadeInspect>
+  <ST_CrusadeDisbanded>{0} 세력의 이단심문군이 해산했습니다.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>이단심문군 도착</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>{0} 세력이 이끄는 이단심문군이 식민지에 도착했습니다. 참여 세력: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>이단심문 목표: {0}</ST_CrusadeInspect>
   <ST_YourColony>내 식민지</ST_YourColony>
   <ST_CrusadeArmies>참여 세력: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>{0}일 뒤 도착</ST_CrusadeArrival>
@@ -112,5 +112,5 @@
   <ST_RewardBody>{0} 세력이 이곳에 {2} 소속의 부상당한 포로 {1}명을 가두고 있습니다: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>적대 정착지가 없습니다.</ST_DebugNoSettlement>
   <ST_DebugEnded>디버그 조작</ST_DebugEnded>
-  <ST_DebugNoCrusade>성전 개시 불가: 서로 평화 관계인 적대 세력과 이동 경로가 필요합니다. 디버그 기록을 켜고 확인하십시오.</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>이단심문 개시 불가: 서로 평화 관계인 적대 세력과 이동 경로가 필요합니다. 디버그 기록을 켜고 확인하십시오.</ST_DebugNoCrusade>
 </LanguageData>

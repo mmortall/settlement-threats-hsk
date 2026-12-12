@@ -15,11 +15,11 @@
   <ST_CannibalMin>Mínimo de colonos para a ameaça canibal: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>Os canibais devoram o cativo após {0} dias</ST_CaptiveDuration>
   <ST_EnableBadge>Ícone de ameaça no mapa-múndi</ST_EnableBadge>
-  <ST_EnableCrusades>Cruzadas</ST_EnableCrusades>
-  <ST_CrusadeSolo>Cruzada: facções em paz com o líder podem se juntar a ele. O líder pode marchar sozinho.</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>A cruzada exige pelo menos {0} facções hostis em paz entre si.</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>Cruzada: a partir do dia {0}, riqueza mínima {1}, intervalo mínimo {2} dias, espera média {3} dias</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Pontos de ataque da cruzada × {0}. Tempo de marcha: viagem de caravana × {1}</ST_CrusadeFactors>
+  <ST_EnableCrusades>Inquisições</ST_EnableCrusades>
+  <ST_CrusadeSolo>Inquisição: facções em paz com o líder podem se juntar a ele. O líder pode marchar sozinho.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>A inquisição exige pelo menos {0} facções hostis em paz entre si.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Inquisição: a partir do dia {0}, riqueza mínima {1}, intervalo mínimo {2} dias, espera média {3} dias</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Pontos de ataque da inquisição × {0}. Tempo de marcha: viagem de caravana × {1}</ST_CrusadeFactors>
   <ST_LootFactor>Saque no assentamento ameaçador × {0}</ST_LootFactor>
   <ST_EnableExpansion>Facções fundam novos assentamentos</ST_EnableExpansion>
   <ST_ExpansionRate>Novo assentamento a cada {0} dias, em média. Limite: quantidade inicial × {1}</ST_ExpansionRate>
@@ -89,18 +89,18 @@ Chegue ao assentamento a tempo de trazer {1} de volta.</ST_CaptiveTakenBody>
   <ST_CaptiveLocationFallback>seu próprio assentamento</ST_CaptiveLocationFallback>
   <ST_FoundTitle>Localização de {0}</ST_FoundTitle>
   <ST_FoundBody>{0} ainda está com vida em {1}, sob poder de {2}. Resgate essa pessoa.</ST_FoundBody>
-  <ST_CrusadeTitle>Cruzada</ST_CrusadeTitle>
+  <ST_CrusadeTitle>Inquisição</ST_CrusadeTitle>
   <ST_CrusadeIdeology>Seus sumos sacerdotes dizem que {0} é uma heresia contra {1}.</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>Eles chamam sua colônia de herética e querem reduzi-la a cinzas.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>{0} declara uma cruzada contra sua colônia. {1}
+  <ST_CrusadeBody>{0} declara uma inquisição contra sua colônia. {1}
 
 O exército parte de {2} com as seguintes facções: {3}. Em cerca de {4} dias, atacará com todas as forças para saquear a base e matar seu povo.
 
 Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
-  <ST_CrusadeDisbanded>O exército da cruzada de {0} se dispersou.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>A cruzada chegou</ST_CrusadeArrivedTitle>
+  <ST_CrusadeDisbanded>O exército da inquisição de {0} se dispersou.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>A inquisição chegou</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>O exército liderado por {0} chegou à sua colônia. Participantes: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>Cruzada contra {0}</ST_CrusadeInspect>
+  <ST_CrusadeInspect>Inquisição contra {0}</ST_CrusadeInspect>
   <ST_YourColony>sua colônia</ST_YourColony>
   <ST_CrusadeArmies>Exércitos: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>Chegada em {0} dias</ST_CrusadeArrival>
@@ -112,5 +112,5 @@ Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
   <ST_RewardBody>{0} mantém aqui {1} cativos feridos de {2}: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>Nenhum assentamento hostil.</ST_DebugNoSettlement>
   <ST_DebugEnded>depuração</ST_DebugEnded>
-  <ST_DebugNoCrusade>Sem cruzada: são necessárias facções hostis suficientes em paz entre si e uma rota. Ative e consulte o registro de depuração.</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>Sem inquisição: são necessárias facções hostis suficientes em paz entre si e uma rota. Ative e consulte o registro de depuração.</ST_DebugNoCrusade>
 </LanguageData>

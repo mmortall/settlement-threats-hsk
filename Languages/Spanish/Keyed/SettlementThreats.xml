@@ -15,11 +15,11 @@
   <ST_CannibalMin>Mínimo de colonos para la amenaza caníbal: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>Los caníbales devoran al cautivo al cabo de {0} días</ST_CaptiveDuration>
   <ST_EnableBadge>Icono de amenaza en el mapa mundial</ST_EnableBadge>
-  <ST_EnableCrusades>Cruzadas</ST_EnableCrusades>
-  <ST_CrusadeSolo>Cruzada: las facciones en paz con el líder pueden unirse. El líder puede marchar solo.</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>La cruzada exige al menos {0} facciones hostiles en paz entre sí.</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>Cruzada: desde el día {0}, riqueza mínima {1}, intervalo mínimo {2} días, espera media {3} días</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Puntos de ataque de la cruzada × {0}. Tiempo de marcha: viaje en caravana × {1}</ST_CrusadeFactors>
+  <ST_EnableCrusades>Inquisiciones</ST_EnableCrusades>
+  <ST_CrusadeSolo>Inquisición: las facciones en paz con el líder pueden unirse. El líder puede marchar solo.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>La inquisición exige al menos {0} facciones hostiles en paz entre sí.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Inquisición: desde el día {0}, riqueza mínima {1}, intervalo mínimo {2} días, espera media {3} días</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Puntos de ataque de la inquisición × {0}. Tiempo de marcha: viaje en caravana × {1}</ST_CrusadeFactors>
   <ST_LootFactor>Botín en el asentamiento amenazante × {0}</ST_LootFactor>
   <ST_EnableExpansion>Las facciones fundan nuevos asentamientos</ST_EnableExpansion>
   <ST_ExpansionRate>Un nuevo asentamiento cada {0} días de media. Límite: cantidad inicial × {1}</ST_ExpansionRate>
@@ -89,18 +89,18 @@ Llega a tiempo al asentamiento para traer a {1} de vuelta.</ST_CaptiveTakenBody>
   <ST_CaptiveLocationFallback>su propio asentamiento</ST_CaptiveLocationFallback>
   <ST_FoundTitle>Localización de {0}</ST_FoundTitle>
   <ST_FoundBody>{0} sigue con vida en {1}, en manos de {2}. Rescata a esa persona.</ST_FoundBody>
-  <ST_CrusadeTitle>Cruzada</ST_CrusadeTitle>
+  <ST_CrusadeTitle>Inquisición</ST_CrusadeTitle>
   <ST_CrusadeIdeology>Sus sumos sacerdotes proclaman que {0} es una herejía contra {1}.</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>Consideran herética tu colonia y quieren reducirla a cenizas.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>{0} declara una cruzada contra tu colonia. {1}
+  <ST_CrusadeBody>{0} declara una inquisición contra tu colonia. {1}
 
 El ejército parte de {2}. Facciones participantes: {3}. Llegará en unos {4} días y atacará con todas sus fuerzas para saquear tu base y matar a tu gente.
 
 Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
-  <ST_CrusadeDisbanded>El ejército de la cruzada de {0} se ha dispersado.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>La cruzada ha llegado</ST_CrusadeArrivedTitle>
+  <ST_CrusadeDisbanded>El ejército de la inquisición de {0} se ha dispersado.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>La inquisición ha llegado</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>El ejército que dirige {0} ha llegado a tu colonia. Participantes: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>Cruzada contra {0}</ST_CrusadeInspect>
+  <ST_CrusadeInspect>Inquisición contra {0}</ST_CrusadeInspect>
   <ST_YourColony>tu colonia</ST_YourColony>
   <ST_CrusadeArmies>Ejércitos: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>Llegada en {0} días</ST_CrusadeArrival>
@@ -112,5 +112,5 @@ Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
   <ST_RewardBody>{0} retiene aquí a {1} cautivos heridos de {2}: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>No hay ningún asentamiento hostil.</ST_DebugNoSettlement>
   <ST_DebugEnded>depuración</ST_DebugEnded>
-  <ST_DebugNoCrusade>No hay cruzada: hacen falta suficientes facciones hostiles en paz entre sí y una ruta. Activa y consulta el registro de depuración.</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>No hay inquisición: hacen falta suficientes facciones hostiles en paz entre sí y una ruta. Activa y consulta el registro de depuración.</ST_DebugNoCrusade>
 </LanguageData>

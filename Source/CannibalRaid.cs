@@ -24,11 +24,13 @@ namespace SettlementThreats
 		public int maxCaptives;
 		public int taken;
 		public List<Pawn> carried = new List<Pawn>();
+		// Bounty hunters: only this pawn is taken; the raid leaves once it is taken or dead.
+		public Pawn target;
 
 		public LordJob_CannibalRaid() { }
 		public LordJob_CannibalRaid(Faction faction, int maxCaptives) { this.faction = faction; this.maxCaptives = maxCaptives; }
 
-		public bool Satisfied => maxCaptives > 0 && taken >= maxCaptives;
+		public bool Satisfied => (maxCaptives > 0 && taken >= maxCaptives) || (target != null && (target.Dead || target.Destroyed));
 		public int Remaining => maxCaptives - taken - carried.Count;
 
 		// Moves carried victims that reached the kidnapped list into the taken count.
@@ -57,7 +59,7 @@ namespace SettlementThreats
 			graph.AddTransition(leave);
 			var done = new Transition(assault, exit);
 			done.AddTrigger(new Trigger_TickCondition(() => { UpdateTaken(); return Satisfied; }, 60));
-			done.AddPreAction(new TransitionAction_Message("ST_CannibalsLeaving".Translate(faction?.Name), MessageTypeDefOf.NegativeEvent));
+			done.AddPreAction(new TransitionAction_Message(target != null ? "ST_HuntersLeaving".Translate(faction?.Name, target.LabelShort) : "ST_CannibalsLeaving".Translate(faction?.Name), MessageTypeDefOf.NegativeEvent));
 			graph.AddTransition(done);
 			return graph;
 		}
@@ -68,6 +70,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref maxCaptives, "maxCaptives");
 			Scribe_Values.Look(ref taken, "taken");
 			Scribe_Collections.Look(ref carried, "carried", LookMode.Reference);
+			Scribe_References.Look(ref target, "target");
 			if (Scribe.mode == LoadSaveMode.PostLoadInit) { carried ??= new List<Pawn>(); carried.RemoveAll(x => x == null); }
 		}
 	}
@@ -99,7 +102,14 @@ namespace SettlementThreats
 			{
 				if (job0 != null && job0.Remaining <= 0) { break; }
 				if (!p.Spawned || p.Downed || p.CurJobDef == JobDefOf.Kidnap || p.carryTracker.CarriedThing != null) { continue; }
-				if (!KidnapAIUtility.TryFindGoodKidnapVictim(p, KidnapSearchRadius, out Pawn victim, taken)) { continue; }
+				Pawn victim;
+				if (job0?.target != null)
+				{
+					victim = job0.target;
+					if (!victim.Spawned || victim.Map != p.Map || !victim.Downed || taken.Contains(victim)) { break; }
+					if (!p.CanReserveAndReach(victim, PathEndMode.OnCell, Danger.Deadly)) { continue; }
+				}
+				else if (!KidnapAIUtility.TryFindGoodKidnapVictim(p, KidnapSearchRadius, out victim, taken)) { continue; }
 				if (!RCellFinder.TryFindBestExitSpot(p, out IntVec3 exit)) { continue; }
 				Job job = JobMaker.MakeJob(JobDefOf.Kidnap, victim, exit);
 				job.count = 1;

@@ -24,6 +24,8 @@ namespace SettlementThreats
 		public int lastCrusadeTick = -999999;
 		public ContrabandRun contraband;
 		public int lastContrabandTick = -999999;
+		public WantedRun wanted;
+		public int lastWantedTick = -999999;
 		private int nextNewSettlementCheck;
 		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
 		public Dictionary<Faction, int> StartCounts => startCounts;
@@ -46,7 +48,7 @@ namespace SettlementThreats
 				if (pending.messenger == null || pending.messenger.Dead || pending.messenger.Destroyed) { Refuse("ST_MessengerDied".Translate()); }
 				else if (now > pending.deadlineTick) { Refuse("ST_NoAnswer".Translate()); }
 			}
-			envoys.RemoveWhere(p => p == null || p.Destroyed || p.Dead || !p.Spawned);
+			envoys.RemoveWhere(p => p == null || p.Destroyed || p.Dead || !p.SpawnedOrAnyParentSpawned);
 
 			foreach (Problem p in problems.ToList()) { TickProblem(p, now); }
 			TickCaptives(now);
@@ -54,6 +56,11 @@ namespace SettlementThreats
 			if (st.contrabandEnabled && contraband == null && pending == null && CanContrabandNow(now) && Rand.MTBEventOccurs(st.contrabandMtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
 				Contraband.TryStart(null, null);
+			}
+			WantedColonist.Tick(now);
+			if (st.wantedEnabled && wanted == null && CanWantedNow(now) && Rand.MTBEventOccurs(st.wantedMtbDays, GenDate.TicksPerDay, CheckInterval))
+			{
+				WantedColonist.TryStart(null, null);
 			}
 
 			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now) && Rand.MTBEventOccurs(st.mtbDays, GenDate.TicksPerDay, CheckInterval))
@@ -88,6 +95,14 @@ namespace SettlementThreats
 			return Candidates.MainHome() != null
 				&& GenDate.DaysPassedSinceSettleFloat >= st.contrabandMinDays
 				&& now - lastContrabandTick >= st.contrabandCooldownDays * GenDate.TicksPerDay;
+		}
+
+		public bool CanWantedNow(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			return Candidates.MainHome() != null
+				&& GenDate.DaysPassedSinceSettleFloat >= st.wantedMinDays
+				&& now - lastWantedTick >= st.wantedCooldownDays * GenDate.TicksPerDay;
 		}
 
 		// Late and very rare: after crusadeMinDays and crusadeMinWealth, one at a time, crusadeCooldownDays apart.
@@ -189,7 +204,7 @@ namespace SettlementThreats
 			p.nextActionTick = now + FirstDelay(kind);
 			problems.Add(p);
 			Problems.OnStart(p);
-			string resolution = Problems.BuildingDef(kind) is ThingDef building
+			string resolution = Problems.BuildingDef(p) is ThingDef building
 				? "ST_DestroyEither".Translate(building.label)
 				: "ST_DestroySettlement".Translate();
 			var body = "ST_ProblemBody".Translate(s.Faction.Name, why, s.LabelCap, Problems.Describe(kind),
@@ -276,6 +291,8 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref lastCrusadeTick, "lastCrusadeTick", -999999);
 			Scribe_Deep.Look(ref contraband, "contraband");
 			Scribe_Values.Look(ref lastContrabandTick, "lastContrabandTick", -999999);
+			Scribe_Deep.Look(ref wanted, "wanted");
+			Scribe_Values.Look(ref lastWantedTick, "lastWantedTick", -999999);
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
@@ -298,6 +315,9 @@ namespace SettlementThreats
 		public static LetterDef ST_TributeDemand;
 		public static LetterDef ST_ContrabandChoice;
 		public static LetterDef ST_CrusadeHerald;
+		public static LetterDef ST_WantedChoice;
+		public static RaidStrategyDef ST_BountyHunt;
+		public static RaidStrategyDef ST_GrabCargo;
 		public static ThingDef ST_FireBarrage;
 		public static GameConditionDef ST_HostileBeacon;
 		public static ThingDef ST_ProblemBattery;

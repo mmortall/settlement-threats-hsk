@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_BountyHunt.letterLabelEnemy>Охотники за головами</ST_BountyHunt.letterLabelEnemy>
+  <ST_BountyHunt.arrivalTextEnemy>Они пришли за одним из ваших людей. Постараются взять живым и уйти.</ST_BountyHunt.arrivalTextEnemy>
+  <ST_BountyHunt.letterLabelFriendly>Союзники</ST_BountyHunt.letterLabelFriendly>
+  <ST_BountyHunt.arrivalTextFriendly>Они выдвигаются.</ST_BountyHunt.arrivalTextFriendly>
+  <ST_GrabCargo.letterLabelEnemy>Налёт за грузом</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.arrivalTextEnemy>Они пришли за своим грузом. Заберут его и уйдут.</ST_GrabCargo.arrivalTextEnemy>
+  <ST_GrabCargo.letterLabelFriendly>Союзники</ST_GrabCargo.letterLabelFriendly>
+  <ST_GrabCargo.arrivalTextFriendly>Они выдвигаются.</ST_GrabCargo.arrivalTextFriendly>
+</LanguageData>

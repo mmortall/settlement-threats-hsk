@@ -5,6 +5,7 @@ using RimWorld;
 using RimWorld.Planet;
 using UnityEngine;
 using Verse;
+using Verse.AI.Group;
 
 namespace SettlementThreats
 {
@@ -132,6 +133,13 @@ namespace SettlementThreats
 		public bool lastBarrage;
 		// Tick the colony's map went missing with no new home yet (gravship in flight); -1 when not waiting.
 		public int lostTick = -1;
+		// Share of the army still fighting fit (1 = full); caravan battles wear it down.
+		public float strength = 1f;
+		// A caravan battle in progress: its map, the army's pawns there and how many of them are out.
+		public Map battleMap;
+		public List<Pawn> battlePawns = new List<Pawn>();
+		public int battleLost;
+		public const float DisbandStrength = 0.2f;
 		private const int WaitForHomeTicks = 15 * GenDate.TicksPerDay;
 
 		public bool CanHandOverAccused => accused != null && !accused.Dead && !accused.Destroyed && accused.Spawned && accused.Map == target && accused.IsFreeColonist;
@@ -168,6 +176,14 @@ namespace SettlementThreats
 		{
 			base.TickInterval(delta);
 			if (arrived || nodes.Count < 2) { return; }
+			if (battlePawns.Count > 0)
+			{
+				// The march waits while the army fights a caravan.
+				startTick += delta;
+				if (battleMap != null && Find.Maps.Contains(battleMap)) { CountLosses(); return; }
+				EndBattle();
+				if (Destroyed) { return; }
+			}
 			int i = Mathf.Min(Mathf.RoundToInt(NodePos), nodes.Count - 1);
 			if (Tile != nodes[i]) { Tile = nodes[i]; }
 			CheckMembers();
@@ -241,6 +257,98 @@ namespace SettlementThreats
 			return true;
 		}
 
+		public FloatMenuAcceptanceReport CanBeAttackedBy(Caravan caravan)
+		{
+			if (Destroyed || arrived || battlePawns.Count > 0 || Faction == null || !Faction.HostileTo(Faction.OfPlayer)) { return false; }
+			if (caravan == null || !caravan.PawnsListForReading.Any(p => p.IsColonist && !p.Downed && !p.WorkTagIsDisabled(WorkTags.Violent)))
+			{
+				return FloatMenuAcceptanceReport.WithFailReason("ST_CrusadeNoFighters".Translate());
+			}
+			// Inside a settlement the fight would land on that settlement's map; catch the army on the road.
+			if (Find.WorldObjects.MapParentAt(Tile) != null || (InReach(caravan) && Find.WorldObjects.MapParentAt(caravan.Tile) != null))
+			{
+				return FloatMenuAcceptanceReport.WithFailReason("ST_CrusadeInSettlement".Translate());
+			}
+			return true;
+		}
+
+		public bool InReach(Caravan caravan) => caravan != null && Find.WorldGrid.ApproxDistanceInTiles(caravan.Tile, Tile) <= 3f;
+
+		public override IEnumerable<FloatMenuOption> GetFloatMenuOptions(Caravan caravan)
+		{
+			foreach (FloatMenuOption o in base.GetFloatMenuOptions(caravan)) { yield return o; }
+			foreach (FloatMenuOption o in CaravanArrivalActionUtility.GetFloatMenuOptions(() => CanBeAttackedBy(caravan), () => new CaravanArrivalAction_AttackCrusade(this), "ST_AttackCrusade".Translate(Faction?.Name), caravan, Tile, this))
+			{
+				yield return o;
+			}
+		}
+
+		// Points of the army's vanguard that meets a caravan; members share them as in Arrive.
+		public float BattlePoints(Faction f)
+		{
+			Map home = target ?? Candidates.MainHome();
+			float total = (home != null ? StorytellerUtility.DefaultThreatPointsNow(home) : 1000f) * SettlementThreatsMod.Settings.crusadePointsFactor * strength * SettlementThreatsMod.Settings.crusadeBattleShare;
+			float share = f == Faction ? 1.5f : 1f;
+			return Mathf.Max(f.def.MinPointsToGeneratePawnGroup(PawnGroupKindDefOf.Combat) * 1.05f, total * share / (members.Count + 0.5f));
+		}
+
+		// The caravan caught the army: its vanguard fights the caravan on a temporary map. Returns the map, or null.
+		public Map StartBattle(Caravan caravan)
+		{
+			if (!CanBeAttackedBy(caravan).Accepted) { return null; }
+			var byFaction = new List<(Faction f, List<Pawn> pawns)>();
+			foreach (Faction f in members)
+			{
+				var parms = new PawnGroupMakerParms { groupKind = PawnGroupKindDefOf.Combat, tile = caravan.Tile, faction = f, points = BattlePoints(f), generateFightersOnly = true };
+				List<Pawn> pawns = PawnGroupMakerUtility.GeneratePawns(parms).ToList();
+				if (pawns.Count > 0) { byFaction.Add((f, pawns)); }
+			}
+			var all = byFaction.SelectMany(x => x.pawns).ToList();
+			if (all.Count == 0) { ThreatsComponent.Log($"crusade battle: no pawns generated for {Faction.Name}"); return null; }
+			if (Faction.def.techLevel <= TechLevel.Medieval || Rand.Chance(0.5f))
+			{
+				CrusadeReasons.ArmWithFire(byFaction.Where(x => x.f == Faction).SelectMany(x => x.pawns).ToList(), Faction.def.techLevel);
+			}
+			Map map = CaravanIncidentUtility.SetupCaravanAttackMap(caravan, all, true);
+			foreach (var (f, pawns) in byFaction)
+			{
+				LordMaker.MakeNewLord(f, new LordJob_AssaultColony(f, true, false), map, pawns);
+			}
+			battleMap = map;
+			battlePawns = all;
+			battleLost = 0;
+			Find.LetterStack.ReceiveLetter("ST_CrusadeBattleTitle".Translate(), "ST_CrusadeBattleBody".Translate(Faction.Name, all.Count, strength.ToStringPercent()), LetterDefOf.ThreatBig, new LookTargets(all), Faction);
+			ThreatsComponent.Log($"crusade battle: {all.Count} pawns of {byFaction.Count} factions, strength {strength:F2}");
+			return map;
+		}
+
+		private static bool OutOfFight(Pawn p) => p == null || p.Dead || p.Destroyed || p.Downed || p.IsPrisonerOfColony || p.Faction == Faction.OfPlayer;
+
+		public void CountLosses()
+		{
+			battleLost = Mathf.Max(battleLost, battlePawns.Count(OutOfFight));
+		}
+
+		// The battle map is gone: the army loses its vanguard's share for every pawn put out of the fight.
+		public void EndBattle()
+		{
+			if (battleMap != null && Find.Maps.Contains(battleMap)) { CountLosses(); }
+			int count = battlePawns.Count;
+			float lost = count == 0 ? 0f : Mathf.Clamp01(battleLost / (float)count);
+			float before = strength;
+			strength = Mathf.Max(0f, strength - strength * SettlementThreatsMod.Settings.crusadeBattleShare * lost);
+			battlePawns = new List<Pawn>();
+			battleMap = null;
+			battleLost = 0;
+			ThreatsComponent.Log($"crusade battle over: lost {lost:P0}, strength {before:F2} -> {strength:F2}");
+			if (strength < DisbandStrength)
+			{
+				TurnBack("ST_CrusadeBroken".Translate(Faction?.Name));
+				return;
+			}
+			Messages.Message("ST_CrusadeWeakened".Translate(Faction?.Name, strength.ToStringPercent()), this, MessageTypeDefOf.PositiveEvent);
+		}
+
 		public void HandOverAccused()
 		{
 			if (!CanHandOverAccused) { return; }
@@ -270,7 +378,7 @@ namespace SettlementThreats
 			if (Destroyed) { return 0; }
 			if (target == null) { arrived = false; return 0; }
 			Settings st = SettlementThreatsMod.Settings;
-			float total = StorytellerUtility.DefaultThreatPointsNow(target) * st.crusadePointsFactor;
+			float total = StorytellerUtility.DefaultThreatPointsNow(target) * st.crusadePointsFactor * strength;
 			int started = 0;
 			bool leaderCame = false;
 			foreach (Faction f in members)
@@ -317,6 +425,8 @@ namespace SettlementThreats
 			sb.AppendLine("ST_CrusadeInspect".Translate(target?.Parent == null ? "ST_YourColony".Translate() : target.Parent.LabelCap).ToString());
 			sb.AppendLine("ST_CrusadeArmies".Translate(string.Join(", ", members.Select(f => f.Name))).ToString());
 			sb.Append("ST_CrusadeArrival".Translate(DaysLeft.ToString("F1")).ToString());
+			if (strength < 0.999f) { sb.AppendLine(); sb.Append("ST_CrusadeStrength".Translate(strength.ToStringPercent()).ToString()); }
+			if (battlePawns.Count > 0) { sb.AppendLine(); sb.Append("ST_CrusadeFighting".Translate().ToString()); }
 			return sb.ToString();
 		}
 
@@ -334,11 +444,17 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref penance, "penance");
 			Scribe_Values.Look(ref byPods, "byPods");
 			Scribe_Values.Look(ref lostTick, "lostTick", -1);
+			Scribe_Values.Look(ref strength, "strength", 1f);
+			Scribe_References.Look(ref battleMap, "battleMap");
+			Scribe_Collections.Look(ref battlePawns, "battlePawns", LookMode.Reference);
+			Scribe_Values.Look(ref battleLost, "battleLost");
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
 			{
 				members ??= new List<Faction>();
 				members.RemoveAll(f => f == null);
 				nodes ??= new List<PlanetTile>();
+				// A pawn that was discarded while saved (dead, gone with its map) counts as lost; keep the slot.
+				battlePawns ??= new List<Pawn>();
 			}
 		}
 	}

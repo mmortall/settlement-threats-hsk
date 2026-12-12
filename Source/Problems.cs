@@ -3,6 +3,7 @@ using RimWorld;
 using RimWorld.Planet;
 using UnityEngine;
 using Verse;
+using Verse.Sound;
 
 namespace SettlementThreats
 {
@@ -24,18 +25,27 @@ namespace SettlementThreats
 			_ => "ST_CannibalShort".Translate(),
 		};
 
-		public static ThingDef BuildingDef(ProblemKind kind) => kind switch
+		// Empire-like factions (Royalty): orbital strikes instead of shells, a real psychic droner, drop pods.
+		public static bool Imperial(Faction f) => f != null && SettlementThreatsMod.Settings.imperialVariants && ModsConfig.RoyaltyActive
+			&& (f.def.HasRoyalTitles || f.def.defName.IndexOf("Empire", System.StringComparison.OrdinalIgnoreCase) >= 0);
+
+		private static ThingDef imperialDroner;
+		public static ThingDef ImperialDroner => imperialDroner ??= DefDatabase<ThingDef>.GetNamedSilentFail("ST_ProblemDronerImperial");
+
+		public static ThingDef BuildingDef(ProblemKind kind, Faction faction = null) => kind switch
 		{
 			ProblemKind.Battery => DefOfs.ST_ProblemBattery,
-			ProblemKind.Beacon => DefOfs.ST_ProblemBeacon,
+			ProblemKind.Beacon => Imperial(faction) && ImperialDroner != null ? ImperialDroner : DefOfs.ST_ProblemBeacon,
 			_ => null,
 		};
+
+		public static ThingDef BuildingDef(Problem p) => p == null ? null : BuildingDef(p.kind, p.faction);
 
 		// Puts the problem building on the settlement's map, near the middle of the base, owned by the faction.
 		public static Building SpawnBuilding(Problem p)
 		{
 			Settlement s = p.settlement;
-			ThingDef def = BuildingDef(p.kind);
+			ThingDef def = BuildingDef(p);
 			Map map = s?.Map;
 			if (def == null || map == null) { return null; }
 			Building existing = map.listerBuildings.AllBuildingsNonColonistOfDef(def).FirstOrDefault();
@@ -57,7 +67,16 @@ namespace SettlementThreats
 		public static void OnStart(Problem p)
 		{
 			if (p.settlement?.HasMap == true) { SpawnBuilding(p); }
-			if (p.kind == ProblemKind.Beacon && p.map != null && !p.map.gameConditionManager.ConditionIsActive(DefOfs.ST_HostileBeacon))
+			if (p.kind == ProblemKind.Beacon && p.map != null && Imperial(p.faction))
+			{
+				// A real psychic drone on one gender, as long as the problem lasts.
+				var drone = (GameCondition_PsychicEmanation)GameConditionMaker.MakeConditionPermanent(GameConditionDefOf.PsychicDrone);
+				drone.gender = Rand.Bool ? Gender.Male : Gender.Female;
+				drone.level = Rand.Chance(0.6f) ? PsychicDroneLevel.BadMedium : PsychicDroneLevel.BadHigh;
+				p.map.gameConditionManager.RegisterCondition(drone);
+				ThreatsComponent.Log($"imperial psychic drone on {p.map}: {drone.gender} {drone.level}");
+			}
+			else if (p.kind == ProblemKind.Beacon && p.map != null && !p.map.gameConditionManager.ConditionIsActive(DefOfs.ST_HostileBeacon))
 			{
 				GameCondition c = GameConditionMaker.MakeConditionPermanent(DefOfs.ST_HostileBeacon);
 				p.map.gameConditionManager.RegisterCondition(c);
@@ -69,6 +88,8 @@ namespace SettlementThreats
 			if (p.kind == ProblemKind.Beacon && p.map != null && Find.Maps.Contains(p.map))
 			{
 				p.map.gameConditionManager.GetActiveCondition(DefOfs.ST_HostileBeacon)?.End();
+				// Vanilla drones have a duration; the permanent one is ours.
+				foreach (GameCondition c in p.map.gameConditionManager.ActiveConditions.Where(c => c.def == GameConditionDefOf.PsychicDrone && c.Permanent).ToList()) { c.End(); }
 			}
 		}
 
@@ -103,6 +124,16 @@ namespace SettlementThreats
 			if (target == null) { return false; }
 			TechLevel tech = p.faction.def.techLevel;
 			var b = (Bombardment)GenSpawn.Spawn(ThingDefOf.Bombardment, target.Position, map);
+			if (Imperial(p.faction))
+			{
+				// The Empire's orbital salvo, as in the CallOrbitalSalvo permit.
+				b.impactAreaRadius = 7.9f; b.explosionRadiusRange = new FloatRange(5.9f, 5.9f); b.explosionCount = 6; b.bombIntervalTicks = 60;
+				b.randomFireRadius = 1;
+				b.warmupTicks = 120;
+				SoundDefOf.OrbitalStrike_Ordered.PlayOneShotOnCamera();
+				Find.LetterStack.ReceiveLetter("ST_OrbitalTitle".Translate(p.settlement.LabelCap), "ST_OrbitalBody".Translate(p.settlement.LabelCap, p.faction.Name), LetterDefOf.ThreatBig, new TargetInfo(target.Position, map), p.faction);
+				return true;
+			}
 			if (tech <= TechLevel.Medieval)
 			{
 				b.impactAreaRadius = 10f; b.explosionRadiusRange = new FloatRange(1.5f, 2.5f); b.explosionCount = 4; b.bombIntervalTicks = 90;
@@ -133,6 +164,11 @@ namespace SettlementThreats
 				parms.raidNeverFleeIndividual = true;
 			}
 			parms.customLetterLabel = "ST_RaidTitle".Translate(p.settlement.LabelCap);
+			if (Imperial(p.faction) && strategy == null)
+			{
+				parms.raidStrategy = RaidStrategyDefOf.ImmediateAttack;
+				parms.raidArrivalMode = Rand.Chance(0.3f) ? PawnsArrivalModeDefOf.CenterDrop : PawnsArrivalModeDefOf.EdgeDrop;
+			}
 			bool ok = RaidMotives.Silent(() => IncidentDefOf.RaidEnemy.Worker.TryExecute(parms));
 			ThreatsComponent.Log($"raid from {p.settlement.LabelCap}, points {parms.points:F0}, ok {ok}");
 			return ok;

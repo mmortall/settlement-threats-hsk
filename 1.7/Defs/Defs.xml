@@ -43,6 +43,16 @@
 		<arriveSound>LetterArrive_BadUrgent</arriveSound>
 	</LetterDef>
 
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>ST_WantedChoice</defName>
+		<letterClass>SettlementThreats.ChoiceLetter_Wanted</letterClass>
+		<color>(170, 130, 200)</color>
+		<flashColor>(210, 160, 255)</flashColor>
+		<flashInterval>90</flashInterval>
+		<bounce>true</bounce>
+		<arriveSound>LetterArrive</arriveSound>
+	</LetterDef>
+
 	<ThingDef>
 		<defName>ST_FireBarrage</defName>
 		<label>incendiary barrage</label>

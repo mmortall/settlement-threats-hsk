@@ -15,11 +15,11 @@
   <ST_CannibalMin>Мінімум колоністів для загрози від людожерів: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>До загибелі бранця в людожерів (дн.): {0}</ST_CaptiveDuration>
   <ST_EnableBadge>Позначка загрози на мапі світу</ST_EnableBadge>
-  <ST_EnableCrusades>Хрестові походи</ST_EnableCrusades>
-  <ST_CrusadeSolo>Хрестовий похід: ватажок може вирушити сам, до нього приєднуються фракції, з якими в нього мир.</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>Для походу потрібно щонайменше {0} ворожих фракцій, що не воюють між собою.</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>Похід: із дня {0}, багатство від {1}. Мінімальний інтервал (дн.): {2}, середнє очікування (дн.): {3}</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Очки нападу в поході × {0}. Час маршу: шлях каравану × {1}</ST_CrusadeFactors>
+  <ST_EnableCrusades>Інквізиція</ST_EnableCrusades>
+  <ST_CrusadeSolo>Інквізиція: ватажок може вирушити сам, до нього приєднуються фракції, з якими в нього мир.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>Для інквізиції потрібно щонайменше {0} ворожих фракцій, що не воюють між собою.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Інквізиція: із дня {0}, багатство від {1}. Мінімальний інтервал (дн.): {2}, середнє очікування (дн.): {3}</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Очки нападу інквізиції × {0}. Час маршу: шлях каравану × {1}</ST_CrusadeFactors>
   <ST_LootFactor>Здобич у небезпечному поселенні × {0}</ST_LootFactor>
   <ST_EnableExpansion>Фракції засновують нові поселення</ST_EnableExpansion>
   <ST_ExpansionRate>Нове поселення в середньому кожні {0} дн. Межа: початкова кількість × {1}</ST_ExpansionRate>
@@ -89,18 +89,18 @@
   <ST_CaptiveLocationFallback>їхнє поселення</ST_CaptiveLocationFallback>
   <ST_FoundTitle>Бранця знайдено: {0}</ST_FoundTitle>
   <ST_FoundBody>Бранець на ім’я {0} ще живий. Фракція «{2}» утримує його в поселенні «{1}». Визволіть бранця.</ST_FoundBody>
-  <ST_CrusadeTitle>Хрестовий похід</ST_CrusadeTitle>
+  <ST_CrusadeTitle>Інквізиція</ST_CrusadeTitle>
   <ST_CrusadeIdeology>Їхні верховні жерці оголосили, що вчення «{0}» — єресь проти віри «{1}».</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>Вони оголосили вашу колонію єретичною й хочуть її спалити.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>Фракція «{0}» оголошує хрестовий похід проти вашої колонії. {1}
+  <ST_CrusadeBody>Фракція «{0}» посилає інквізицію проти вашої колонії. {1}
 
 Військо вирушає з поселення «{2}». Учасники: {3}. Приблизно через {4} дн. воно нападе всіма силами, щоб пограбувати базу й перебити ваших людей.
 
 За військом можна стежити на мапі світу.</ST_CrusadeBody>
   <ST_CrusadeDisbanded>Військо, яке вела фракція «{0}», розпалося.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>Військо хрестоносців прибуло</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedTitle>Військо інквізиції прибуло</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>Військо на чолі з фракцією «{0}» дісталося вашої колонії. Учасники: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>Хрестовий похід проти цілі «{0}»</ST_CrusadeInspect>
+  <ST_CrusadeInspect>Інквізиція проти цілі «{0}»</ST_CrusadeInspect>
   <ST_YourColony>ваша колонія</ST_YourColony>
   <ST_CrusadeArmies>Війська фракцій: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>До прибуття (дн.): {0}</ST_CrusadeArrival>
@@ -112,5 +112,5 @@
   <ST_RewardBody>Фракція «{0}» тримає тут поранених полонених фракції «{2}». Кількість: {1}. Імена: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>Немає ворожого поселення.</ST_DebugNoSettlement>
   <ST_DebugEnded>зневадження</ST_DebugEnded>
-  <ST_DebugNoCrusade>Похід неможливий: потрібен маршрут і достатньо ворожих фракцій, що не воюють між собою. Подробиці в журналі зневадження.</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>Інквізиція неможлива: потрібен маршрут і достатньо ворожих фракцій, що не воюють між собою. Подробиці в журналі зневадження.</ST_DebugNoCrusade>
 </LanguageData>

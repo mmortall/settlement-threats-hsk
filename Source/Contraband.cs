@@ -15,6 +15,7 @@ namespace SettlementThreats
 		Waiting,      // the cargo is down; the police come at nextTick
 		PoliceAsked,  // the police letter waits for an answer
 		OwnersComing, // the owners raid at nextTick
+		OwnersOffer,  // the owners' courier offers to buy the cargo back; waits for an answer
 	}
 
 	// One contraband drop: a smuggler's cargo stolen from a hostile faction (the owners), wanted by a
@@ -38,6 +39,8 @@ namespace SettlementThreats
 		public List<int> needCounts = new List<int>();
 		public int goodwill;
 		public int ownersTries;
+		public bool buybackAsked;
+		public int Buyback => Mathf.RoundToInt(value * SettlementThreatsMod.Settings.contrabandBuybackFactor / 10f) * 10;
 
 		public void ExposeData()
 		{
@@ -56,6 +59,7 @@ namespace SettlementThreats
 			Scribe_Collections.Look(ref needCounts, "needCounts", LookMode.Value);
 			Scribe_Values.Look(ref goodwill, "goodwill");
 			Scribe_Values.Look(ref ownersTries, "ownersTries");
+			Scribe_Values.Look(ref buybackAsked, "buybackAsked");
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
 			{
 				cargo ??= new List<Thing>();
@@ -340,6 +344,10 @@ namespace SettlementThreats
 					if (run.police == null || run.police.defeated || run.police.HostileTo(Faction.OfPlayer)) { run.police = null; ScheduleOwners(run); }
 					else { AskPolice(run); }
 					break;
+				case ContrabandStage.OwnersOffer:
+					if (!Candidates.UsableFaction(run.owners)) { End(comp, "owners gone"); break; }
+					if (now > run.deadlineTick) { RefuseBuyback(); }
+					break;
 				case ContrabandStage.PoliceAsked:
 					if (run.police == null || run.police.defeated) { RemoveLetters(); run.police = null; ScheduleOwners(run); }
 					else if (now > run.deadlineTick) { RefusePolice(); }
@@ -347,20 +355,72 @@ namespace SettlementThreats
 				case ContrabandStage.OwnersComing:
 					if (now < run.nextTick) { break; }
 					if (!Candidates.UsableFaction(run.owners)) { End(comp, "owners gone"); break; }
-					if (Raid(run.owners, run.map, SettlementThreatsMod.Settings.contrabandRaidFactor, "ST_ContrabandOwnersRaid".Translate(run.owners.Name))) { End(comp, "owners raided"); }
+					if (!run.buybackAsked && MissingCargo(run) == null && Rand.Chance(SettlementThreatsMod.Settings.contrabandBuybackChance)) { AskBuyback(run); break; }
+					if (OwnersRaid(run)) { End(comp, "owners raided"); }
 					else if (++run.ownersTries >= 3) { End(comp, "owners raid failed 3 times"); }
 					else { run.nextTick = now + GenDate.TicksPerDay; }
 					break;
 			}
 		}
 
-		public static bool Raid(Faction f, Map map, float pointsFactor, string label)
+		// The owners' courier: the cargo back for part of its value, and no raid.
+		public static void AskBuyback(ContrabandRun run)
+		{
+			run.buybackAsked = true;
+			run.stage = ContrabandStage.OwnersOffer;
+			run.deadlineTick = Find.TickManager.TicksGame + AnswerTicks;
+			string text = "ST_ContrabandBuybackBody".Translate(run.owners.Name, KindLabel(run.kind), run.Buyback);
+			var letter = (ChoiceLetter_Contraband)LetterMaker.MakeLetter("ST_ContrabandBuybackTitle".Translate(run.owners.Name), text, DefOfs.ST_ContrabandChoice, new LookTargets(run.cargo.Where(t => t.Spawned)), run.owners);
+			letter.stage = ContrabandStage.OwnersOffer;
+			letter.StartTimeout(AnswerTicks);
+			Find.LetterStack.ReceiveLetter(letter);
+			ThreatsComponent.Log($"contraband: owners offer buyback {run.Buyback}");
+		}
+
+		public static void SellBack()
+		{
+			ThreatsComponent comp = ThreatsComponent.Get;
+			ContrabandRun run = comp?.contraband;
+			if (run == null || run.stage != ContrabandStage.OwnersOffer || MissingCargo(run) != null) { return; }
+			RemoveLetters();
+			int removed = TakeCargo(run);
+			IntVec3 spot = DropCellFinder.TradeDropSpot(run.map);
+			Thing silver = ThingMaker.MakeThing(ThingDefOf.Silver);
+			silver.stackCount = Mathf.Max(1, run.Buyback);
+			DropPodUtility.DropThingsNear(spot, run.map, new[] { silver }, forbid: false);
+			comp.contraband = null;
+			Messages.Message("ST_ContrabandSoldBack".Translate(run.owners.Name, run.Buyback), new TargetInfo(spot, run.map), MessageTypeDefOf.PositiveEvent);
+			ThreatsComponent.Log($"contraband sold back to {run.owners.Name}: {removed} items for {run.Buyback}");
+		}
+
+		// No deal: the owners come for the cargo within a day.
+		public static void RefuseBuyback()
+		{
+			ContrabandRun run = ThreatsComponent.Get?.contraband;
+			if (run == null || run.stage != ContrabandStage.OwnersOffer) { return; }
+			RemoveLetters();
+			run.stage = ContrabandStage.OwnersComing;
+			run.nextTick = Find.TickManager.TicksGame + Mathf.RoundToInt(Rand.Range(0.3f, 1f) * GenDate.TicksPerDay);
+			Messages.Message("ST_ContrabandBuybackRefused".Translate(run.owners.Name), MessageTypeDefOf.ThreatSmall);
+		}
+
+		// The owners' raid fights its way to the cargo, carries it off and leaves (LordJob_GrabCargo).
+		public static bool OwnersRaid(ContrabandRun run)
+		{
+			RaidStrategyWorker_GrabCargo.nextDefs = run.needDefs;
+			RaidStrategyWorker_GrabCargo.nextCounts = run.needCounts;
+			try { return Raid(run.owners, run.map, SettlementThreatsMod.Settings.contrabandRaidFactor, "ST_ContrabandOwnersRaid".Translate(run.owners.Name), run.needDefs.Count > 0 ? DefOfs.ST_GrabCargo : null); }
+			finally { RaidStrategyWorker_GrabCargo.nextDefs = null; RaidStrategyWorker_GrabCargo.nextCounts = null; }
+		}
+
+		public static bool Raid(Faction f, Map map, float pointsFactor, string label, RaidStrategyDef strategy = null)
 		{
 			IncidentParms parms = StorytellerUtility.DefaultParmsNow(IncidentCategoryDefOf.ThreatBig, map);
 			parms.faction = f;
 			parms.forced = true;
 			parms.points = Mathf.Max(parms.points, StorytellerUtility.GlobalPointsMin()) * pointsFactor;
 			parms.customLetterLabel = label;
+			if (strategy != null) { parms.raidStrategy = strategy; parms.raidArrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn; }
 			bool ok = RaidMotives.Silent(() => IncidentDefOf.RaidEnemy.Worker.TryExecute(parms));
 			ThreatsComponent.Log($"contraband raid by {f.Name}, points {parms.points:F0}, ok {ok}");
 			return ok;
@@ -381,7 +441,7 @@ namespace SettlementThreats
 			get
 			{
 				ContrabandRun run = ThreatsComponent.Get?.contraband;
-				if (ArchivedOnly || run == null || run.stage != stage || (run.stage != ContrabandStage.Offered && run.stage != ContrabandStage.PoliceAsked))
+				if (ArchivedOnly || run == null || run.stage != stage || (run.stage != ContrabandStage.Offered && run.stage != ContrabandStage.PoliceAsked && run.stage != ContrabandStage.OwnersOffer))
 				{
 					yield return Option_Close;
 					yield break;
@@ -390,6 +450,14 @@ namespace SettlementThreats
 				{
 					yield return new DiaOption("ST_ContrabandAccept".Translate()) { action = Contraband.Accept, resolveTree = true };
 					yield return new DiaOption("ST_ContrabandDecline".Translate()) { action = Contraband.Decline, resolveTree = true };
+				}
+				else if (run.stage == ContrabandStage.OwnersOffer)
+				{
+					var sell = new DiaOption("ST_ContrabandSellBack".Translate(run.Buyback)) { action = Contraband.SellBack, resolveTree = true };
+					string missing = Contraband.MissingCargo(run);
+					if (missing != null) { sell.Disable("ST_ContrabandCargoMissing".Translate(missing)); }
+					yield return sell;
+					yield return new DiaOption("ST_ContrabandKeep".Translate()) { action = Contraband.RefuseBuyback, resolveTree = true };
 				}
 				else
 				{

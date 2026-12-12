@@ -17,9 +17,22 @@ namespace SettlementThreats
 			if (!RCellFinder.TryFindRandomPawnEntryCell(out IntVec3 entry, map, CellFinder.EdgeRoadChance_Neutral)) { return null; }
 			PawnKindDef kind = faction.RandomPawnKind();
 			Pawn pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind, faction, PawnGenerationContext.NonPlayer, map.Tile, mustBeCapableOfViolence: false));
-			GenSpawn.Spawn(pawn, CellFinder.RandomClosewalkCellNear(entry, map, 5), map);
+			bool byPod = Problems.Imperial(faction);
+			IntVec3 chill;
+			if (byPod)
+			{
+				// Imperial heralds come down in a drop pod just outside the colony.
+				if (!RCellFinder.TryFindRandomSpotJustOutsideColony(entry, map, out chill)) { chill = entry; }
+				if (!DropCellFinder.TryFindDropSpotNear(chill, map, out IntVec3 drop, false, false, false)) { drop = DropCellFinder.RandomDropSpot(map); }
+				DropPodUtility.DropThingsNear(drop, map, new Thing[] { pawn }, 110, false, false, true, false, true, faction);
+				chill = drop;
+			}
+			else
+			{
+				GenSpawn.Spawn(pawn, CellFinder.RandomClosewalkCellNear(entry, map, 5), map);
+				if (!RCellFinder.TryFindRandomSpotJustOutsideColony(pawn, out chill)) { chill = entry; }
+			}
 			ThreatsComponent.Get.envoys.Add(pawn);
-			if (!RCellFinder.TryFindRandomSpotJustOutsideColony(pawn, out IntVec3 chill)) { chill = entry; }
 			LordMaker.MakeNewLord(faction, new LordJob_Messenger(chill, stayTicks), map, new[] { pawn });
 			return pawn;
 		}

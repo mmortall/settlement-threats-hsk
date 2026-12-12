@@ -49,6 +49,21 @@ namespace SettlementThreats
 			Contraband.Tick(Find.TickManager.TicksGame);
 		}
 
+		[DebugAction(Cat, "Wanted: ask", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void WantedAsk()
+		{
+			if (!WantedColonist.TryStart(null, null)) { Messages.Message("ST_DebugNoWanted".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Wanted: next stage now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void WantedNow()
+		{
+			WantedRun run = ThreatsComponent.Get?.wanted;
+			if (run == null) { return; }
+			run.nextTick = run.deadlineTick = Find.TickManager.TicksGame - 1;
+			WantedColonist.Tick(Find.TickManager.TicksGame);
+		}
+
 		[DebugAction(Cat, "Act problems now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
 		private static void ActNow()
 		{
