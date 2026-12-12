@@ -22,6 +22,8 @@ namespace SettlementThreats
 		public List<Captive> captives = new List<Captive>();
 		public int lastDemandTick = -999999;
 		public int lastCrusadeTick = -999999;
+		public ContrabandRun contraband;
+		public int lastContrabandTick = -999999;
 		private int nextNewSettlementCheck;
 		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
 		public Dictionary<Faction, int> StartCounts => startCounts;
@@ -48,6 +50,11 @@ namespace SettlementThreats
 
 			foreach (Problem p in problems.ToList()) { TickProblem(p, now); }
 			TickCaptives(now);
+			Contraband.Tick(now);
+			if (st.contrabandEnabled && contraband == null && pending == null && CanContrabandNow(now) && Rand.MTBEventOccurs(st.contrabandMtbDays, GenDate.TicksPerDay, CheckInterval))
+			{
+				Contraband.TryStart(null, null);
+			}
 
 			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now) && Rand.MTBEventOccurs(st.mtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
@@ -72,6 +79,15 @@ namespace SettlementThreats
 				&& GenDate.DaysPassedSinceSettleFloat >= st.minDaysPassed
 				&& home.wealthWatcher.WealthTotal >= st.minWealth
 				&& now - lastDemandTick >= st.cooldownDays * GenDate.TicksPerDay;
+		}
+
+		// Earlier and smaller than tribute demands: after contrabandMinDays, contrabandCooldownDays apart, one at a time.
+		public bool CanContrabandNow(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			return Candidates.MainHome() != null
+				&& GenDate.DaysPassedSinceSettleFloat >= st.contrabandMinDays
+				&& now - lastContrabandTick >= st.contrabandCooldownDays * GenDate.TicksPerDay;
 		}
 
 		// Late and very rare: after crusadeMinDays and crusadeMinWealth, one at a time, crusadeCooldownDays apart.
@@ -258,6 +274,8 @@ namespace SettlementThreats
 			Scribe_Collections.Look(ref captives, "captives", LookMode.Deep);
 			Scribe_Values.Look(ref lastDemandTick, "lastDemandTick", -999999);
 			Scribe_Values.Look(ref lastCrusadeTick, "lastCrusadeTick", -999999);
+			Scribe_Deep.Look(ref contraband, "contraband");
+			Scribe_Values.Look(ref lastContrabandTick, "lastContrabandTick", -999999);
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
@@ -278,6 +296,9 @@ namespace SettlementThreats
 	public static class DefOfs
 	{
 		public static LetterDef ST_TributeDemand;
+		public static LetterDef ST_ContrabandChoice;
+		public static LetterDef ST_CrusadeHerald;
+		public static ThingDef ST_FireBarrage;
 		public static GameConditionDef ST_HostileBeacon;
 		public static ThingDef ST_ProblemBattery;
 		public static ThingDef ST_ProblemBeacon;

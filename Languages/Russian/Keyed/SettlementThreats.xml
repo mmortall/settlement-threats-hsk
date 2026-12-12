@@ -15,8 +15,8 @@
   <ST_CannibalMin>Минимум колонистов для угрозы от людоедов: {0}</ST_CannibalMin>
   <ST_CaptiveDuration>До гибели пленника у людоедов (дн.): {0}</ST_CaptiveDuration>
   <ST_EnableBadge>Значок угрозы на карте мира</ST_EnableBadge>
-  <ST_EnableCrusades>Крестовые походы</ST_EnableCrusades>
-  <ST_CrusadeSolo>Крестовый поход: предводитель может выступить один, к нему присоединяются фракции, с которыми у него мир.</ST_CrusadeSolo>
+  <ST_EnableCrusades>Инквизиция</ST_EnableCrusades>
+  <ST_CrusadeSolo>Инквизиция: предводитель может выступить один, к нему присоединяются фракции, с которыми у него мир.</ST_CrusadeSolo>
   <ST_CrusadeMinFactions>Для похода нужно не менее {0} враждебных фракций, которые не воюют друг с другом.</ST_CrusadeMinFactions>
   <ST_CrusadeSchedule>Поход: с дня {0}, богатство от {1}. Минимальный интервал (дн.): {2}, среднее ожидание (дн.): {3}</ST_CrusadeSchedule>
   <ST_CrusadeFactors>Очки атаки в походе × {0}. Время марша: путь каравана × {1}</ST_CrusadeFactors>
@@ -89,18 +89,18 @@
   <ST_CaptiveLocationFallback>их поселение</ST_CaptiveLocationFallback>
   <ST_FoundTitle>Пленник найден: {0}</ST_FoundTitle>
   <ST_FoundBody>Пленник по имени {0} ещё жив. Фракция «{2}» удерживает его в поселении «{1}». Спасите пленника.</ST_FoundBody>
-  <ST_CrusadeTitle>Крестовый поход</ST_CrusadeTitle>
+  <ST_CrusadeTitle>Инквизиция</ST_CrusadeTitle>
   <ST_CrusadeIdeology>Их верховные жрецы объявили, что учение «{0}» — ересь против веры «{1}».</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>Они объявили вашу колонию еретической и хотят сжечь её.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>Фракция «{0}» объявляет крестовый поход против вашей колонии. {1}
+  <ST_CrusadeBody>Фракция «{0}» объявляет инквизицию против вашей колонии. {1}
 
 Войско выступает из поселения «{2}». Участники: {3}. Примерно через {4} дн. оно атакует всеми силами, чтобы разграбить базу и перебить ваших людей.
 
 За войском можно следить на карте мира.</ST_CrusadeBody>
   <ST_CrusadeDisbanded>Войско, которое вела фракция «{0}», распалось.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>Войско крестоносцев прибыло</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedTitle>Войско инквизиции прибыло</ST_CrusadeArrivedTitle>
   <ST_CrusadeArrivedBody>Войско во главе с фракцией «{0}» добралось до вашей колонии. Участники: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>Крестовый поход против цели «{0}»</ST_CrusadeInspect>
+  <ST_CrusadeInspect>Инквизиция идёт на цель «{0}»</ST_CrusadeInspect>
   <ST_YourColony>ваша колония</ST_YourColony>
   <ST_CrusadeArmies>Войска фракций: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>До прибытия (дн.): {0}</ST_CrusadeArrival>
@@ -112,5 +112,60 @@
   <ST_RewardBody>Фракция «{0}» держит здесь раненых пленников фракции «{2}». Количество: {1}. Имена: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>Нет враждебного поселения.</ST_DebugNoSettlement>
   <ST_DebugEnded>отладка</ST_DebugEnded>
-  <ST_DebugNoCrusade>Поход невозможен: нужен маршрут и достаточно враждебных фракций, которые не воюют друг с другом. Подробности в журнале отладки.</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>Инквизиция невозможна: нужен маршрут и достаточно враждебных фракций, которые не воюют друг с другом. Подробности в журнале отладки.</ST_DebugNoCrusade>
+  <ST_EnableContraband>Сброс контрабанды</ST_EnableContraband>
+  <ST_EnableRaidMotives>Мотивы нападения в письмах о рейдах</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Контрабанда: не раньше дня {0}, не чаще раза в {1} дн., в среднем через {2} дн.</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Ценность груза = богатство колонии x {0}; отказ полиции стоит {1} отношений; очки налёта x {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>органы</ST_CargoOrgans>
+  <ST_CargoCybernetics>кибернетика</ST_CargoCybernetics>
+  <ST_CargoDrugs>наркотики</ST_CargoDrugs>
+  <ST_CargoWeapons>оружие</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Предложение контрабандиста</ST_ContrabandOfferTitle>
+  <ST_ContrabandPolice>За этим грузом охотится фракция {0}, и за ним придут.</ST_ContrabandPolice>
+  <ST_ContrabandNoPolice>Законных властей поблизости нет, требовать груз никто не станет.</ST_ContrabandNoPolice>
+  <ST_ContrabandOfferBody>На связь вышел контрабандист: ему нужно сбросить горячий груз рядом с вашей колонией и залечь на дно. Груз: {0}, примерно на {1} серебра, украден у фракции {2} ({3}).
+
+{4} Хозяева груза рано или поздно придут за ним.
+
+Если согласиться, капсулы упадут сразу, и груз останется вам. Контрабандист ждёт ответа полдня.</ST_ContrabandOfferBody>
+  <ST_ContrabandAccept>Принять сброс</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Отказаться</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>Контрабандист увозит груз в другое место.</ST_ContrabandDeclined>
+  <ST_ContrabandDroppedTitle>Контрабанда сброшена</ST_ContrabandDroppedTitle>
+  <ST_ContrabandDroppedBody>Капсулы контрабандиста упали рядом с колонией: {0} на {1} серебра. Фракция {2} захочет вернуть своё.</ST_ContrabandDroppedBody>
+  <ST_ContrabandPoliceTitle>Фракция {0} требует груз</ST_ContrabandPoliceTitle>
+  <ST_ContrabandPoliceBody>Фракция {0} выследила украденный груз ({1}) до вашей колонии и требует его выдать.
+
+Выдадите — уйдут с миром и благодарностью, а фракция {3} потеряет след груза. Оставите себе — отношения с {0} упадут на {2}; если это сделает их врагами, они придут забрать груз силой. И в любом случае за грузом придёт фракция {3}.
+
+Ответа ждут полдня; молчание считается отказом.</ST_ContrabandPoliceBody>
+  <ST_ContrabandHandOver>Выдать груз</ST_ContrabandHandOver>
+  <ST_ContrabandKeep>Оставить груз себе</ST_ContrabandKeep>
+  <ST_ContrabandHandedOver>Фракция {0} забирает контрабанду.</ST_ContrabandHandedOver>
+  <ST_ContrabandPoliceBackOff>Фракция {0} пока отступает, но запомнит это.</ST_ContrabandPoliceBackOff>
+  <ST_ContrabandPoliceRaid>Фракция {0} идёт за контрабандой</ST_ContrabandPoliceRaid>
+  <ST_ContrabandOwnersRaid>Фракция {0} идёт за украденным грузом</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>Контрабанды не будет: она уже идёт или нет враждебной фракции-хозяина груза.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Охота на ведьм</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Охота на кровавую ведьму</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Инквизиция против еретика машин</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>Говорят, {0} — ведьма, говорящая с пустотой. Ведьму идут сжечь.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>Говорят, {0} пьёт кровь живых. Кровавую ведьму идут сжечь.</ST_CrusadeBlood>
+  <ST_CrusadeMech>Говорят, {0} повелевает бездушными машинами. Еретика идут сжечь.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>Глашатай требует отречься от ереси и заплатить покаяние: {0} серебра. Инквизиторы несут огонь: коктейли Молотова, зажигательные гранатомёты и огненный обстрел перед штурмом.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>Глашатай требует выдать на костёр: {0}. Или отречься от ереси и заплатить покаяние: {1} серебра. Инквизиторы несут огонь: коктейли Молотова, зажигательные гранатомёты и огненный обстрел перед штурмом.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Выдать на костёр: {0}</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>нет в колонии: {0}</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Отречься и заплатить {0} серебра</ST_CrusadePenance>
+  <ST_CrusadeDefy>Дать отпор</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>Фракция «{0}» сожгла на костре: {1}. Инквизиция повернула назад.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>Фракция «{0}» взяла покаяние ({1} серебра). Инквизиция повернула назад.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>Сожжение: {0}</ST_BurnedTitle>
+  <ST_BurnedBody>Фракция «{0}» сожгла на костре: {1}.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>Инквизиция идёт следом</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Колония ушла, но инквизиция фракции «{0}» не сдалась: {1}. Прибытие примерно через {2} дн.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>войско идёт к вашему новому дому</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>войско летит за вами в капсулах</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>груз собран не весь: {0}</ST_ContrabandCargoMissing>
 </LanguageData>

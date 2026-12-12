@@ -133,7 +133,7 @@ namespace SettlementThreats
 				parms.raidNeverFleeIndividual = true;
 			}
 			parms.customLetterLabel = "ST_RaidTitle".Translate(p.settlement.LabelCap);
-			bool ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(parms);
+			bool ok = RaidMotives.Silent(() => IncidentDefOf.RaidEnemy.Worker.TryExecute(parms));
 			ThreatsComponent.Log($"raid from {p.settlement.LabelCap}, points {parms.points:F0}, ok {ok}");
 			return ok;
 		}

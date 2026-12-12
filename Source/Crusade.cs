@@ -96,16 +96,22 @@ namespace SettlementThreats
 			army.SetFaction(members[0]);
 			army.Tile = from.Tile;
 			army.Setup(members, nodes, home, ticks);
+			army.reason = CrusadeReasons.Pick(home, out Pawn accused);
+			army.accused = accused;
+			army.penance = CrusadeReasons.Penance(home);
 			Find.WorldObjects.Add(army);
 			ThreatsComponent.Get.lastCrusadeTick = Find.TickManager.TicksGame;
-			string why = ModsConfig.IdeologyActive && members[0].ideos?.PrimaryIdeo != null && Faction.OfPlayer.ideos?.PrimaryIdeo != null
+			string why = army.reason != CrusadeReason.Heresy ? CrusadeReasons.Accusation(army.reason, accused) : ModsConfig.IdeologyActive && members[0].ideos?.PrimaryIdeo != null && Faction.OfPlayer.ideos?.PrimaryIdeo != null
 				? "ST_CrusadeIdeology".Translate(Faction.OfPlayer.ideos.PrimaryIdeo.name, members[0].ideos.PrimaryIdeo.name)
 				: "ST_CrusadeHeresy".Translate();
-			Find.LetterStack.ReceiveLetter("ST_CrusadeTitle".Translate(),
+			string demand = army.reason == CrusadeReason.Heresy ? "ST_CrusadeDemandPenance".Translate(army.penance) : "ST_CrusadeDemandAccused".Translate(accused.LabelShort, army.penance);
+			var letter = (ChoiceLetter_Crusade)LetterMaker.MakeLetter(CrusadeReasons.Title(army.reason),
 				"ST_CrusadeBody".Translate(
-				members[0].Name, why, from.LabelCap, string.Join(", ", members.Select(f => f.Name)), (ticks / (float)GenDate.TicksPerDay).ToString("F1")),
-				LetterDefOf.ThreatBig, new LookTargets(army), members[0]);
-			ThreatsComponent.Log($"crusade of {string.Join(", ", members.Select(f => f.Name))} from {from.LabelCap}, {nodes.Count} tiles, {ticks / (float)GenDate.TicksPerDay:F1} days");
+				members[0].Name, why, from.LabelCap, string.Join(", ", members.Select(f => f.Name)), (ticks / (float)GenDate.TicksPerDay).ToString("F1")) + "\n\n" + demand,
+				DefOfs.ST_CrusadeHerald, new LookTargets(army), members[0]);
+			letter.army = army;
+			Find.LetterStack.ReceiveLetter(letter);
+			ThreatsComponent.Log($"crusade ({army.reason}, accused {accused?.LabelShort ?? "-"}) of {string.Join(", ", members.Select(f => f.Name))} from {from.LabelCap}, {nodes.Count} tiles, {ticks / (float)GenDate.TicksPerDay:F1} days");
 			return army;
 		}
 	}
@@ -118,6 +124,17 @@ namespace SettlementThreats
 		public int startTick;
 		public int travelTicks;
 		public bool arrived;
+		public CrusadeReason reason;
+		public Pawn accused;
+		public int penance;
+		public bool byPods;
+		public int lastArmed;
+		public bool lastBarrage;
+		// Tick the colony's map went missing with no new home yet (gravship in flight); -1 when not waiting.
+		public int lostTick = -1;
+		private const int WaitForHomeTicks = 15 * GenDate.TicksPerDay;
+
+		public bool CanHandOverAccused => accused != null && !accused.Dead && !accused.Destroyed && accused.Spawned && accused.Map == target && accused.IsFreeColonist;
 
 		public void Setup(List<Faction> members, List<PlanetTile> nodes, Map target, int travelTicks)
 		{
@@ -154,18 +171,95 @@ namespace SettlementThreats
 			int i = Mathf.Min(Mathf.RoundToInt(NodePos), nodes.Count - 1);
 			if (Tile != nodes[i]) { Tile = nodes[i]; }
 			CheckMembers();
-			if (!Destroyed && Progress >= 1f) { Arrive(); }
+			if (!Destroyed && target != null && Progress >= 1f) { Arrive(); }
 		}
 
 		// Members that made peace or were defeated leave; without its leader the army breaks up.
+		// If the colony left (gravship, abandoned map), the army follows it: by land when there is a path,
+		// by drop pods for spacer factions and above, otherwise it loses the trail and breaks up.
 		public void CheckMembers()
 		{
 			members.RemoveAll(f => f == null || f.defeated || !f.HostileTo(Faction.OfPlayer));
+			if (members.Count > 0 && members[0] == Faction && (target == null || !Find.Maps.Contains(target)))
+			{
+				target = null;
+				if (Retarget()) { lostTick = -1; }
+				else if (Candidates.MainHome() == null)
+				{
+					// No home yet: the colony may be in flight. Wait for it to land, but not forever.
+					if (lostTick < 0) { lostTick = Find.TickManager.TicksGame; ThreatsComponent.Log($"crusade of {Faction.Name} waits for the colony to land"); }
+					if (Find.TickManager.TicksGame - lostTick < WaitForHomeTicks) { return; }
+				}
+			}
 			if (members.Count == 0 || members[0] != Faction || target == null || !Find.Maps.Contains(target))
 			{
 				Messages.Message("ST_CrusadeDisbanded".Translate(Faction?.Name), MessageTypeDefOf.PositiveEvent);
 				Destroy();
 			}
+		}
+
+		// The colony's map is gone: march on its new home, or follow it by drop pods. Returns true if the army goes on.
+		public bool Retarget()
+		{
+			Map home = Candidates.MainHome();
+			if (home == null) { return false; }
+			Settings st = SettlementThreatsMod.Settings;
+			List<PlanetTile> path = null;
+			if (home.Tile.Layer == Tile.Layer)
+			{
+				using (WorldPath wp = Tile.Layer.Pather.FindPath(Tile, home.Tile, null))
+				{
+					if (wp != null && wp.Found && wp.NodeCount >= 2) { path = wp.NodesReversed.ToList(); path.Reverse(); }
+				}
+			}
+			int ticks;
+			string how;
+			if (path != null)
+			{
+				ticks = Mathf.Max(GenDate.TicksPerDay, Mathf.RoundToInt(Mathf.Max(CaravanArrivalTimeEstimator.EstimatedTicksToArrive(Tile, home.Tile, null), GenDate.TicksPerDay) * st.crusadeSlowdown));
+				byPods = false;
+				how = "ST_CrusadeFollowLand".Translate();
+			}
+			else if (Faction.def.techLevel >= TechLevel.Spacer)
+			{
+				path = new List<PlanetTile> { Tile, Tile };
+				ticks = Mathf.RoundToInt(Rand.Range(1f, 2f) * GenDate.TicksPerDay);
+				byPods = true;
+				how = "ST_CrusadeFollowPods".Translate();
+			}
+			else
+			{
+				ThreatsComponent.Log($"crusade of {Faction.Name} lost the colony's trail");
+				return false;
+			}
+			target = home;
+			nodes = path;
+			startTick = Find.TickManager.TicksGame;
+			travelTicks = ticks;
+			Find.LetterStack.ReceiveLetter("ST_CrusadeFollowTitle".Translate(), "ST_CrusadeFollowBody".Translate(Faction.Name, how, (ticks / (float)GenDate.TicksPerDay).ToString("F1")), LetterDefOf.ThreatBig, new LookTargets(this), Faction);
+			ThreatsComponent.Log($"crusade of {Faction.Name} follows the colony ({(byPods ? "pods" : "land")}), {ticks / (float)GenDate.TicksPerDay:F1} days");
+			return true;
+		}
+
+		public void HandOverAccused()
+		{
+			if (!CanHandOverAccused) { return; }
+			CrusadeReasons.Burn(accused, Faction);
+			TurnBack("ST_CrusadeSatisfied".Translate(Faction.Name, accused.LabelShort));
+		}
+
+		public void PayPenance()
+		{
+			if (target == null || Candidates.SilverOn(target) < penance) { return; }
+			Candidates.TakeSilver(target, penance);
+			TurnBack("ST_CrusadePenanceTaken".Translate(Faction.Name, penance));
+		}
+
+		private void TurnBack(string why)
+		{
+			Messages.Message(why, MessageTypeDefOf.PositiveEvent);
+			ThreatsComponent.Log("crusade turned back: " + why);
+			Destroy();
 		}
 
 		// One raid per member faction at once, sharing the crusade's points; returns the raids started.
@@ -174,9 +268,11 @@ namespace SettlementThreats
 			arrived = true;
 			CheckMembers();
 			if (Destroyed) { return 0; }
+			if (target == null) { arrived = false; return 0; }
 			Settings st = SettlementThreatsMod.Settings;
 			float total = StorytellerUtility.DefaultThreatPointsNow(target) * st.crusadePointsFactor;
 			int started = 0;
+			bool leaderCame = false;
 			foreach (Faction f in members)
 			{
 				float share = f == Faction ? 1.5f : 1f;
@@ -186,13 +282,30 @@ namespace SettlementThreats
 					faction = f,
 					points = Mathf.Max(f.def.MinPointsToGeneratePawnGroup(PawnGroupKindDefOf.Combat) * 1.05f, total * share / (members.Count + 0.5f)),
 					raidStrategy = RaidStrategyDefOf.ImmediateAttack,
-					raidArrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn,
+					raidArrivalMode = byPods ? PawnsArrivalModeDefOf.EdgeDrop : PawnsArrivalModeDefOf.EdgeWalkIn,
 					forced = true,
 				};
-				if (IncidentDefOf.RaidEnemy.Worker.TryExecute(parms)) { started++; }
+				// AllPawns also holds pawns still inside drop pods, so raiders arriving by pods get armed too.
+				var before = new HashSet<Pawn>(target.mapPawns.AllPawns.Where(x => x.Faction == f));
+				if (RaidMotives.Silent(() => IncidentDefOf.RaidEnemy.Worker.TryExecute(parms)))
+				{
+					started++;
+					if (f == Faction)
+					{
+						leaderCame = true;
+						lastArmed = CrusadeReasons.ArmWithFire(target.mapPawns.AllPawns.Where(x => x.Faction == f && !before.Contains(x)).ToList(), f.def.techLevel);
+					}
+				}
 			}
+			if (started == 0)
+			{
+				ThreatsComponent.Log($"crusade of {Faction.Name} arrived, but no raid could be generated");
+				Destroy();
+				return 0;
+			}
+			lastBarrage = leaderCame && FireBarrage.Start(target, Faction, Faction.def.techLevel) != null;
 			Find.LetterStack.ReceiveLetter("ST_CrusadeArrivedTitle".Translate(), "ST_CrusadeArrivedBody".Translate(Faction.Name, string.Join(", ", members.Select(f => f.Name))), LetterDefOf.ThreatBig, new LookTargets(target.Parent), Faction);
-			ThreatsComponent.Log($"crusade arrived: {started}/{members.Count} raids, {total:F0} points");
+			ThreatsComponent.Log($"crusade arrived: {started}/{members.Count} raids, {total:F0} points, fire-armed {lastArmed}, barrage {lastBarrage}, pods {byPods}");
 			Destroy();
 			return started;
 		}
@@ -216,6 +329,11 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref startTick, "startTick");
 			Scribe_Values.Look(ref travelTicks, "travelTicks");
 			Scribe_Values.Look(ref arrived, "arrived");
+			Scribe_Values.Look(ref reason, "reason");
+			Scribe_References.Look(ref accused, "accused");
+			Scribe_Values.Look(ref penance, "penance");
+			Scribe_Values.Look(ref byPods, "byPods");
+			Scribe_Values.Look(ref lostTick, "lostTick", -1);
 			if (Scribe.mode == LoadSaveMode.PostLoadInit)
 			{
 				members ??= new List<Faction>();

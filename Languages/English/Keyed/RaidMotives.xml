@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Raid motives. {0} = raiding faction, {1} = colony name. Translated from the owner's Russian texts, 2026-12-12. -->
+
+  <!-- ===== Land and territory ===== -->
+  <HSK_RaidMotive_NewBase>{0} are looking for a place for a new settlement. Your valley is flat, has water and is sheltered from the wind, which makes it perfect. They have already drawn up the building plan, and you are not in it, not even as a footnote.</HSK_RaidMotive_NewBase>
+  <HSK_RaidMotive_TradeRoute>Your base sits on an old trade road, and the caravans of {0} have to make a detour. They decided it is cheaper to remove the obstacle than to overpay for fuel and explain the overspend to their bosses.</HSK_RaidMotive_TradeRoute>
+  <HSK_RaidMotive_Outpost>{0} need an outpost on this hill, but they do not feel like storming it. So they are in no hurry: let your supplies run out first, and your manners with them.</HSK_RaidMotive_Outpost>
+  <HSK_RaidMotive_Resources>Under your walls lies a vein that only the scouts of {0} knew about. Now they want it, and they see your walls as poor packaging.</HSK_RaidMotive_Resources>
+  <HSK_RaidMotive_FertileSoil>The lands of {0} are worn out, and your fields are dark and rich. The chief took it as a sign, although the farmers only suggested manure.</HSK_RaidMotive_FertileSoil>
+  <HSK_RaidMotive_HuntingGround>The hunters of {0} consider these plains their own. Your walls and traps scared off the herds and ruined their whole reputation as hunters.</HSK_RaidMotive_HuntingGround>
+  <HSK_RaidMotive_Wreckage>The ship wreckage on your land belongs to {0}, or so they say. They came to take what they call theirs, especially whatever lies loose and shines bright.</HSK_RaidMotive_Wreckage>
+  <HSK_RaidMotive_WaterSource>The stream in your valley is the only clean water for many days around. {0} believe water belongs to the strongest, and by a strange coincidence the strongest is them.</HSK_RaidMotive_WaterSource>
+  <HSK_RaidMotive_AncestralGraves>The bones of the ancestors of {0} lie on your hill. They demand that the strangers get off their graves, and stop grilling meat in the wrong place while they are at it.</HSK_RaidMotive_AncestralGraves>
+  <HSK_RaidMotive_MountainPass>{0} want to march troops through your pass. You are standing in the road, and they will clear the road with their usual directness and no sense of humour at all.</HSK_RaidMotive_MountainPass>
+  <HSK_RaidMotive_Fortress>Your walls are good, and {0} do not want to build their own. It is easier to take someone else's and then complain that repairs are expensive.</HSK_RaidMotive_Fortress>
+  <HSK_RaidMotive_GeothermalVent>A geothermal vent lies under your base. {0} have long been looking for such a power source and will not negotiate, because a treaty is boring and needs a signature.</HSK_RaidMotive_GeothermalVent>
+  <HSK_RaidMotive_Border>{0} have declared their border here. It runs straight through your yard, and they came to enforce it, ignoring small inconveniences like your house.</HSK_RaidMotive_Border>
+  <HSK_RaidMotive_LandingSite>The flat ground next to you is perfect for landing shuttles. {0} have already decided it is theirs, and they see your buildings as badly painted parking lines.</HSK_RaidMotive_LandingSite>
+
+  <!-- ===== Greed ===== -->
+  <HSK_RaidMotive_RumoredWealth>People whisper about the wealth of {1} in every port, usually adding a couple of zeros. {0} decided to check if it is true, and to fix their own finances on the way.</HSK_RaidMotive_RumoredWealth>
+  <HSK_RaidMotive_Slavers>{0} need workers. To them your colonists are not people but goods for the nearest market, with delivery straight to their fire.</HSK_RaidMotive_Slavers>
+  <HSK_RaidMotive_Livestock>The livestock of {1} is too well fed, and {0} have just slaughtered their last bull. They want to drive your herd to their fire and are already arguing over who gets the best cow.</HSK_RaidMotive_Livestock>
+  <HSK_RaidMotive_Famine>{0} are starving: their last harvest died, and their faith in a bright future with it. They came for your stores, because desperate people are twice as dangerous and were never taught manners.</HSK_RaidMotive_Famine>
+  <HSK_RaidMotive_TechRumor>A rumour has spread around the settlements that {1} has working technology. {0} hope to get it without needless talks, since talks mean paperwork again.</HSK_RaidMotive_TechRumor>
+  <HSK_RaidMotive_MedicineStock>{1} has too much medicine for such a small colony. {0} know what medicine is worth and do not like paying, especially when they can just come and take it.</HSK_RaidMotive_MedicineStock>
+  <HSK_RaidMotive_Silver>The silver of {1} lies idle, in the opinion of {0}. In their hands it will of course do more good, if only because they spend it faster.</HSK_RaidMotive_Silver>
+  <HSK_RaidMotive_Components>{0} are short of components to repair their machines. Your stores look just right, and your objections sound like minor technical noise.</HSK_RaidMotive_Components>
+  <HSK_RaidMotive_Artifacts>They say {1} keeps an ancient relic among its things. {0} are ready to kill for it, though they do not even know which end switches it on.</HSK_RaidMotive_Artifacts>
+  <HSK_RaidMotive_Organs>{0} trade in bodies and organs, and you have many healthy people. To them you are raw material, with rather good quality reviews.</HSK_RaidMotive_Organs>
+  <HSK_RaidMotive_FoodStock>The cellars of {1} are full, and the shelves of {0} are empty. They see no reason to share, since sharing is almost charity, and charity is not in their budget.</HSK_RaidMotive_FoodStock>
+  <HSK_RaidMotive_Hides>The hides and leather in your stores caught the eye of {0} long ago. Winter is close and they have forgotten how to hunt, but they have learned how to come uninvited.</HSK_RaidMotive_Hides>
+  <HSK_RaidMotive_Weapons>{0} heard about the weapons in your armoury. It is easier for them to take than to trade, since trade requires respect for other people's property.</HSK_RaidMotive_Weapons>
+  <HSK_RaidMotive_Gold>They say {1} has gold. That is enough for {0}, who consider checking rumours to be needless bureaucracy.</HSK_RaidMotive_Gold>
+  <HSK_RaidMotive_Ransom>{0} want to take colonists alive and demand a ransom. Nobody needs the dead, while the living can at least bargain and write complaints.</HSK_RaidMotive_Ransom>
+  <HSK_RaidMotive_Harvest>Your harvest ripened earlier than your neighbours'. {0} do not like waiting for their own, especially when someone else's is already ripe and so conveniently placed.</HSK_RaidMotive_Harvest>
+
+  <!-- ===== Revenge and honour ===== -->
+  <HSK_RaidMotive_Vengeance>Too many fighters of {0} never came back from past raids. Now they have a blood reason, and they will not stop until they have shown everyone they were right.</HSK_RaidMotive_Vengeance>
+  <HSK_RaidMotive_Bounty>There is a bounty on the colonists of {1}, and nobody knows who set it. {0} decided it is a good use of their time and a chance to stretch their legs.</HSK_RaidMotive_Bounty>
+  <HSK_RaidMotive_Contract>Someone paid {0} for this attack. They know nothing about you except the sum, and they did not ask, because curiosity pays badly in their line of work.</HSK_RaidMotive_Contract>
+  <HSK_RaidMotive_Insult>Once an envoy of {1} refused {0} hospitality. To them it is an insult, and they keep insults for years, carefully and with a detailed inventory.</HSK_RaidMotive_Insult>
+  <HSK_RaidMotive_RefusedTrade>{0} asked to trade and were refused. They decided that if you will not sell, they will have to take, and now at least without a discount.</HSK_RaidMotive_RefusedTrade>
+  <HSK_RaidMotive_Fugitive>A debtor who ran from {0} found shelter with you. They came for him and for what he owes them, interest and emotional damages included.</HSK_RaidMotive_Fugitive>
+  <HSK_RaidMotive_StolenGoods>Your traders bought goods stolen from {0}. The owners came to take back what is theirs, and they do not care who is to blame, as long as it comes back with interest.</HSK_RaidMotive_StolenGoods>
+  <HSK_RaidMotive_BrokenOath>Once a colonist of {1} gave his word to the people of {0} and broke it. They remember, and now your colony pays for someone else's forgetfulness.</HSK_RaidMotive_BrokenOath>
+  <HSK_RaidMotive_DuelChallenge>The chief of {0} has challenged your colony. The warriors want blood, not words, because they hear enough words every day at their meetings.</HSK_RaidMotive_DuelChallenge>
+  <HSK_RaidMotive_BloodFeud>The grandfathers of {0} feuded with those who lived here before you. The feud did not die with them, and you inherit it, though that clause was surely not in the will.</HSK_RaidMotive_BloodFeud>
+  <HSK_RaidMotive_CaravanClash>Your caravan clashed with people of {0} on the road. They believe the whole colony answers for the fight, especially those who have not apologised yet.</HSK_RaidMotive_CaravanClash>
+  <HSK_RaidMotive_Defector>A deserter from {0} is hiding among your people. They do not forgive traitors, and those who hide them even less, since that is double bookkeeping.</HSK_RaidMotive_Defector>
+  <HSK_RaidMotive_PrisonerKin>One of your prisoners is a relative of an important person in {0}. They came to free him, looking as if you were the ones who started a family scandal.</HSK_RaidMotive_PrisonerKin>
+  <HSK_RaidMotive_Debt>One of your former traders still owes {0}. They decided the debt passes to whoever lives on this land, which is handy bookkeeping, unless you count you.</HSK_RaidMotive_Debt>
+
+  <!-- ===== Faith and superstition ===== -->
+  <HSK_RaidMotive_Prophecy>The shaman of {0} dreamed of fire over your valley. He said only their blood can put it out, and the warriors followed him, although the firefighters had already offered water.</HSK_RaidMotive_Prophecy>
+  <HSK_RaidMotive_Plague>People of {0} have recently been sick and dying. They are sure the sickness came from your walls, and they want to burn its source, solving their heating problem on the way.</HSK_RaidMotive_Plague>
+  <HSK_RaidMotive_RiteOfPassage>The young warriors of {0} must prove their strength. Custom says this needs someone else's fire, yours, because their own would be a waste.</HSK_RaidMotive_RiteOfPassage>
+  <HSK_RaidMotive_Eclipse>There was a sign in the sky, and the priests of {0} read it as an order to drive the strangers from this land. They never studied astronomy, but they have confidence to spare.</HSK_RaidMotive_Eclipse>
+  <HSK_RaidMotive_Sacrifice>{0} need a great sacrifice before winter. The choice fell on you, and this may be the only time you were ever chosen unanimously.</HSK_RaidMotive_Sacrifice>
+  <HSK_RaidMotive_HolyGround>These hills are sacred to {0}, and you built a kitchen here. They came to cleanse the place with fire, although the smell of dinner clearly confuses them.</HSK_RaidMotive_HolyGround>
+  <HSK_RaidMotive_Heresy>{0} consider your way of life a heresy. They came not for loot but to set the world right, starting with your fence.</HSK_RaidMotive_Heresy>
+  <HSK_RaidMotive_Cult>A preacher of {0} has convinced his flock that your colony is a nest of corruption. They came with weapons and faith, and faith, as everyone knows, removes the need to check facts.</HSK_RaidMotive_Cult>
+  <HSK_RaidMotive_WorldEnd>The prophets of {0} say the world will end soon, so looting is no longer shameful. You happened to be the closest, so they do not plan to apologise.</HSK_RaidMotive_WorldEnd>
+  <HSK_RaidMotive_Totem>Your workers cut down a sacred tree of {0}. They believe the tree will take revenge unless it gets blood, and your building materials as well.</HSK_RaidMotive_Totem>
+  <HSK_RaidMotive_SacredBeast>One of your hunters killed a beast that {0} worshipped as a guardian spirit. Now the spirit demands payment, and the shaman demands a good share of the loot.</HSK_RaidMotive_SacredBeast>
+  <HSK_RaidMotive_AncientWrath>The ancestor spirits of {0} are angered by your picks and ploughs. The earth groans, say the shamans, while the geologists say it is just a bad foundation.</HSK_RaidMotive_AncientWrath>
+
+  <!-- ===== Weakness and chance ===== -->
+  <HSK_RaidMotive_WeakColony>Many know how few people {1} has. {0} decided you are easy prey and did not wait for you to get a proper garrison.</HSK_RaidMotive_WeakColony>
+  <HSK_RaidMotive_PowerVacuum>Nobody's rule is recognised here, and that suits {0}. Whoever plants a flag first is the master, and the rest can complain to international bodies, which do not exist here anyway.</HSK_RaidMotive_PowerVacuum>
+  <HSK_RaidMotive_NoWalls>{1} has almost no real fortifications. {0} do not like sieges when they can just walk in, especially if the door was left open out of politeness.</HSK_RaidMotive_NoWalls>
+  <HSK_RaidMotive_FreshColony>You arrived recently and your walls are not even dry. {0} know that newcomers are best caught before they dig in and file a complaint.</HSK_RaidMotive_FreshColony>
+  <HSK_RaidMotive_SickRumor>{0} heard a rumour that sickness has struck your colony. They came to finish off the weak, because a fair fight is for those who have time.</HSK_RaidMotive_SickRumor>
+  <HSK_RaidMotive_DeadLeader>Someone spread a rumour that your leader is dead. {0} did not check, since checking might spoil good news.</HSK_RaidMotive_DeadLeader>
+  <HSK_RaidMotive_FewGuards>{1} has few sentries. {0} counted them at night and decided a small squad would do, and if not, they can always say there were more of them.</HSK_RaidMotive_FewGuards>
+  <HSK_RaidMotive_RichAndWeak>{1} is rich but barely defended. To {0} that mix is an invitation, and to you a reason to revise the security budget.</HSK_RaidMotive_RichAndWeak>
+  <HSK_RaidMotive_TooQuiet>{1} has lived too long without trouble. {0} decided it is time to fix that, since variety is good for you, especially someone else's.</HSK_RaidMotive_TooQuiet>
+  <HSK_RaidMotive_BattleRumor>Smoke from a recent battle was seen over your valley. {0} came to see who is still standing and, with luck, help them fall.</HSK_RaidMotive_BattleRumor>
+  <HSK_RaidMotive_Distracted>{0} picked a moment when your people are busy working, not guarding. Tactically brilliant, strategically mean, and free of needless formalities.</HSK_RaidMotive_Distracted>
+  <HSK_RaidMotive_Isolated>Your nearest neighbour is many days away. {0} know that if you call for help nobody will come, except maybe a courier with adverts.</HSK_RaidMotive_Isolated>
+
+  <!-- ===== Politics and orders ===== -->
+  <HSK_RaidMotive_Warlord>A warlord of {0} has declared this region his. Everyone who does not pay him is an enemy, and those who pay are useful for now.</HSK_RaidMotive_Warlord>
+  <HSK_RaidMotive_Tribute>{0} demand a tribute you never heard of. They do not accept ignorance as payment, but they do accept silver, food and anything not nailed down.</HSK_RaidMotive_Tribute>
+  <HSK_RaidMotive_Conscription>{0} are raising an army and need recruits and supplies. They do not wait for volunteers, because volunteers usually want pay and decent conditions.</HSK_RaidMotive_Conscription>
+  <HSK_RaidMotive_CivilWar>{0} lost a civil war and are looking for a place to hide and regroup. Your colony fits, although you never voted on it.</HSK_RaidMotive_CivilWar>
+  <HSK_RaidMotive_ProxyWar>The enemies of {0} trade with you. They decided to cut that thread, and those holding it too, which is quite a complete solution.</HSK_RaidMotive_ProxyWar>
+  <HSK_RaidMotive_Rivalry>{0} compete with their neighbours for influence in the region. A raid on you is a way to show strength and use up some old ammunition.</HSK_RaidMotive_Rivalry>
+  <HSK_RaidMotive_Propaganda>Agitators have convinced the fighters of {0} that colonists at the edge of the world are oppressors. Now they come to "liberate" you, for some reason carrying loot bags.</HSK_RaidMotive_Propaganda>
+  <HSK_RaidMotive_NewChief>{0} have a new chief, and he needs a victory to be listened to. You happened to be nearby, so now you are part of his campaign programme.</HSK_RaidMotive_NewChief>
+  <HSK_RaidMotive_Mercenaries>The mercenaries of {0} have not been paid for a long time. They decided to take their pay from the first one they meet, and you met them first, very conveniently.</HSK_RaidMotive_Mercenaries>
+  <HSK_RaidMotive_OldMap>{0} have an old map that says these lands belong to them. They will not argue with the map, because a map is a document, and a document is almost the law.</HSK_RaidMotive_OldMap>
+  <HSK_RaidMotive_Registry>In the registry of {0} your plot is listed as abandoned. They came to take possession, ignoring the fact that you live here and even pay taxes.</HSK_RaidMotive_Registry>
+  <HSK_RaidMotive_Embargo>{0} have declared a blockade of the region, and your colony breaks it just by existing. They came to restore order and restock on the way.</HSK_RaidMotive_Embargo>
+
+  <!-- ===== Disaster and survival ===== -->
+  <HSK_RaidMotive_Drought>The wells of {0} have dried up, and your stream looks to them like a gift from heaven. They will not share, since in their view a gift from heaven can be claimed too.</HSK_RaidMotive_Drought>
+  <HSK_RaidMotive_Flood>A flood washed away the camp of {0}. They look for dry ground and a roof and take them by force, because asking for shelter is humiliating, and robbing is familiar.</HSK_RaidMotive_Flood>
+  <HSK_RaidMotive_HarshWinter>Winter was merciless to {0}. They do not expect to survive it without your warmth and food, and they very much expect you to share without much persuading.</HSK_RaidMotive_HarshWinter>
+  <HSK_RaidMotive_Wildfire>A wildfire destroyed the settlement of {0}. The survivors are bitter and looking for someone to take it out on, and your colony is the nearest fitting candidate.</HSK_RaidMotive_Wildfire>
+  <HSK_RaidMotive_Fallout>Toxic fallout poisoned the lands of {0}. They go where one can still breathe, and they do not think they must ask permission from those already breathing.</HSK_RaidMotive_Fallout>
+  <HSK_RaidMotive_Swarm>An insect swarm drove {0} out of their home. They came into someone else's house and do not apologise, since they now have a shared trauma and a very bad mood.</HSK_RaidMotive_Swarm>
+  <HSK_RaidMotive_MechRaid>Mechanoids ravaged the home of {0}. The survivors seek new shelter and do not think about ethics, especially with someone else's warm walls on the horizon.</HSK_RaidMotive_MechRaid>
+  <HSK_RaidMotive_Shipwreck>A ship of {0} crashed nearby. The survivors need food, repairs and shelter, and they do not know how to ask, but they do know how to come and take.</HSK_RaidMotive_Shipwreck>
+  <HSK_RaidMotive_Exiled>{0} were exiled by their own. They came to foreign land and act like people with nothing to lose but a strong wish to gain something.</HSK_RaidMotive_Exiled>
+  <HSK_RaidMotive_PoisonedWells>The wells of {0} are poisoned. They blame you, though the cause is something else entirely, but finding the real cause takes long, and you are much closer.</HSK_RaidMotive_PoisonedWells>
+
+  <!-- ===== Odd and personal ===== -->
+  <HSK_RaidMotive_Mistake>The scouts of {0} took you for another colony they had heard many bad things about. It is hard to talk them out of it now, since they are set on a fight and do not want to go home without a story.</HSK_RaidMotive_Mistake>
+  <HSK_RaidMotive_Bet>The fighters of {0} bet on dice over who takes your base first. The bets are placed, the stakes are high, and nobody will cancel it because of your inconvenient resistance.</HSK_RaidMotive_Bet>
+  <HSK_RaidMotive_Boredom>{0} got bored at their camp. Your colony looks like the best fun for a week, and your defences like a nice twist to the rules.</HSK_RaidMotive_Boredom>
+  <HSK_RaidMotive_Fame>Stories about {1} are told all over the sector. {0} want to add their own chapter, preferably with their name on the cover and your supplies in the appendix.</HSK_RaidMotive_Fame>
+  <HSK_RaidMotive_Madness>The leader of {0} has been saying strange things lately. His people follow him because they are afraid to stop, not because they understand the plan.</HSK_RaidMotive_Madness>
+  <HSK_RaidMotive_WeddingFeast>The chief of {0} is getting married, and the feast needs meat and grain. He does not want to spend his own stores, since a wedding is a celebration for everyone, and the costs for some reason should be yours.</HSK_RaidMotive_WeddingFeast>
+  <HSK_RaidMotive_TreasureMap>{0} bought a treasure map, and the cross is right on your land. They will dig however much you get in the way, because the map is worth more than your arguments.</HSK_RaidMotive_TreasureMap>
+  <HSK_RaidMotive_Psychoid>Rumours of your psychoid fields reached {0}. They want the harvest without the hassle, and without farming or permission as well.</HSK_RaidMotive_Psychoid>
+  <HSK_RaidMotive_Trophy>The commanders of {0} collect trophies. Your colonists look like worthy prey to them, especially those who look heroic enough for a shelf.</HSK_RaidMotive_Trophy>
+  <HSK_RaidMotive_Training>A commander of {0} believes his recruits need a real fight. You fit by distance, by strength and by your convenient lack of proper fortifications.</HSK_RaidMotive_Training>
+</LanguageData>

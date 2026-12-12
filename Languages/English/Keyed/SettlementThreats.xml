@@ -15,11 +15,11 @@
   <ST_CannibalMin>Cannibal threat only with at least {0} colonists</ST_CannibalMin>
   <ST_CaptiveDuration>Cannibals eat a captive after {0} days</ST_CaptiveDuration>
   <ST_EnableBadge>Problem badge on the world map</ST_EnableBadge>
-  <ST_EnableCrusades>Crusades</ST_EnableCrusades>
-  <ST_CrusadeSolo>Crusade: allies join when at peace with the leader; the leader may march alone</ST_CrusadeSolo>
-  <ST_CrusadeMinFactions>Crusade needs at least {0} hostile factions at peace with each other</ST_CrusadeMinFactions>
-  <ST_CrusadeSchedule>Crusade: not before day {0}, wealth {1}, {2} days apart, mean {3} days</ST_CrusadeSchedule>
-  <ST_CrusadeFactors>Crusade raid points x {0}; march time x {1} of a caravan's</ST_CrusadeFactors>
+  <ST_EnableCrusades>Inquisition</ST_EnableCrusades>
+  <ST_CrusadeSolo>Inquisition: allies join when at peace with the leader; the leader may march alone</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>Inquisition needs at least {0} hostile factions at peace with each other</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Inquisition: not before day {0}, wealth {1}, {2} days apart, mean {3} days</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Inquisition raid points x {0}; march time x {1} of a caravan's</ST_CrusadeFactors>
   <ST_LootFactor>Loot on a problem settlement x {0}</ST_LootFactor>
   <ST_EnableExpansion>Factions found new settlements</ST_EnableExpansion>
   <ST_ExpansionRate>A new settlement every {0} days on average, up to starting count x {1}</ST_ExpansionRate>
@@ -89,18 +89,18 @@ Reach the settlement in time to bring {1} home.</ST_CaptiveTakenBody>
   <ST_CaptiveLocationFallback>their settlement</ST_CaptiveLocationFallback>
   <ST_FoundTitle>{0} found</ST_FoundTitle>
   <ST_FoundBody>{1} is where {2} is holding {0}. The captive is alive. Get them out.</ST_FoundBody>
-  <ST_CrusadeTitle>Crusade</ST_CrusadeTitle>
+  <ST_CrusadeTitle>Inquisition</ST_CrusadeTitle>
   <ST_CrusadeIdeology>Their high priests call {0} a heresy against {1}.</ST_CrusadeIdeology>
   <ST_CrusadeHeresy>They call your colony a heresy that must be burned out.</ST_CrusadeHeresy>
-  <ST_CrusadeBody>{0} declares a crusade against your colony. {1}
+  <ST_CrusadeBody>{0} declares an inquisition against your colony. {1}
 
 The army marches from {2}: {3}. It will reach your colony in about {4} days and attack with everything it has, to loot your base and kill your people.
 
 You can follow it on the world map.</ST_CrusadeBody>
-  <ST_CrusadeDisbanded>The crusade of {0} has broken up.</ST_CrusadeDisbanded>
-  <ST_CrusadeArrivedTitle>The crusade has arrived</ST_CrusadeArrivedTitle>
-  <ST_CrusadeArrivedBody>The crusade of {0} has reached your colony: {1}.</ST_CrusadeArrivedBody>
-  <ST_CrusadeInspect>Crusade against {0}</ST_CrusadeInspect>
+  <ST_CrusadeDisbanded>The inquisition of {0} has broken up.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>The inquisition has arrived</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>The inquisition of {0} has reached your colony: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Inquisition against {0}</ST_CrusadeInspect>
   <ST_YourColony>your colony</ST_YourColony>
   <ST_CrusadeArmies>Armies: {0}</ST_CrusadeArmies>
   <ST_CrusadeArrival>Arrives in {0} days</ST_CrusadeArrival>
@@ -112,5 +112,60 @@ You can follow it on the world map.</ST_CrusadeBody>
   <ST_RewardBody>{0} is holding {1} wounded captives of {2} here: {3}. {4}</ST_RewardBody>
   <ST_DebugNoSettlement>No hostile settlement.</ST_DebugNoSettlement>
   <ST_DebugEnded>debug</ST_DebugEnded>
-  <ST_DebugNoCrusade>No crusade: need enough hostile factions at peace with each other and a world path (see the log with debug log on).</ST_DebugNoCrusade>
+  <ST_DebugNoCrusade>No inquisition: need enough hostile factions at peace with each other and a world path (see the log with debug log on).</ST_DebugNoCrusade>
+  <ST_EnableContraband>Contraband drops</ST_EnableContraband>
+  <ST_EnableRaidMotives>Raid motives in raid letters</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Contraband: not before day {0}, {1} days apart, mean {2} days</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Cargo value = colony wealth x {0}; refusing the police costs {1} goodwill; raid points x {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>organs</ST_CargoOrgans>
+  <ST_CargoCybernetics>cybernetics</ST_CargoCybernetics>
+  <ST_CargoDrugs>drugs</ST_CargoDrugs>
+  <ST_CargoWeapons>weapons</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Smuggler's offer</ST_ContrabandOfferTitle>
+  <ST_ContrabandPolice>{0} hunts this cargo and will come asking for it.</ST_ContrabandPolice>
+  <ST_ContrabandNoPolice>No lawful faction around will ask for it.</ST_ContrabandNoPolice>
+  <ST_ContrabandOfferBody>A smuggler calls on the comms: they need to drop a hot cargo near your colony and lie low. It is {0}, worth about {1} silver, stolen from {2} ({3}).
+
+{4} Its owners will come for it sooner or later.
+
+Accept, and the drop pods come down now; the cargo is yours to keep. The smuggler waits half a day for an answer.</ST_ContrabandOfferBody>
+  <ST_ContrabandAccept>Accept the drop</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Decline</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>The smuggler takes the cargo elsewhere.</ST_ContrabandDeclined>
+  <ST_ContrabandDroppedTitle>Contraband dropped</ST_ContrabandDroppedTitle>
+  <ST_ContrabandDroppedBody>The smuggler's drop pods have come down near your colony: {0} worth {1} silver. {2} will want it back.</ST_ContrabandDroppedBody>
+  <ST_ContrabandPoliceTitle>{0} wants the cargo</ST_ContrabandPoliceTitle>
+  <ST_ContrabandPoliceBody>{0} has tracked the stolen {1} to your colony and demands you hand it over.
+
+Hand it over and they leave in peace, grateful; {3} lose track of it. Keep it and your goodwill with {0} drops by {2}; if that makes them hostile, they come to take it by force. Either way, keeping it means {3} will come for it too.
+
+They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandPoliceBody>
+  <ST_ContrabandHandOver>Hand the cargo over</ST_ContrabandHandOver>
+  <ST_ContrabandKeep>Keep the cargo</ST_ContrabandKeep>
+  <ST_ContrabandHandedOver>{0} takes the contraband away.</ST_ContrabandHandedOver>
+  <ST_ContrabandPoliceBackOff>{0} backs off for now, but will not forget.</ST_ContrabandPoliceBackOff>
+  <ST_ContrabandPoliceRaid>{0} comes for the contraband</ST_ContrabandPoliceRaid>
+  <ST_ContrabandOwnersRaid>{0} comes for its stolen cargo</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>No contraband: one is already running, or there is no hostile faction to own the cargo.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Witch hunt</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Hunt for the blood witch</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Inquisition against the machine heretic</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>They say {0} is a witch who speaks to the void, and they come to burn the witch.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>They say {0} drinks the blood of the living, and they come to burn the blood witch.</ST_CrusadeBlood>
+  <ST_CrusadeMech>They say {0} commands soulless machines, and they come to burn the heretic.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>Their herald demands that you renounce your heresy and pay a penance of {0} silver. Inquisitors carry fire: molotovs, incendiary launchers, and a burning barrage before the assault.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>Their herald demands that you hand over {0} for the pyre, or renounce the heresy and pay a penance of {1} silver. Inquisitors carry fire: molotovs, incendiary launchers, and a burning barrage before the assault.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Hand over {0} to be burned</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>{0} is not in the colony</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Renounce and pay {0} silver</ST_CrusadePenance>
+  <ST_CrusadeDefy>Defy them</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>{0} burned {1} and turned back.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>{0} took a penance of {1} silver and turned back.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>{0} burned</ST_BurnedTitle>
+  <ST_BurnedBody>{0} burned {1} at the stake.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>Inquisition follows</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Your colony left, but the inquisition of {0} did not give up. It {1}. It will arrive in about {2} days.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>marches on your new home</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>follows you by drop pods</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>the cargo is not all here: {0}</ST_ContrabandCargoMissing>
 </LanguageData>

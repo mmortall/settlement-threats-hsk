@@ -2,8 +2,8 @@
 <Defs>
 	<WorldObjectDef>
 		<defName>ST_CrusadeArmy</defName>
-		<label>crusade</label>
-		<description>An army of several factions marching to burn out a heresy.</description>
+		<label>inquisition</label>
+		<description>An inquisition army of one or more factions marching to burn out a heresy.</description>
 		<worldObjectClass>SettlementThreats.CrusadeArmy</worldObjectClass>
 		<texture>World/WorldObjects/Caravan</texture>
 		<useDynamicDrawer>true</useDynamicDrawer>
@@ -22,6 +22,38 @@
 		<bounce>true</bounce>
 		<arriveSound>LetterArrive_BadUrgent</arriveSound>
 	</LetterDef>
+
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>ST_ContrabandChoice</defName>
+		<letterClass>SettlementThreats.ChoiceLetter_Contraband</letterClass>
+		<color>(200, 160, 60)</color>
+		<flashColor>(255, 210, 80)</flashColor>
+		<flashInterval>90</flashInterval>
+		<bounce>true</bounce>
+		<arriveSound>LetterArrive</arriveSound>
+	</LetterDef>
+
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>ST_CrusadeHerald</defName>
+		<letterClass>SettlementThreats.ChoiceLetter_Crusade</letterClass>
+		<color>(220, 90, 30)</color>
+		<flashColor>(255, 130, 40)</flashColor>
+		<flashInterval>90</flashInterval>
+		<bounce>true</bounce>
+		<arriveSound>LetterArrive_BadUrgent</arriveSound>
+	</LetterDef>
+
+	<ThingDef>
+		<defName>ST_FireBarrage</defName>
+		<label>incendiary barrage</label>
+		<thingClass>SettlementThreats.FireBarrage</thingClass>
+		<category>Ethereal</category>
+		<tickerType>Normal</tickerType>
+		<useHitPoints>false</useHitPoints>
+		<drawerType>None</drawerType>
+		<selectable>false</selectable>
+		<altitudeLayer>MetaOverlays</altitudeLayer>
+	</ThingDef>
 
 	<GameConditionDef>
 		<defName>ST_HostileBeacon</defName>

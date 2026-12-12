@@ -34,6 +34,21 @@ namespace SettlementThreats
 		[DebugAction(Cat, "Demand: cannibals", allowedGameStates = AllowedGameStates.PlayingOnMap)]
 		private static void DemandCannibals() => Demand(ProblemKind.Cannibals);
 
+		[DebugAction(Cat, "Contraband: offer", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void ContrabandOffer()
+		{
+			if (!Contraband.TryStart(null, null)) { Messages.Message("ST_DebugNoContraband".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Contraband: next stage now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void ContrabandNow()
+		{
+			ContrabandRun run = ThreatsComponent.Get?.contraband;
+			if (run == null) { return; }
+			run.nextTick = run.deadlineTick = Find.TickManager.TicksGame - 1;
+			Contraband.Tick(Find.TickManager.TicksGame);
+		}
+
 		[DebugAction(Cat, "Act problems now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
 		private static void ActNow()
 		{
