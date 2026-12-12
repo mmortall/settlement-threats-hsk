@@ -4,4 +4,6 @@
   <ST_ProblemBattery.description>Важка гармата, з якої поселення обстрілює далеку колонію. Знищіть гармату, щоб припинити обстріл.</ST_ProblemBattery.description>
   <ST_ProblemBeacon.label>ворожий пси-маяк</ST_ProblemBeacon.label>
   <ST_ProblemBeacon.description>Пси-випромінювач, налаштований на далеку колонію, щоб мучити її мешканців. Знищіть його, щоб усунути ефект.</ST_ProblemBeacon.description>
+  <ST_ProblemDronerImperial.label>імперський пси-випромінювач</ST_ProblemDronerImperial.label>
+  <ST_ProblemDronerImperial.description>Імперський пси-випромінювач, націлений на далеку колонію. Знищіть його, щоб припинити пси-гул.</ST_ProblemDronerImperial.description>
 </LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_BountyHunt.letterLabelEnemy>현상금 사냥꾼</ST_BountyHunt.letterLabelEnemy>
+  <ST_BountyHunt.arrivalTextEnemy>그들은 당신의 사람 중 한 명을 잡으러 왔습니다. 가능하면 산 채로 데려가고 떠날 것입니다.</ST_BountyHunt.arrivalTextEnemy>
+  <ST_BountyHunt.letterLabelFriendly>우호 세력</ST_BountyHunt.letterLabelFriendly>
+  <ST_BountyHunt.arrivalTextFriendly>그들이 진입합니다.</ST_BountyHunt.arrivalTextFriendly>
+  <ST_GrabCargo.letterLabelEnemy>화물 습격</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.arrivalTextEnemy>그들은 자기 화물을 가지러 왔습니다. 화물을 들고 떠날 것입니다.</ST_GrabCargo.arrivalTextEnemy>
+  <ST_GrabCargo.letterLabelFriendly>우호 세력</ST_GrabCargo.letterLabelFriendly>
+  <ST_GrabCargo.arrivalTextFriendly>그들이 진입합니다.</ST_GrabCargo.arrivalTextFriendly>
+</LanguageData>

@@ -113,4 +113,102 @@ Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
   <ST_DebugNoSettlement>Nenhum assentamento hostil.</ST_DebugNoSettlement>
   <ST_DebugEnded>depuração</ST_DebugEnded>
   <ST_DebugNoCrusade>Sem inquisição: são necessárias facções hostis suficientes em paz entre si e uma rota. Ative e consulte o registro de depuração.</ST_DebugNoCrusade>
+  <ST_EnableContraband>Lançamentos de contrabando</ST_EnableContraband>
+  <ST_EnableRaidMotives>Motivos do ataque nas cartas de ataque</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Contrabando: não antes do dia {0}, intervalo mínimo {1} dias, em média {2} dias</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Valor da carga = riqueza da colônia × {0}; recusar as autoridades custa {1} de boa vontade; pontos de ataque × {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>órgãos</ST_CargoOrgans>
+  <ST_CargoCybernetics>cibernética</ST_CargoCybernetics>
+  <ST_CargoDrugs>drogas</ST_CargoDrugs>
+  <ST_CargoWeapons>armas</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Oferta de contrabandista</ST_ContrabandOfferTitle>
+  <ST_ContrabandPolice>{0} está atrás dessa carga e virá exigi-la.</ST_ContrabandPolice>
+  <ST_ContrabandNoPolice>Não há nenhuma facção legalista por perto para exigi-la.</ST_ContrabandNoPolice>
+  <ST_ContrabandOfferBody>Um contrabandista chama pelo rádio: ele precisa largar uma carga quente perto da sua colônia e desaparecer por um tempo. A carga é {0}, vale cerca de {1} de prata e foi roubada de {2} ({3}).
+
+{4} Os donos virão buscá-la mais cedo ou mais tarde.
+
+Se aceitar, as cápsulas caem agora e a carga fica com você. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
+  <ST_ContrabandAccept>Aceitar a entrega</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Recusar</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>O contrabandista leva a carga para outro lugar.</ST_ContrabandDeclined>
+  <ST_ContrabandDroppedTitle>Contrabando entregue</ST_ContrabandDroppedTitle>
+  <ST_ContrabandDroppedBody>As cápsulas do contrabandista caíram perto da sua colônia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
+  <ST_ContrabandPoliceTitle>{0} exige a carga</ST_ContrabandPoliceTitle>
+  <ST_ContrabandPoliceBody>{0} rastreou a carga roubada ({1}) até sua colônia e exige que você a entregue.
+
+Se entregar, eles vão embora em paz e agradecidos, e {3} perde o rastro da carga. Se ficar com ela, sua boa vontade com {0} cai {2}; se isso os tornar hostis, eles virão tomá-la à força. De todo modo, ficar com a carga significa que {3} também virá buscá-la.
+
+Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_ContrabandPoliceBody>
+  <ST_ContrabandHandOver>Entregar a carga</ST_ContrabandHandOver>
+  <ST_ContrabandKeep>Ficar com a carga</ST_ContrabandKeep>
+  <ST_ContrabandHandedOver>{0} levou o contrabando.</ST_ContrabandHandedOver>
+  <ST_ContrabandPoliceBackOff>{0} recua por enquanto, mas não vai esquecer.</ST_ContrabandPoliceBackOff>
+  <ST_ContrabandPoliceRaid>{0} vem buscar o contrabando</ST_ContrabandPoliceRaid>
+  <ST_ContrabandOwnersRaid>{0} vem buscar a carga roubada</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>Sem contrabando: já existe um em andamento ou não há facção hostil para ser dona da carga.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Caça às bruxas</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Caça à bruxa de sangue</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Inquisição contra o herege das máquinas</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>Dizem que {0} é uma bruxa que fala com o vazio, e eles vêm queimar a bruxa.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>Dizem que {0} bebe o sangue dos vivos, e eles vêm queimar a bruxa de sangue.</ST_CrusadeBlood>
+  <ST_CrusadeMech>Dizem que {0} comanda máquinas sem alma, e eles vêm queimar o herege.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>O emissário deles exige que você renuncie à heresia e pague uma penitência de {0} de prata. Os inquisidores trazem fogo: coquetéis molotov, lançadores incendiários e um bombardeio incendiário antes do assalto.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>O emissário deles exige que você entregue {0} para a fogueira, ou que renuncie à heresia e pague uma penitência de {1} de prata. Os inquisidores trazem fogo: coquetéis molotov, lançadores incendiários e um bombardeio incendiário antes do assalto.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Entregar {0} para a fogueira</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>{0} não está na colônia</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Renunciar e pagar {0} de prata</ST_CrusadePenance>
+  <ST_CrusadeDefy>Enfrentá-los</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>{0} queimou {1} na fogueira e deu meia-volta.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>{0} aceitou a penitência de {1} de prata e deu meia-volta.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>Execução na fogueira: {0}</ST_BurnedTitle>
+  <ST_BurnedBody>{0} queimou {1} na fogueira.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>A inquisição segue atrás</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Sua colônia partiu, mas a inquisição de {0} não desistiu: {1}. Deve chegar em cerca de {2} dias.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>marcha rumo ao seu novo lar</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>vai atrás de você em cápsulas de lançamento</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>a carga não está completa: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Colono procurado: uma facção exige a entrega de um dos seus colonos</ST_EnableWanted>
+  <ST_WantedSchedule>Procurado: o primeiro após {0} dias, intervalo {1} dias, em média a cada {2} dias</ST_WantedSchedule>
+  <ST_WantedFactors>Procurado: recompensa {0} do valor, boa vontade {1}, ataque dos caçadores ×{2}</ST_WantedFactors>
+  <ST_ContrabandBuyback>Os donos oferecem recompra: chance {0}, preço {1} do valor</ST_ContrabandBuyback>
+  <ST_CrusadeBattleShare>Combate da caravana com um exército da inquisição: {0} da força dele entra em campo</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Variantes imperiais (Royalty): ataques orbitais, emissores psíquicos, cápsulas de lançamento</ST_EnableImperial>
+  <ST_WantedTitle>{0} está na lista de procurados</ST_WantedTitle>
+  <ST_WantedBody>Um emissário de {0}, vindo de {1}, mandou uma mensagem.\n\n{2}\n\nEles exigem a entrega de {3}. Se entregar, você recebe {4} de prata. Ou pague {5} de prata e eles arquivam o caso. Se recusar, as relações caem {6} e caçadores de recompensas virão.\n\nO colono entregue fica preso com eles; você pode recuperá-lo mais tarde.</ST_WantedBody>
+  <ST_WantedDeserter>{0} serviu {1} no passado e fugiu. Para eles, isso é deserção.</ST_WantedDeserter>
+  <ST_WantedCriminal>{0} tem um passado criminoso. {1} afirma ter sido roubado por essa pessoa.</ST_WantedCriminal>
+  <ST_WantedGrudge>{1} guarda rancor de {0} por uma briga antiga.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Entregar {0} (+{1} de prata)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Pagar {0} de prata para encerrar o caso</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Recusar</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} não está em um mapa da colônia ou não pode ser levado agora</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} foi entregue a {1}. Você recebeu {2} de prata.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0} aceitou {1} de prata e encerrou o caso de {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>você se recusou a entregar {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>Você se recusou a entregar {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>A facção {0} está furiosa porque você protege {1}. A recompensa de {3} de prata está valendo: {2} enviará caçadores atrás de {1}. Eles querem capturar a pessoa viva.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Caçadores de recompensas: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Os caçadores de {0} vieram buscar {1}. Vão tentar derrubar e carregar a pessoa embora, e partirão quando o trabalho estiver feito.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>Os caçadores de {0} estão indo embora: a caça a {1} terminou.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackTitle>{0} quer sua carga de volta</ST_ContrabandBuybackTitle>
+  <ST_ContrabandBuybackBody>Um mensageiro de {0} descobriu a carga que você guarda: {1}. Em vez de um ataque, eles oferecem recomprá-la por {2} de prata. Se recusar, virão tomá-la à força.</ST_ContrabandBuybackBody>
+  <ST_ContrabandSellBack>Vender a carga de volta (+{0} de prata)</ST_ContrabandSellBack>
+  <ST_ContrabandSoldBack>{0} recomprou sua carga por {1} de prata.</ST_ContrabandSoldBack>
+  <ST_ContrabandBuybackRefused>{0} vai tomar a carga à força.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0} recuperou sua carga e está indo embora.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Atacar a inquisição de {0}</ST_AttackCrusade>
+  <ST_AttackingCrusade>atacando a inquisição de {0}</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>nenhum colono aqui é capaz de lutar</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>o exército está dentro de um assentamento; intercepte-o na estrada</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>O exército da inquisição seguiu adiante. Alcance-o no mapa-múndi.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Combate com a inquisição</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Sua caravana alcançou o exército da inquisição de {0}. A vanguarda dele, com {1} combatentes, vem ao seu encontro. Força do exército: {2}.\n\nCada combatente derrubado enfraquece o exército; enquanto o combate durar, ele fica parado. Um exército derrotado dá meia-volta.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>A inquisição de {0} perdeu gente no combate. Força do exército: {1}.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>A inquisição de {0} foi derrotada no combate e dá meia-volta.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Força: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Em combate com sua caravana; a marcha está parada.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Ataque orbital de {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} chamou uma salva orbital de {0} contra sua colônia. Tire seu povo da área do alvo.</ST_OrbitalBody>
+  <ST_DebugNoWanted>Nenhuma facção ou colono serve para um caso de procurado agora.</ST_DebugNoWanted>
 </LanguageData>

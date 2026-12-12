@@ -113,4 +113,102 @@
   <ST_DebugNoSettlement>Немає ворожого поселення.</ST_DebugNoSettlement>
   <ST_DebugEnded>зневадження</ST_DebugEnded>
   <ST_DebugNoCrusade>Інквізиція неможлива: потрібен маршрут і достатньо ворожих фракцій, що не воюють між собою. Подробиці в журналі зневадження.</ST_DebugNoCrusade>
+  <ST_EnableContraband>Скидання контрабанди</ST_EnableContraband>
+  <ST_EnableRaidMotives>Мотиви нападу в листах про напади</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Контрабанда: не раніше дня {0}, мінімальний інтервал (дн.): {1}, середнє очікування (дн.): {2}</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Вартість вантажу = багатство колонії × {0}; відмова владі коштує {1} відносин; очки нападу × {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>органи</ST_CargoOrgans>
+  <ST_CargoCybernetics>кібернетика</ST_CargoCybernetics>
+  <ST_CargoDrugs>наркотики</ST_CargoDrugs>
+  <ST_CargoWeapons>зброя</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Пропозиція контрабандиста</ST_ContrabandOfferTitle>
+  <ST_ContrabandPolice>За цим вантажем полює фракція «{0}», і за ним прийдуть.</ST_ContrabandPolice>
+  <ST_ContrabandNoPolice>Законної влади поблизу немає — вантаж ніхто не вимагатиме.</ST_ContrabandNoPolice>
+  <ST_ContrabandOfferBody>На зв’язок вийшов контрабандист: йому треба скинути гарячий вантаж біля вашої колонії й залягти на дно. Вантаж: {0}, приблизно на {1} од. срібла, украдений у фракції «{2}» ({3}).
+
+{4} Господарі вантажу рано чи пізно прийдуть за ним.
+
+Якщо погодитеся, капсули впадуть одразу, і вантаж залишиться вам. Контрабандист чекає відповіді пів дня.</ST_ContrabandOfferBody>
+  <ST_ContrabandAccept>Прийняти скидання</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Відмовитися</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>Контрабандист повіз вантаж в інше місце.</ST_ContrabandDeclined>
+  <ST_ContrabandDroppedTitle>Контрабанду скинуто</ST_ContrabandDroppedTitle>
+  <ST_ContrabandDroppedBody>Капсули контрабандиста впали біля вашої колонії: {0} на {1} од. срібла. Фракція «{2}» захоче повернути своє.</ST_ContrabandDroppedBody>
+  <ST_ContrabandPoliceTitle>Фракція «{0}» вимагає вантаж</ST_ContrabandPoliceTitle>
+  <ST_ContrabandPoliceBody>Фракція «{0}» відстежила крадений вантаж ({1}) до вашої колонії й вимагає його видати.
+
+Видасте — вони підуть із миром і вдячністю, а фракція «{3}» втратить слід вантажу. Залишите собі — відносини з фракцією «{0}» впадуть на {2}; якщо це зробить її ворогом, вона прийде забрати вантаж силою. Та й у будь-якому разі за вантажем прийде фракція «{3}».
+
+Відповіді чекають пів дня; тиша вважається відмовою.</ST_ContrabandPoliceBody>
+  <ST_ContrabandHandOver>Видати вантаж</ST_ContrabandHandOver>
+  <ST_ContrabandKeep>Залишити вантаж собі</ST_ContrabandKeep>
+  <ST_ContrabandHandedOver>Фракція «{0}» забрала контрабанду.</ST_ContrabandHandedOver>
+  <ST_ContrabandPoliceBackOff>Фракція «{0}» поки відступає, але цього не забуде.</ST_ContrabandPoliceBackOff>
+  <ST_ContrabandPoliceRaid>Фракція «{0}» іде за контрабандою</ST_ContrabandPoliceRaid>
+  <ST_ContrabandOwnersRaid>Фракція «{0}» іде за краденим вантажем</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>Контрабанди не буде: вона вже триває або немає ворожої фракції — господаря вантажу.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Полювання на відьом</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Полювання на криваву відьму</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Інквізиція проти єретика машин</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>Кажуть, {0} — відьма, що говорить із пустотою. Відьму йдуть спалити.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>Кажуть, {0} п’є кров живих. Криваву відьму йдуть спалити.</ST_CrusadeBlood>
+  <ST_CrusadeMech>Кажуть, {0} керує бездушними машинами. Єретика йдуть спалити.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>Їхній глашатай вимагає відректися від єресі та сплатити покуту: {0} од. срібла. Інквізитори несуть вогонь: коктейлі Молотова, запальні гранатомети й вогненний обстріл перед штурмом.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>Їхній глашатай вимагає видати на вогнище: {0}. Або відректися від єресі та сплатити покуту: {1} од. срібла. Інквізитори несуть вогонь: коктейлі Молотова, запальні гранатомети й вогненний обстріл перед штурмом.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Видати на вогнище: {0}</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>немає в колонії: {0}</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Відректися й сплатити {0} од. срібла</ST_CrusadePenance>
+  <ST_CrusadeDefy>Дати відпір</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>Фракція «{0}» спалила на вогнищі: {1}. Інквізиція повернула назад.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>Фракція «{0}» взяла покуту ({1} од. срібла). Інквізиція повернула назад.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>Спалення: {0}</ST_BurnedTitle>
+  <ST_BurnedBody>Фракція «{0}» спалила на вогнищі: {1}.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>Інквізиція йде слідом</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Колонія пішла, але інквізиція фракції «{0}» не здалася: {1}. Прибуття приблизно через {2} дн.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>військо йде до вашого нового дому</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>військо летить за вами в капсулах</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>вантаж зібрано не весь: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Розшук колоніста: фракція вимагає видати одного з колоністів</ST_EnableWanted>
+  <ST_WantedSchedule>Розшук: перший через {0} дн., перерва {1} дн., у середньому раз на {2} дн.</ST_WantedSchedule>
+  <ST_WantedFactors>Розшук: винагорода {0} вартості, відносини {1}, напад мисливців ×{2}</ST_WantedFactors>
+  <ST_ContrabandBuyback>Господарі пропонують викуп: шанс {0}, ціна {1} вартості</ST_ContrabandBuyback>
+  <ST_CrusadeBattleShare>Бій каравану з військом інквізиції: у поле виходить {0} його сили</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Імперські варіанти (Royalty): орбітальні удари, пси-випромінювачі, капсули</ST_EnableImperial>
+  <ST_WantedTitle>{0} у розшуку</ST_WantedTitle>
+  <ST_WantedBody>Посланець фракції «{0}» з поселення «{1}» передав вість.\n\n{2}\n\nВони вимагають видати {3}. Видасте — отримаєте {4} од. срібла. Або сплатите {5} од. срібла, і справу закриють. Відмовите — відносини впадуть на {6}, і прийдуть мисливці за головами.\n\nВиданий колоніст буде в них у полоні, його можна буде повернути пізніше.</ST_WantedBody>
+  <ST_WantedDeserter>{0} має за собою службу у фракції «{1}» і втечу звідти. Там це називають дезертирством.</ST_WantedDeserter>
+  <ST_WantedCriminal>{0} має кримінальне минуле. У поселенні «{1}» кажуть, що їхнє пограбування — на совісті {0}.</ST_WantedCriminal>
+  <ST_WantedGrudge>Поселення «{1}» тримає зло на {0} за давню сварку.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Видати {0} (+{1} од. срібла)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Сплатити {0} од. срібла й закрити справу</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Відмовити</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} не на домашній мапі, або зараз його не можна забрати</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} видано фракції «{1}». Отримано {2} од. срібла.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>Фракція «{0}» взяла {1} од. срібла й закрила справу {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>ви відмовилися видати {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>Ви не видали {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>Фракція «{0}» лютує, що ви прикриваєте {1}. Винагороду в {3} од. срібла оголошено: фракція «{2}» надішле мисливців за {1}. Вони хочуть узяти ціль живою.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Мисливці за головами: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Мисливці фракції «{0}» прийшли за {1}. Вони спробують звалити ціль і забрати її з собою, а зроблять своє — підуть.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>Мисливці фракції «{0}» ідуть: полювання на {1} закінчено.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackTitle>Фракція «{0}» хоче повернути вантаж</ST_ContrabandBuybackTitle>
+  <ST_ContrabandBuybackBody>Кур’єр фракції «{0}» знайшов у вас вантаж: {1}. Замість нападу вони пропонують викупити його за {2} од. срібла. Відмовите — прийдуть забрати силою.</ST_ContrabandBuybackBody>
+  <ST_ContrabandSellBack>Продати вантаж назад (+{0} од. срібла)</ST_ContrabandSellBack>
+  <ST_ContrabandSoldBack>Фракція «{0}» викупила свій вантаж за {1} од. срібла.</ST_ContrabandSoldBack>
+  <ST_ContrabandBuybackRefused>Фракція «{0}» забере вантаж силою.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>Фракція «{0}» забрала свій вантаж і йде.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Атакувати інквізицію фракції «{0}»</ST_AttackCrusade>
+  <ST_AttackingCrusade>атакує інквізицію фракції «{0}»</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>тут немає колоніста, здатного воювати</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>військо стоїть у поселенні; перехопіть його в дорозі</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>Військо інквізиції рушило далі. Наздоженіть його на мапі світу.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Бій з інквізицією</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Ваш караван наздогнав військо інквізиції фракції «{0}». Назустріч виходить його авангард: {1} бійців. Сила війська: {2}.\n\nКожен звалений боєць послаблює військо; поки триває бій, воно стоїть. Розбите військо повертає назад.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>Інквізиція фракції «{0}» втратила людей у бою. Сила війська: {1}.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>Інквізицію фракції «{0}» розбито в бою, і вона повертає назад.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Сила: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Б’ється з вашим караваном; марш зупинено.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Орбітальний удар із поселення «{0}»</ST_OrbitalTitle>
+  <ST_OrbitalBody>Фракція «{1}» викликала орбітальний залп із поселення «{0}» по вашій колонії. Виведіть людей із зони удару.</ST_OrbitalBody>
+  <ST_DebugNoWanted>Зараз немає підходящої фракції або колоніста для розшуку.</ST_DebugNoWanted>
 </LanguageData>

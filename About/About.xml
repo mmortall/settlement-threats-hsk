@@ -3,7 +3,7 @@
 	<name>Settlement Threats (HSK)</name>
 	<author>rim_modding</author>
 	<packageId>rimmodding.settlementthreats</packageId>
-	<modVersion>0.1.1-hsk</modVersion>
+	<modVersion>0.2.0-hsk</modVersion>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
@@ -17,5 +17,19 @@
 		<li>brrainz.harmony</li>
 		<li>rimmodding.fortifiedsettlements</li>
 	</loadAfter>
-	<description>Hostile faction settlements near your colony can become problems. A messenger demands tribute; refuse, and the settlement shells your colony, raises a psychic beacon, sends raids more often, or (cannibal factions) comes to take your people. Defeat the settlement, or pay later, to end it. Factions also found new settlements over time. Mid game only and rare; all numbers are in mod settings.</description>
+	<description>Nearby faction settlements stop being map decoration and start reacting to your colony.
+
+Tribute and problems: a messenger from a hostile settlement demands silver or a colonist. Refuse, and the settlement becomes a problem: it shells your colony, raises a psychic droner, sends raids more often, or (cannibal factions) comes to take your people. Destroy the settlement or pay later to end it.
+
+Inquisition: in the late game, hostile factions at peace with each other can join a holy army against a wealthy, heretical colony. A herald names the reasons and the price; the army marches across the world map, can be caught on the road by a caravan, and fights with a fire barrage when it arrives. Pay penance, hand over the accused, or fight.
+
+Contraband: a smuggler asks to hide stolen cargo at your colony. A lawful faction may come asking for it, the owners may offer to buy it back, or they may raid you to grab it.
+
+Wanted colonist: a friendly faction puts a bounty on one of your people for a past crime. Hand them over, pay it off, or face bounty hunters.
+
+Raid motives: raids from nearby settlements get a reason in their letter.
+
+Factions also found new settlements over time.
+
+Optional support: Royalty (imperial variants of demands and problems, psycasters as witches), Ideology (heresy), Biotech (sanguophages and mechanitors as reasons for the inquisition), Combat Extended (ammo for inquisition weapons). Mid and late game only, rare by default; every event can be turned off and all numbers are in mod settings.</description>
 </ModMetaData>

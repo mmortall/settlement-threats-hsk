@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_BountyHunt.letterLabelEnemy>赏金猎人</ST_BountyHunt.letterLabelEnemy>
+  <ST_BountyHunt.arrivalTextEnemy>他们是为你们中的某个人而来。他们会尽量活捉目标，然后离开。</ST_BountyHunt.arrivalTextEnemy>
+  <ST_BountyHunt.letterLabelFriendly>友军</ST_BountyHunt.letterLabelFriendly>
+  <ST_BountyHunt.arrivalTextFriendly>他们正在进场。</ST_BountyHunt.arrivalTextFriendly>
+  <ST_GrabCargo.letterLabelEnemy>夺货袭击</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.arrivalTextEnemy>他们是为自己的货物而来。他们会把货物带走，然后离开。</ST_GrabCargo.arrivalTextEnemy>
+  <ST_GrabCargo.letterLabelFriendly>友军</ST_GrabCargo.letterLabelFriendly>
+  <ST_GrabCargo.arrivalTextFriendly>他们正在进场。</ST_GrabCargo.arrivalTextFriendly>
+</LanguageData>

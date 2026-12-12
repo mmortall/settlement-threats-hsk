@@ -113,4 +113,102 @@
   <ST_DebugNoSettlement>没有敌对定居点。</ST_DebugNoSettlement>
   <ST_DebugEnded>调试操作</ST_DebugEnded>
   <ST_DebugNoCrusade>无法发动宗教裁判：需要足够多彼此和平的敌对派系，还需要可通行的路线。请启用并查看调试日志。</ST_DebugNoCrusade>
+  <ST_EnableContraband>走私品空投</ST_EnableContraband>
+  <ST_EnableRaidMotives>在袭击信件中显示袭击动机</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>走私品：最早第 {0} 天，最短间隔 {1} 天，平均 {2} 天</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>货物价值 = 殖民地财富 × {0}；拒绝执法派系损失 {1} 好感度；袭击点数 × {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>器官</ST_CargoOrgans>
+  <ST_CargoCybernetics>仿生部件</ST_CargoCybernetics>
+  <ST_CargoDrugs>毒品</ST_CargoDrugs>
+  <ST_CargoWeapons>武器</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>走私者的提议</ST_ContrabandOfferTitle>
+  <ST_ContrabandPolice>{0}正在追查这批货物，还会派人上门索要。</ST_ContrabandPolice>
+  <ST_ContrabandNoPolice>附近没有合法派系会来索要。</ST_ContrabandNoPolice>
+  <ST_ContrabandOfferBody>一名走私者通过通讯联系你：他需要把一批烫手的货物投放在殖民地附近，然后躲一阵子。货物是{0}，价值约 {1} 白银，从{2}（{3}）那里偷来的。
+
+{4}货物的主人迟早会来讨回。
+
+接受的话，空投舱立刻降落，货物归你。走私者会等半天答复。</ST_ContrabandOfferBody>
+  <ST_ContrabandAccept>接受空投</ST_ContrabandAccept>
+  <ST_ContrabandDecline>拒绝</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>走私者把货物运去了别处。</ST_ContrabandDeclined>
+  <ST_ContrabandDroppedTitle>走私品已空投</ST_ContrabandDroppedTitle>
+  <ST_ContrabandDroppedBody>走私者的空投舱降落在殖民地附近：{0}，价值 {1} 白银。{2}会想把它拿回去。</ST_ContrabandDroppedBody>
+  <ST_ContrabandPoliceTitle>{0}索要货物</ST_ContrabandPoliceTitle>
+  <ST_ContrabandPoliceBody>{0}一路追查被盗的{1}，查到了你的殖民地，要求你交出货物。
+
+交出去，他们会心存感激地和平离开，{3}也会失去货物的线索。留下货物，你与{0}的好感度会下降 {2}；若因此变为敌对，他们会前来强取。无论如何，留下货物也意味着{3}同样会来讨回。
+
+他们会等半天答复；沉默视为拒绝。</ST_ContrabandPoliceBody>
+  <ST_ContrabandHandOver>交出货物</ST_ContrabandHandOver>
+  <ST_ContrabandKeep>留下货物</ST_ContrabandKeep>
+  <ST_ContrabandHandedOver>{0}带走了走私品。</ST_ContrabandHandedOver>
+  <ST_ContrabandPoliceBackOff>{0}暂时退去，但不会忘记这件事。</ST_ContrabandPoliceBackOff>
+  <ST_ContrabandPoliceRaid>{0}前来夺取走私品</ST_ContrabandPoliceRaid>
+  <ST_ContrabandOwnersRaid>{0}前来夺回被盗货物</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>不会有走私品：已有一次正在进行，或没有可作为货主的敌对派系。</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>猎巫</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>追猎血巫</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>针对机械异端的宗教裁判</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>他们称{0}是与虚空交谈的巫师，要来将其烧死。</ST_CrusadeWitch>
+  <ST_CrusadeBlood>他们称{0}饮活人之血，要来将这名血巫烧死。</ST_CrusadeBlood>
+  <ST_CrusadeMech>他们称{0}驱使无魂的机械，要来将这名异端烧死。</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>他们的传令官要求你放弃异端信仰，并缴纳 {0} 白银的赎罪金。宗教裁判者带着火而来：燃烧瓶、燃烧弹发射器，以及强攻前的燃烧炮击。</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>他们的传令官要求你交出{0}上火刑柱，或者放弃异端信仰并缴纳 {1} 白银的赎罪金。宗教裁判者带着火而来：燃烧瓶、燃烧弹发射器，以及强攻前的燃烧炮击。</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>交出{0}处以火刑</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>{0}不在殖民地</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>放弃异端并支付 {0} 白银</ST_CrusadePenance>
+  <ST_CrusadeDefy>抗拒到底</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>{0}烧死了{1}，随后撤回。</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>{0}收下了 {1} 白银的赎罪金，随后撤回。</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>{0}被烧死</ST_BurnedTitle>
+  <ST_BurnedBody>{0}将{1}绑上火刑柱烧死了。</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>宗教裁判军追来了</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>殖民地虽已迁走，但{0}的宗教裁判军没有放弃：{1}。预计约 {2} 天后抵达。</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>大军正向你的新家进发</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>大军乘空投舱追来</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>货物不齐：{0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>通缉殖民者：派系要求交出你的一名殖民者</ST_EnableWanted>
+  <ST_WantedSchedule>通缉：第 {0} 天后首次出现，最短间隔 {1} 天，平均每 {2} 天一次</ST_WantedSchedule>
+  <ST_WantedFactors>通缉：赏金为其身价的 {0}，好感度 {1}，赏金猎人袭击点数 ×{2}</ST_WantedFactors>
+  <ST_ContrabandBuyback>货主提出赎回：概率 {0}，价格为货值的 {1}</ST_ContrabandBuyback>
+  <ST_CrusadeBattleShare>商队与宗教裁判军交战：其兵力的 {0} 会出场</ST_CrusadeBattleShare>
+  <ST_EnableImperial>帝国变体（皇权）：轨道打击、心灵发射器、空投舱</ST_EnableImperial>
+  <ST_WantedTitle>{0}被通缉</ST_WantedTitle>
+  <ST_WantedBody>{0}的使者从{1}送来了消息。\n\n{2}\n\n他们要求交出{3}。交出去，你可得到 {4} 白银；或者支付 {5} 白银，他们就撤案。拒绝的话，好感度下降 {6}，赏金猎人将会前来。\n\n被交出的殖民者会被他们关押，日后仍有机会救回。</ST_WantedBody>
+  <ST_WantedDeserter>{0}曾为{1}效力，后来逃走。在那里这叫逃兵。</ST_WantedDeserter>
+  <ST_WantedCriminal>{0}有犯罪前科。{1}称此人抢过他们。</ST_WantedCriminal>
+  <ST_WantedGrudge>{1}因一桩旧怨对{0}怀恨在心。</ST_WantedGrudge>
+  <ST_WantedOptHandOver>交出{0}（+{1} 白银）</ST_WantedOptHandOver>
+  <ST_WantedOptPay>支付 {0} 白银撤案</ST_WantedOptPay>
+  <ST_WantedOptRefuse>拒绝</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0}不在家园地图上，或现在无法被带走</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0}已交给{1}。你得到了 {2} 白银。</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0}收下 {1} 白银，撤销了对{2}的指控。</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>你拒绝交出{0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>你拒绝交出{0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>{0}对你庇护{1}感到愤怒。{3} 白银的赏金已经公开：{2}会派猎人来抓{1}。他们想活捉。</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>赏金猎人：{0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>{0}的赏金猎人为{1}而来。他们会试图将目标打倒并带走，得手后便离开。</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>{0}的赏金猎人正在离开：对{1}的追猎结束了。</ST_HuntersLeaving>
+  <ST_ContrabandBuybackTitle>{0}想赎回货物</ST_ContrabandBuybackTitle>
+  <ST_ContrabandBuybackBody>{0}的信使找到了你手上的{1}。他们不打算袭击，而是提出以 {2} 白银赎回。拒绝的话，他们会前来强取。</ST_ContrabandBuybackBody>
+  <ST_ContrabandSellBack>卖回货物（+{0} 白银）</ST_ContrabandSellBack>
+  <ST_ContrabandSoldBack>{0}以 {1} 白银赎回了自己的货物。</ST_ContrabandSoldBack>
+  <ST_ContrabandBuybackRefused>{0}将强行夺回货物。</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0}取回了货物，正在离开。</ST_OwnersGotCargo>
+  <ST_AttackCrusade>攻击{0}的宗教裁判军</ST_AttackCrusade>
+  <ST_AttackingCrusade>正在攻击{0}的宗教裁判军</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>这里没有能作战的殖民者</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>大军正在定居点内；请在路上截击</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>宗教裁判军已经继续前进。请在世界地图上追上它。</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>与宗教裁判军交战</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>你的商队追上了{0}的宗教裁判军。其先锋 {1} 名战士迎面而来。大军兵力：{2}。\n\n每打倒一名战士都会削弱大军；战斗期间大军会停止行军。被击溃的大军将撤回。</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>{0}的宗教裁判军在战斗中损兵折将。兵力：{1}。</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>{0}的宗教裁判军在战斗中被击溃，正在撤回。</ST_CrusadeBroken>
+  <ST_CrusadeStrength>兵力：{0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>正与你的商队交战；行军已停止。</ST_CrusadeFighting>
+  <ST_OrbitalTitle>来自{0}的轨道打击</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1}从{0}呼叫了轨道齐射，轰击你的殖民地。快让居民离开目标区域。</ST_OrbitalBody>
+  <ST_DebugNoWanted>目前没有合适的派系或殖民者可用于通缉事件。</ST_DebugNoWanted>
 </LanguageData>

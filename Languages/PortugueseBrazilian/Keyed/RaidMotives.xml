@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Raid motives. {0} = raiding faction, {1} = colony name. Translated from the English texts, 2026-12-12. -->
+
+  <!-- ===== Land and territory ===== -->
+  <HSK_RaidMotive_NewBase>{0} procuram um lugar para um novo assentamento. Seu vale é plano, tem água e é protegido do vento, o que o torna perfeito. Eles já desenharam a planta das construções, e você não aparece nela, nem como nota de pé de página.</HSK_RaidMotive_NewBase>
+  <HSK_RaidMotive_TradeRoute>Sua base ficou em cima de uma antiga estrada de comércio, e as caravanas de {0} têm que fazer um desvio. Eles concluíram que é mais barato remover o obstáculo do que pagar combustível a mais e explicar o excesso de gastos aos chefes.</HSK_RaidMotive_TradeRoute>
+  <HSK_RaidMotive_Outpost>{0} precisam de um posto avançado nesta colina, mas não estão a fim de tomá-la de assalto. Por isso não têm pressa: que primeiro acabem os seus suprimentos, e junto com eles a sua educação.</HSK_RaidMotive_Outpost>
+  <HSK_RaidMotive_Resources>Sob suas muralhas há um veio que só os batedores de {0} conheciam. Agora eles querem tomá-lo, e consideram suas muralhas uma embalagem malfeita.</HSK_RaidMotive_Resources>
+  <HSK_RaidMotive_FertileSoil>As terras de {0} estão esgotadas, e seus campos são escuros e férteis. O chefe tomou isso como um sinal, embora os agricultores só tivessem sugerido adubo.</HSK_RaidMotive_FertileSoil>
+  <HSK_RaidMotive_HuntingGround>Os caçadores de {0} consideram estas planícies suas. Suas muralhas e armadilhas espantaram as manadas e arruinaram toda a reputação deles como caçadores.</HSK_RaidMotive_HuntingGround>
+  <HSK_RaidMotive_Wreckage>Os destroços da nave em suas terras pertencem a {0}, ou pelo menos é o que eles dizem. Vieram pegar o que chamam de seu, especialmente o que estiver solto e brilhando.</HSK_RaidMotive_Wreckage>
+  <HSK_RaidMotive_WaterSource>O riacho do seu vale é a única água limpa por muitos dias de viagem. {0} acreditam que a água pertence ao mais forte e, por uma estranha coincidência, o mais forte são eles.</HSK_RaidMotive_WaterSource>
+  <HSK_RaidMotive_AncestralGraves>Os ossos dos ancestrais de {0} estão na sua colina. Eles exigem que os estranhos saiam de cima de suas sepulturas e, já que estão nisso, parem de assar carne no lugar errado.</HSK_RaidMotive_AncestralGraves>
+  <HSK_RaidMotive_MountainPass>{0} querem passar tropas pelo seu desfiladeiro. Você está no caminho, e eles vão abrir o caminho com a franqueza de sempre e nenhum senso de humor.</HSK_RaidMotive_MountainPass>
+  <HSK_RaidMotive_Fortress>Suas muralhas são boas, e {0} não querem construir as próprias. É mais fácil tomar as de outro e depois reclamar que o reparo é caro.</HSK_RaidMotive_Fortress>
+  <HSK_RaidMotive_GeothermalVent>Há uma fonte geotérmica embaixo da sua base. {0} procuravam uma fonte de energia assim há muito tempo e não vão negociar, porque tratado é chato e precisa de assinatura.</HSK_RaidMotive_GeothermalVent>
+  <HSK_RaidMotive_Border>{0} declararam sua fronteira aqui. Ela passa exatamente pelo seu quintal, e eles vieram fazê-la valer, ignorando pequenos inconvenientes como a sua casa.</HSK_RaidMotive_Border>
+  <HSK_RaidMotive_LandingSite>O terreno plano ao seu lado é perfeito para pousar naves de transporte. {0} já decidiram que é deles, e veem suas construções como linhas de estacionamento mal pintadas.</HSK_RaidMotive_LandingSite>
+
+  <!-- ===== Greed ===== -->
+  <HSK_RaidMotive_RumoredWealth>Em todos os portos sussurra-se sobre a riqueza de {1}, geralmente acrescentando um ou dois zeros. {0} decidiram verificar se é verdade e, no caminho, consertar as próprias finanças.</HSK_RaidMotive_RumoredWealth>
+  <HSK_RaidMotive_Slavers>{0} precisam de trabalhadores. Para eles, seus colonos não são pessoas, e sim mercadoria para o mercado mais próximo, com entrega direto na fogueira deles.</HSK_RaidMotive_Slavers>
+  <HSK_RaidMotive_Livestock>O gado de {1} está gordo demais, e {0} acabaram de abater o último touro que tinham. Querem levar seu rebanho para a fogueira deles e já estão discutindo quem fica com a melhor vaca.</HSK_RaidMotive_Livestock>
+  <HSK_RaidMotive_Famine>{0} estão passando fome: a última colheita morreu, e com ela a fé num futuro melhor. Vieram atrás dos seus estoques, porque gente desesperada é duas vezes mais perigosa e nunca aprendeu boas maneiras.</HSK_RaidMotive_Famine>
+  <HSK_RaidMotive_TechRumor>Corre entre os assentamentos o rumor de que {1} tem tecnologia funcionando. {0} esperam consegui-la sem conversa desnecessária, já que conversa significa papelada outra vez.</HSK_RaidMotive_TechRumor>
+  <HSK_RaidMotive_MedicineStock>{1} tem medicamentos demais para uma colônia tão pequena. {0} sabem quanto vale medicamento e não gostam de pagar, muito menos quando podem simplesmente vir e levar.</HSK_RaidMotive_MedicineStock>
+  <HSK_RaidMotive_Silver>A prata de {1} está parada, na opinião de {0}. Nas mãos deles, claro, renderá mais, ainda que só porque a gastam mais rápido.</HSK_RaidMotive_Silver>
+  <HSK_RaidMotive_Components>{0} estão sem componentes para consertar suas máquinas. Seus estoques parecem perfeitos, e suas objeções soam como um pequeno ruído técnico.</HSK_RaidMotive_Components>
+  <HSK_RaidMotive_Artifacts>Dizem que {1} guarda uma relíquia antiga entre suas coisas. {0} estão prontos para matar por ela, embora não saibam nem por qual lado se liga.</HSK_RaidMotive_Artifacts>
+  <HSK_RaidMotive_Organs>{0} negociam com corpos e órgãos, e você tem muita gente saudável. Para eles você é matéria-prima, com avaliações de qualidade bem boas.</HSK_RaidMotive_Organs>
+  <HSK_RaidMotive_FoodStock>Os porões de {1} estão cheios, e as prateleiras de {0} estão vazias. Eles não veem razão para dividir, já que dividir é quase caridade, e caridade não entra no orçamento deles.</HSK_RaidMotive_FoodStock>
+  <HSK_RaidMotive_Hides>As peles e o couro nos seus estoques chamaram a atenção de {0} há muito tempo. O inverno está perto e eles esqueceram como caçar, mas aprenderam a aparecer sem ser convidados.</HSK_RaidMotive_Hides>
+  <HSK_RaidMotive_Weapons>{0} ouviram falar das armas no seu arsenal. É mais fácil tomar do que negociar, já que negociar exige respeito pela propriedade dos outros.</HSK_RaidMotive_Weapons>
+  <HSK_RaidMotive_Gold>Dizem que {1} tem ouro. Para {0} isso basta, pois consideram checar rumores uma burocracia desnecessária.</HSK_RaidMotive_Gold>
+  <HSK_RaidMotive_Ransom>{0} querem levar colonos vivos e exigir resgate. Ninguém precisa dos mortos, enquanto os vivos ao menos podem barganhar e escrever reclamações.</HSK_RaidMotive_Ransom>
+  <HSK_RaidMotive_Harvest>Sua colheita amadureceu antes da dos vizinhos. {0} não gostam de esperar pela própria, especialmente quando a de outro já está pronta e tão bem posicionada.</HSK_RaidMotive_Harvest>
+
+  <!-- ===== Revenge and honour ===== -->
+  <HSK_RaidMotive_Vengeance>Combatentes de {0} demais nunca voltaram de ataques anteriores. Agora eles têm um motivo de sangue e não vão parar até mostrar a todos que estavam certos.</HSK_RaidMotive_Vengeance>
+  <HSK_RaidMotive_Bounty>Há uma recompensa pelos colonos de {1}, e ninguém sabe quem a ofereceu. {0} decidiram que é um bom uso do tempo deles e uma chance de esticar as pernas.</HSK_RaidMotive_Bounty>
+  <HSK_RaidMotive_Contract>Alguém pagou {0} por este ataque. Eles não sabem nada sobre você além da quantia, e não perguntaram, porque curiosidade paga mal no ramo deles.</HSK_RaidMotive_Contract>
+  <HSK_RaidMotive_Insult>Uma vez um emissário de {1} recusou a hospitalidade de {0}. Para eles isso é uma ofensa, e eles guardam ofensas por anos, com cuidado e inventário detalhado.</HSK_RaidMotive_Insult>
+  <HSK_RaidMotive_RefusedTrade>{0} pediram para negociar e foram recusados. Decidiram que, se você não vende, eles terão que tomar — e agora sem desconto.</HSK_RaidMotive_RefusedTrade>
+  <HSK_RaidMotive_Fugitive>Um devedor que fugiu de {0} encontrou abrigo com você. Eles vieram atrás dele e do que ele deve, juros e danos morais incluídos.</HSK_RaidMotive_Fugitive>
+  <HSK_RaidMotive_StolenGoods>Seus comerciantes compraram mercadorias roubadas de {0}. Os donos vieram retomar o que é deles e não importa de quem é a culpa, desde que volte com juros.</HSK_RaidMotive_StolenGoods>
+  <HSK_RaidMotive_BrokenOath>Uma vez um colono de {1} deu sua palavra ao povo de {0} e a quebrou. Eles lembram, e agora sua colônia paga pelo esquecimento de outra pessoa.</HSK_RaidMotive_BrokenOath>
+  <HSK_RaidMotive_DuelChallenge>O chefe de {0} desafiou sua colônia. Os guerreiros querem sangue, não palavras, porque ouvem palavras o bastante todos os dias nas reuniões deles.</HSK_RaidMotive_DuelChallenge>
+  <HSK_RaidMotive_BloodFeud>Os avós de {0} tinham uma rixa com quem morava aqui antes de você. A rixa não morreu com eles, e você a herdou, embora essa cláusula certamente não estivesse no testamento.</HSK_RaidMotive_BloodFeud>
+  <HSK_RaidMotive_CaravanClash>Sua caravana se enfrentou com gente de {0} na estrada. Eles acham que a colônia inteira responde pela briga, especialmente quem ainda não pediu desculpas.</HSK_RaidMotive_CaravanClash>
+  <HSK_RaidMotive_Defector>Um desertor de {0} está escondido entre o seu povo. Eles não perdoam traidores, e quem os esconde ainda menos, já que isso é contabilidade dupla.</HSK_RaidMotive_Defector>
+  <HSK_RaidMotive_PrisonerKin>Um dos seus prisioneiros é parente de uma pessoa importante em {0}. Eles vieram libertá-lo, com uma cara de que foi você quem começou o escândalo familiar.</HSK_RaidMotive_PrisonerKin>
+  <HSK_RaidMotive_Debt>Um dos seus antigos comerciantes ainda deve a {0}. Eles decidiram que a dívida passa para quem vive nesta terra, o que é uma contabilidade prática, a não ser que você esteja na conta.</HSK_RaidMotive_Debt>
+
+  <!-- ===== Faith and superstition ===== -->
+  <HSK_RaidMotive_Prophecy>O xamã de {0} sonhou com fogo sobre o seu vale. Disse que só o sangue deles pode apagá-lo, e os guerreiros o seguiram, embora os bombeiros já tivessem oferecido água.</HSK_RaidMotive_Prophecy>
+  <HSK_RaidMotive_Plague>Gente de {0} tem adoecido e morrido ultimamente. Eles têm certeza de que a doença veio das suas muralhas e querem queimar a fonte, resolvendo no caminho o problema do aquecimento.</HSK_RaidMotive_Plague>
+  <HSK_RaidMotive_RiteOfPassage>Os jovens guerreiros de {0} precisam provar sua força. O costume manda que isso seja feito na fogueira de outro, na sua, porque usar a própria seria desperdício.</HSK_RaidMotive_RiteOfPassage>
+  <HSK_RaidMotive_Eclipse>Houve um sinal no céu, e os sacerdotes de {0} o leram como uma ordem para expulsar os estranhos desta terra. Eles nunca estudaram astronomia, mas confiança é o que não lhes falta.</HSK_RaidMotive_Eclipse>
+  <HSK_RaidMotive_Sacrifice>{0} precisam de um grande sacrifício antes do inverno. A escolha caiu sobre você, e talvez esta seja a única vez em que você foi escolhido por unanimidade.</HSK_RaidMotive_Sacrifice>
+  <HSK_RaidMotive_HolyGround>Estas colinas são sagradas para {0}, e você construiu uma cozinha aqui. Eles vieram purificar o lugar com fogo, embora o cheiro do jantar claramente os confunda.</HSK_RaidMotive_HolyGround>
+  <HSK_RaidMotive_Heresy>{0} consideram seu modo de vida uma heresia. Vieram não por saque, mas para endireitar o mundo, começando pela sua cerca.</HSK_RaidMotive_Heresy>
+  <HSK_RaidMotive_Cult>Um pregador de {0} convenceu seu rebanho de que sua colônia é um ninho de corrupção. Vieram com armas e fé, e a fé, como se sabe, dispensa a checagem dos fatos.</HSK_RaidMotive_Cult>
+  <HSK_RaidMotive_WorldEnd>Os profetas de {0} dizem que o mundo vai acabar logo, então saquear já não é vergonha. Você acabou sendo o mais próximo, então eles não pretendem se desculpar.</HSK_RaidMotive_WorldEnd>
+  <HSK_RaidMotive_Totem>Seus trabalhadores derrubaram uma árvore sagrada de {0}. Eles acreditam que a árvore se vingará se não receber sangue — e também os seus materiais de construção.</HSK_RaidMotive_Totem>
+  <HSK_RaidMotive_SacredBeast>Um dos seus caçadores matou um animal que {0} cultuavam como espírito guardião. Agora o espírito exige pagamento, e o xamã exige uma boa parte do saque.</HSK_RaidMotive_SacredBeast>
+  <HSK_RaidMotive_AncientWrath>Os espíritos ancestrais de {0} estão irados com suas picaretas e arados. A terra gemeu, dizem os xamãs, enquanto os geólogos dizem que é só uma fundação ruim.</HSK_RaidMotive_AncientWrath>
+
+  <!-- ===== Weakness and chance ===== -->
+  <HSK_RaidMotive_WeakColony>Muitos sabem quão pouca gente {1} tem. {0} decidiram que você é presa fácil e não esperaram que você montasse uma guarnição decente.</HSK_RaidMotive_WeakColony>
+  <HSK_RaidMotive_PowerVacuum>O domínio de ninguém é reconhecido aqui, e isso serve bem a {0}. Quem fincar a bandeira primeiro é o dono, e o resto pode reclamar com organismos internacionais, que de qualquer modo não existem por aqui.</HSK_RaidMotive_PowerVacuum>
+  <HSK_RaidMotive_NoWalls>{1} quase não tem fortificações de verdade. {0} não gostam de cercos quando podem simplesmente entrar, especialmente se a porta ficou aberta por educação.</HSK_RaidMotive_NoWalls>
+  <HSK_RaidMotive_FreshColony>Você chegou há pouco e suas paredes nem secaram. {0} sabem que os recém-chegados são melhor pegos antes de se entrincheirarem e registrarem uma reclamação.</HSK_RaidMotive_FreshColony>
+  <HSK_RaidMotive_SickRumor>{0} ouviram o rumor de que a doença atingiu sua colônia. Vieram acabar com os fracos, porque luta justa é para quem tem tempo.</HSK_RaidMotive_SickRumor>
+  <HSK_RaidMotive_DeadLeader>Alguém espalhou o rumor de que seu líder está morto. {0} não checaram, já que checar poderia estragar uma boa notícia.</HSK_RaidMotive_DeadLeader>
+  <HSK_RaidMotive_FewGuards>{1} tem poucos sentinelas. {0} os contaram à noite e decidiram que um esquadrão pequeno basta; e se não bastar, sempre podem dizer que os outros eram mais.</HSK_RaidMotive_FewGuards>
+  <HSK_RaidMotive_RichAndWeak>{1} é rico, mas quase não tem defesa. Para {0} essa mistura é um convite, e para você, um motivo para revisar o orçamento da segurança.</HSK_RaidMotive_RichAndWeak>
+  <HSK_RaidMotive_TooQuiet>{1} viveu tempo demais sem problemas. {0} decidiram que é hora de corrigir isso, já que variedade faz bem, sobretudo a variedade alheia.</HSK_RaidMotive_TooQuiet>
+  <HSK_RaidMotive_BattleRumor>Viram fumaça de uma batalha recente sobre o seu vale. {0} vieram ver quem ainda está de pé e, com sorte, ajudá-lo a cair.</HSK_RaidMotive_BattleRumor>
+  <HSK_RaidMotive_Distracted>{0} escolheram um momento em que seu povo está ocupado trabalhando, não vigiando. Taticamente brilhante, estrategicamente mesquinho e livre de formalidades desnecessárias.</HSK_RaidMotive_Distracted>
+  <HSK_RaidMotive_Isolated>Seu vizinho mais próximo está a muitos dias de distância. {0} sabem que, se você pedir ajuda, ninguém virá — exceto talvez um mensageiro com propaganda.</HSK_RaidMotive_Isolated>
+
+  <!-- ===== Politics and orders ===== -->
+  <HSK_RaidMotive_Warlord>Um senhor da guerra de {0} declarou esta região sua. Todo aquele que não lhe paga é inimigo, e os que pagam são úteis por enquanto.</HSK_RaidMotive_Warlord>
+  <HSK_RaidMotive_Tribute>{0} exigem um tributo do qual você nunca ouviu falar. Eles não aceitam ignorância como pagamento, mas aceitam prata, comida e tudo que não estiver pregado.</HSK_RaidMotive_Tribute>
+  <HSK_RaidMotive_Conscription>{0} estão formando um exército e precisam de recrutas e suprimentos. Não esperam por voluntários, porque voluntários normalmente querem pagamento e condições decentes.</HSK_RaidMotive_Conscription>
+  <HSK_RaidMotive_CivilWar>{0} perderam uma guerra civil e procuram um lugar para se esconder e se reagrupar. Sua colônia serve, embora você nunca tenha votado nisso.</HSK_RaidMotive_CivilWar>
+  <HSK_RaidMotive_ProxyWar>Os inimigos de {0} negociam com você. Eles decidiram cortar esse fio, e também quem o segura, o que é uma solução bem completa.</HSK_RaidMotive_ProxyWar>
+  <HSK_RaidMotive_Rivalry>{0} disputam influência na região com seus vizinhos. Um ataque a você é uma forma de mostrar força e gastar munição velha.</HSK_RaidMotive_Rivalry>
+  <HSK_RaidMotive_Propaganda>Agitadores convenceram os combatentes de {0} de que os colonos no fim do mundo são opressores. Agora eles vêm “libertar” você, por algum motivo carregando sacos de saque.</HSK_RaidMotive_Propaganda>
+  <HSK_RaidMotive_NewChief>{0} têm um novo chefe, e ele precisa de uma vitória para ser ouvido. Você estava por perto, então agora faz parte do programa de campanha dele.</HSK_RaidMotive_NewChief>
+  <HSK_RaidMotive_Mercenaries>Os mercenários de {0} não recebem pagamento há muito tempo. Decidiram cobrar do primeiro que aparecer, e você apareceu primeiro, bem a propósito.</HSK_RaidMotive_Mercenaries>
+  <HSK_RaidMotive_OldMap>{0} têm um mapa antigo que diz que estas terras são deles. Eles não vão discutir com o mapa, porque mapa é documento, e documento é quase lei.</HSK_RaidMotive_OldMap>
+  <HSK_RaidMotive_Registry>No registro de {0}, seu lote consta como abandonado. Eles vieram tomar posse, ignorando o fato de que você mora aqui e até paga impostos.</HSK_RaidMotive_Registry>
+  <HSK_RaidMotive_Embargo>{0} declararam um bloqueio da região, e sua colônia o quebra só por existir. Vieram restabelecer a ordem e reabastecer no caminho.</HSK_RaidMotive_Embargo>
+
+  <!-- ===== Disaster and survival ===== -->
+  <HSK_RaidMotive_Drought>Os poços de {0} secaram, e seu riacho parece a eles um presente dos céus. Eles não vão dividir, pois, a seu ver, um presente dos céus também pode ser tomado.</HSK_RaidMotive_Drought>
+  <HSK_RaidMotive_Flood>Uma enchente levou o acampamento de {0}. Eles procuram terreno seco e um teto e os tomam à força, porque pedir abrigo é humilhante e roubar é familiar.</HSK_RaidMotive_Flood>
+  <HSK_RaidMotive_HarshWinter>O inverno foi impiedoso com {0}. Eles não esperam sobreviver a ele sem o seu calor e a sua comida, e esperam muito que você divida sem precisar de muita insistência.</HSK_RaidMotive_HarshWinter>
+  <HSK_RaidMotive_Wildfire>Um incêndio destruiu o assentamento de {0}. Os sobreviventes estão amargurados e procuram alguém para descontar, e sua colônia é o candidato adequado mais próximo.</HSK_RaidMotive_Wildfire>
+  <HSK_RaidMotive_Fallout>A precipitação tóxica envenenou as terras de {0}. Eles vão para onde ainda se pode respirar e não acham que precisam pedir licença a quem já respira ali.</HSK_RaidMotive_Fallout>
+  <HSK_RaidMotive_Swarm>Um enxame de insetos expulsou {0} de casa. Eles entraram na casa de outro e não pedem desculpas, já que agora têm um trauma em comum e um humor muito ruim.</HSK_RaidMotive_Swarm>
+  <HSK_RaidMotive_MechRaid>Mecanoides arrasaram o lar de {0}. Os sobreviventes procuram um novo abrigo e não pensam em ética, menos ainda com paredes quentes alheias no horizonte.</HSK_RaidMotive_MechRaid>
+  <HSK_RaidMotive_Shipwreck>Uma nave de {0} caiu por perto. Os sobreviventes precisam de comida, reparos e abrigo, e não sabem pedir, mas sabem muito bem vir e tomar.</HSK_RaidMotive_Shipwreck>
+  <HSK_RaidMotive_Exiled>{0} foram exilados pelos seus próprios. Chegaram a uma terra estranha e agem como gente que não tem nada a perder, só uma vontade forte de ganhar algo.</HSK_RaidMotive_Exiled>
+  <HSK_RaidMotive_PoisonedWells>Os poços de {0} estão envenenados. Eles culpam você, embora a causa seja outra completamente diferente; mas achar a causa real demora, e você está muito mais perto.</HSK_RaidMotive_PoisonedWells>
+
+  <!-- ===== Odd and personal ===== -->
+  <HSK_RaidMotive_Mistake>Os batedores de {0} confundiram você com outra colônia sobre a qual tinham ouvido muitas coisas ruins. Agora é difícil convencê-los do contrário, já que estão decididos a lutar e não querem voltar para casa sem uma história.</HSK_RaidMotive_Mistake>
+  <HSK_RaidMotive_Bet>Os combatentes de {0} apostaram nos dados quem toma sua base primeiro. As apostas estão feitas, os valores são altos, e ninguém vai cancelar por causa da sua resistência inconveniente.</HSK_RaidMotive_Bet>
+  <HSK_RaidMotive_Boredom>{0} se entediaram no acampamento. Sua colônia parece a melhor diversão da semana, e suas defesas, um bom tempero nas regras.</HSK_RaidMotive_Boredom>
+  <HSK_RaidMotive_Fame>Histórias sobre {1} são contadas por todo o setor. {0} querem acrescentar o próprio capítulo, de preferência com o nome deles na capa e os seus suprimentos no apêndice.</HSK_RaidMotive_Fame>
+  <HSK_RaidMotive_Madness>O líder de {0} tem andado dizendo coisas estranhas. Seu povo o segue porque tem medo de parar, não porque entenda o plano.</HSK_RaidMotive_Madness>
+  <HSK_RaidMotive_WeddingFeast>O chefe de {0} vai se casar, e a festa precisa de carne e grãos. Ele não quer gastar os próprios estoques, já que casamento é festa para todos, e os custos, por algum motivo, deveriam ser seus.</HSK_RaidMotive_WeddingFeast>
+  <HSK_RaidMotive_TreasureMap>{0} compraram um mapa do tesouro, e o X está exatamente nas suas terras. Vão escavar por mais que você atrapalhe, porque o mapa vale mais do que os seus argumentos.</HSK_RaidMotive_TreasureMap>
+  <HSK_RaidMotive_Psychoid>Rumores sobre suas lavouras de psicoide chegaram a {0}. Eles querem a colheita sem o trabalho, e também sem plantar nem pedir permissão.</HSK_RaidMotive_Psychoid>
+  <HSK_RaidMotive_Trophy>Os comandantes de {0} colecionam troféus. Seus colonos parecem presa digna para eles, especialmente os que parecem heroicos o bastante para uma prateleira.</HSK_RaidMotive_Trophy>
+  <HSK_RaidMotive_Training>Um comandante de {0} acredita que seus recrutas precisam de uma luta real. Você serve pela distância, pela força e pela sua conveniente falta de fortificações decentes.</HSK_RaidMotive_Training>
+</LanguageData>

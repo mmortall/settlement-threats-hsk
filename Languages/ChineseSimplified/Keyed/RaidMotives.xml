@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 袭击动机。{0} = 袭击派系，{1} = 殖民地名称。译自英文文本，2026-12-12。 -->
+
+  <!-- ===== 土地与领地 ===== -->
+  <HSK_RaidMotive_NewBase>{0}正在为新定居点选址。你们的山谷平坦、有水、还能避风，简直完美。他们已经画好了建设规划图，而上面没有你们，连个脚注都没有。</HSK_RaidMotive_NewBase>
+  <HSK_RaidMotive_TradeRoute>你们的基地建在一条古老的商道上，{0}的商队不得不绕路。他们认为拆掉这个障碍，比多烧燃料再向上级解释超支要便宜。</HSK_RaidMotive_TradeRoute>
+  <HSK_RaidMotive_Outpost>{0}需要在这座山丘上建个哨站，但又不想硬攻。所以他们不着急：先等你们的补给耗尽，顺便把客气也耗尽。</HSK_RaidMotive_Outpost>
+  <HSK_RaidMotive_Resources>你们的墙下有一条矿脉，原本只有{0}的侦察兵知道。现在他们想把它拿走，而你们的墙在他们眼里只是糟糕的包装。</HSK_RaidMotive_Resources>
+  <HSK_RaidMotive_FertileSoil>{0}的土地已经贫瘠，而你们的田又黑又肥。首领把这当成了天意，尽管农艺师只是建议多施肥。</HSK_RaidMotive_FertileSoil>
+  <HSK_RaidMotive_HuntingGround>{0}的猎人把这片平原视为自己的地盘。你们的围墙和陷阱惊走了兽群，也毁了他们作为猎人的名声。</HSK_RaidMotive_HuntingGround>
+  <HSK_RaidMotive_Wreckage>你们地界上的飞船残骸属于{0}——至少他们这么说。他们来取走“自己的东西”，尤其是那些散落在外、闪闪发亮的。</HSK_RaidMotive_Wreckage>
+  <HSK_RaidMotive_WaterSource>你们山谷里的溪流是方圆数日内唯一的干净水源。{0}认为水属于最强者，而巧得很，最强者正是他们。</HSK_RaidMotive_WaterSource>
+  <HSK_RaidMotive_AncestralGraves>{0}祖先的骸骨就埋在你们的山丘上。他们要求外来者从祖坟上让开，顺便别在不该烤肉的地方烤肉。</HSK_RaidMotive_AncestralGraves>
+  <HSK_RaidMotive_MountainPass>{0}想让部队穿过你们的山口。你们正挡在路上，而他们会用一贯的直接方式清路，毫无幽默感。</HSK_RaidMotive_MountainPass>
+  <HSK_RaidMotive_Fortress>你们的墙修得不错，而{0}不想自己动手。抢别人的更省事，然后再抱怨修墙太贵。</HSK_RaidMotive_Fortress>
+  <HSK_RaidMotive_GeothermalVent>你们基地下面有一处地热喷口。{0}早就在找这样的能源，而且不打算谈判，因为条约既无聊又要签字。</HSK_RaidMotive_GeothermalVent>
+  <HSK_RaidMotive_Border>{0}在这里宣布了自己的边界。那条线正好穿过你们的院子，他们来执行划界，顺便无视“你们的房子”这类小麻烦。</HSK_RaidMotive_Border>
+  <HSK_RaidMotive_LandingSite>你们旁边的平地非常适合降落穿梭机。{0}已经认定那是他们的，而你们的建筑在他们看来只是划歪了的停车线。</HSK_RaidMotive_LandingSite>
+
+  <!-- ===== 贪欲 ===== -->
+  <HSK_RaidMotive_RumoredWealth>{1}的财富在每个港口都被人低声议论，通常还要多加两个零。{0}决定来验证传闻是否为真，顺便整顿一下自己的财务。</HSK_RaidMotive_RumoredWealth>
+  <HSK_RaidMotive_Slavers>{0}需要劳力。在他们眼里，你们的殖民者不是人，而是运往最近市集的货物，还包送到他们的营火旁。</HSK_RaidMotive_Slavers>
+  <HSK_RaidMotive_Livestock>{1}的牲畜养得太好，而{0}刚刚宰了最后一头公牛。他们想把你们的畜群赶回自己的营火边，还为谁分到最好的那头母牛争了起来。</HSK_RaidMotive_Livestock>
+  <HSK_RaidMotive_Famine>{0}正在挨饿：他们最后一季的收成死了，对美好未来的信心也一起死了。他们为你们的存粮而来，因为走投无路的人危险加倍，而且从没人教过他们礼貌。</HSK_RaidMotive_Famine>
+  <HSK_RaidMotive_TechRumor>各个定居点之间传开了消息：{1}有能用的科技。{0}希望不经过多余的谈判就拿到手，毕竟谈判又得写一堆文书。</HSK_RaidMotive_TechRumor>
+  <HSK_RaidMotive_MedicineStock>对这么小的殖民地来说，{1}的药品实在太多了。{0}清楚药品值多少钱，也不喜欢付钱，尤其是在可以直接上门拿走的时候。</HSK_RaidMotive_MedicineStock>
+  <HSK_RaidMotive_Silver>在{0}看来，{1}的白银只是在闲置。到了他们手里当然更有用，起码花得更快。</HSK_RaidMotive_Silver>
+  <HSK_RaidMotive_Components>{0}缺少修机器用的零件。你们的仓库看着正合适，而你们的反对在他们听来只是轻微的技术噪音。</HSK_RaidMotive_Components>
+  <HSK_RaidMotive_Artifacts>据说{1}的家当里藏着一件古代遗物。{0}愿意为它杀人，尽管他们连哪头是开关都不知道。</HSK_RaidMotive_Artifacts>
+  <HSK_RaidMotive_Organs>{0}做的是人体和器官的生意，而你们这里健康的人不少。在他们眼里你们是原料，而且口碑还相当不错。</HSK_RaidMotive_Organs>
+  <HSK_RaidMotive_FoodStock>{1}的粮仓堆得满满当当，{0}的货架却空空荡荡。他们觉得没理由分享，因为分享近乎施舍，而施舍不在他们的预算里。</HSK_RaidMotive_FoodStock>
+  <HSK_RaidMotive_Hides>你们仓库里的毛皮和皮革早就被{0}看上了。冬天快到了，他们已经忘了怎么打猎，却学会了怎么不请自来。</HSK_RaidMotive_Hides>
+  <HSK_RaidMotive_Weapons>{0}听说了你们军械库里的武器。对他们来说抢比换容易，毕竟交易需要尊重别人的财产。</HSK_RaidMotive_Weapons>
+  <HSK_RaidMotive_Gold>据说{1}有黄金。这对{0}来说已经足够了——他们认为核实传闻是多余的官僚手续。</HSK_RaidMotive_Gold>
+  <HSK_RaidMotive_Ransom>{0}想活捉殖民者来索要赎金。死人没人要，活人至少还能讨价还价、写申诉。</HSK_RaidMotive_Ransom>
+  <HSK_RaidMotive_Harvest>你们的收成比邻居早熟。{0}不喜欢等自家的庄稼，尤其是别人家的已经熟了，位置又这么方便。</HSK_RaidMotive_Harvest>
+
+  <!-- ===== 复仇与荣誉 ===== -->
+  <HSK_RaidMotive_Vengeance>太多{0}的战士在过去的袭击中一去不回。现在他们有了血仇的理由，而且不会停手，直到向所有人证明自己有理。</HSK_RaidMotive_Vengeance>
+  <HSK_RaidMotive_Bounty>{1}的殖民者头上有赏金，没人知道是谁出的。{0}觉得这既是正事，也是个活动筋骨的机会。</HSK_RaidMotive_Bounty>
+  <HSK_RaidMotive_Contract>有人花钱买下了这次袭击。{0}对你们一无所知，只知道报价，而他们也没问，因为在这行里好奇心不值钱。</HSK_RaidMotive_Contract>
+  <HSK_RaidMotive_Insult>从前{1}的使者拒绝了{0}的款待。在他们看来这是侮辱，而侮辱他们能记上好几年，记得仔细，还附详细清单。</HSK_RaidMotive_Insult>
+  <HSK_RaidMotive_RefusedTrade>{0}提出交易却被拒绝。他们认定既然你们不卖，那就只能抢，而且现在连折扣都没有了。</HSK_RaidMotive_RefusedTrade>
+  <HSK_RaidMotive_Fugitive>一个从{0}逃走的欠债人躲在你们这里。他们来要人，也来要债，连利息和精神损失一起算。</HSK_RaidMotive_Fugitive>
+  <HSK_RaidMotive_StolenGoods>你们的商人买了从{0}那里偷来的货。货主上门取回自己的东西，而且不在乎是谁的错，只要连本带利还回来就行。</HSK_RaidMotive_StolenGoods>
+  <HSK_RaidMotive_BrokenOath>{1}的一名殖民者曾向{0}的人许下诺言，后来却毁约了。他们记着这事，现在要你们的殖民地替别人的忘性付账。</HSK_RaidMotive_BrokenOath>
+  <HSK_RaidMotive_DuelChallenge>{0}的首领向你们的殖民地下了挑战。战士们要的是血，不是话——他们每天在议事会上听的话已经够多了。</HSK_RaidMotive_DuelChallenge>
+  <HSK_RaidMotive_BloodFeud>{0}的祖辈与在你们之前住在这里的人结了仇。这仇没随他们入土，而是由你们继承，尽管遗嘱里肯定没写这一条。</HSK_RaidMotive_BloodFeud>
+  <HSK_RaidMotive_CaravanClash>你们的商队在路上和{0}的人发生了冲突。他们认为整个殖民地都要为那场打斗负责，尤其是还没道歉的人。</HSK_RaidMotive_CaravanClash>
+  <HSK_RaidMotive_Defector>一名从{0}逃出的逃兵藏在你们的人中间。他们不原谅叛徒，更不原谅窝藏叛徒的人，因为那是双份的账。</HSK_RaidMotive_Defector>
+  <HSK_RaidMotive_PrisonerKin>你们的一名囚犯是{0}某位要人的亲戚。他们来救人，那架势倒像是你们先挑起了家族风波。</HSK_RaidMotive_PrisonerKin>
+  <HSK_RaidMotive_Debt>你们从前的一名商人还欠着{0}的钱。他们认定这笔债由住在这片土地上的人继承——这账算得真方便，只是对你们不方便。</HSK_RaidMotive_Debt>
+
+  <!-- ===== 信仰与迷信 ===== -->
+  <HSK_RaidMotive_Prophecy>{0}的萨满梦见烈火笼罩你们的山谷。他说只有你们的血能把火浇灭，于是战士们跟着他来了，尽管消防队早就提议用水。</HSK_RaidMotive_Prophecy>
+  <HSK_RaidMotive_Plague>{0}的人最近接连病倒、死去。他们确信病是从你们的墙里传出来的，想要烧掉病源，顺便解决取暖问题。</HSK_RaidMotive_Plague>
+  <HSK_RaidMotive_RiteOfPassage>{0}的年轻战士必须证明自己的力量。按照习俗，这需要别人的火堆——你们的，因为烧自己的太心疼。</HSK_RaidMotive_RiteOfPassage>
+  <HSK_RaidMotive_Eclipse>天上出现了异象，{0}的祭司把它读作驱逐外来者的命令。他们没学过天文学，但自信绰绰有余。</HSK_RaidMotive_Eclipse>
+  <HSK_RaidMotive_Sacrifice>{0}需要在入冬前献上一场大祭。人选落在了你们身上，这大概是你们唯一一次被一致推选。</HSK_RaidMotive_Sacrifice>
+  <HSK_RaidMotive_HolyGround>这些山丘对{0}来说是圣地，而你们在这里盖了厨房。他们来用火净化此地，不过饭菜的香味显然让他们有点动摇。</HSK_RaidMotive_HolyGround>
+  <HSK_RaidMotive_Heresy>{0}认为你们的生活方式是异端。他们不是为战利品而来，而是来矫正这个世界，从你们的篱墙开始。</HSK_RaidMotive_Heresy>
+  <HSK_RaidMotive_Cult>{0}的一名传教士让信众相信你们的殖民地是腐化的巢穴。他们带着武器和信仰而来，而信仰——众所周知——让人不必核实事实。</HSK_RaidMotive_Cult>
+  <HSK_RaidMotive_WorldEnd>{0}的先知说世界很快就要终结，所以抢掠不再可耻。你们恰好离得最近，所以他们不打算道歉。</HSK_RaidMotive_WorldEnd>
+  <HSK_RaidMotive_Totem>你们的工人砍倒了{0}的一棵圣树。他们相信这棵树若得不到鲜血就会复仇，顺便还要你们的建材。</HSK_RaidMotive_Totem>
+  <HSK_RaidMotive_SacredBeast>你们的一名猎人杀死了{0}奉为守护灵的野兽。现在灵要偿命，而萨满要一份不小的战利品。</HSK_RaidMotive_SacredBeast>
+  <HSK_RaidMotive_AncientWrath>{0}的祖灵被你们的镐和犁惊怒了。萨满说大地在呻吟，而地质学家说那只是地基没打好。</HSK_RaidMotive_AncientWrath>
+
+  <!-- ===== 虚弱与时机 ===== -->
+  <HSK_RaidMotive_WeakColony>很多人都知道{1}人手有多少。{0}认定你们是容易下手的猎物，不会等到你们拉起正规守备队。</HSK_RaidMotive_WeakColony>
+  <HSK_RaidMotive_PowerVacuum>这里没有谁的统治被承认，而这正合{0}的意。谁先插旗谁就是主人，其余的人可以去向国际机构投诉——反正这里没有那种机构。</HSK_RaidMotive_PowerVacuum>
+  <HSK_RaidMotive_NoWalls>{1}几乎没有真正的防御工事。{0}不喜欢在能直接走进去时还要围攻，尤其是门出于礼貌还开着的时候。</HSK_RaidMotive_NoWalls>
+  <HSK_RaidMotive_FreshColony>你们到这里不久，墙上的泥还没干。{0}知道新来的人最好趁他们站稳脚跟、学会投诉之前就下手。</HSK_RaidMotive_FreshColony>
+  <HSK_RaidMotive_SickRumor>{0}听说你们的殖民地闹了疫病。他们是来给弱者补上一刀的，因为公平对决留给有时间的人。</HSK_RaidMotive_SickRumor>
+  <HSK_RaidMotive_DeadLeader>有人传出你们的首领已经死了的消息。{0}没有去核实，毕竟核实可能会毁掉好消息。</HSK_RaidMotive_DeadLeader>
+  <HSK_RaidMotive_FewGuards>{1}的哨兵不多。{0}在夜里数过，认为派一小队就够了；要是不够，他们总能说对方人更多。</HSK_RaidMotive_FewGuards>
+  <HSK_RaidMotive_RichAndWeak>{1}很富，却几乎没有防守。在{0}看来这种组合就是邀请，在你们看来则是修改安保预算的理由。</HSK_RaidMotive_RichAndWeak>
+  <HSK_RaidMotive_TooQuiet>{1}太久没出过事了。{0}觉得该改改这一点，毕竟变化有益健康，尤其是别人的变化。</HSK_RaidMotive_TooQuiet>
+  <HSK_RaidMotive_BattleRumor>有人看见你们的山谷上方升起新近交战的硝烟。{0}过来看看谁还站着，运气好的话再帮他们倒下。</HSK_RaidMotive_BattleRumor>
+  <HSK_RaidMotive_Distracted>{0}挑了你们的人忙着干活、没人站岗的时候。战术上精彩，战略上卑劣，而且省去了多余的客套。</HSK_RaidMotive_Distracted>
+  <HSK_RaidMotive_Isolated>你们最近的邻居也要走好几天。{0}知道你们就算求援也不会有人来，顶多来个送广告的信使。</HSK_RaidMotive_Isolated>
+
+  <!-- ===== 政治与命令 ===== -->
+  <HSK_RaidMotive_Warlord>{0}的一名军阀宣布这一带归他所有。所有不交钱的人都是敌人，而交钱的人暂时还有用。</HSK_RaidMotive_Warlord>
+  <HSK_RaidMotive_Tribute>{0}索要一笔你们从没听说过的贡品。他们不接受“不知道”作为付款方式，但接受白银、食物，以及一切没钉死的东西。</HSK_RaidMotive_Tribute>
+  <HSK_RaidMotive_Conscription>{0}正在扩军，需要新兵和补给。他们不等志愿者，因为志愿者通常要工钱，还要像样的条件。</HSK_RaidMotive_Conscription>
+  <HSK_RaidMotive_CivilWar>{0}在内战中失利，正在找地方藏身整编。你们的殖民地正合适，尽管这事你们没投过票。</HSK_RaidMotive_CivilWar>
+  <HSK_RaidMotive_ProxyWar>{0}的敌人和你们有生意往来。他们决定剪断这条线，连握着线的人一起——这倒是个相当彻底的方案。</HSK_RaidMotive_ProxyWar>
+  <HSK_RaidMotive_Rivalry>{0}正与邻居争夺这一地区的影响力。袭击你们既能展示实力，又能消耗一些旧弹药。</HSK_RaidMotive_Rivalry>
+  <HSK_RaidMotive_Propaganda>宣传者让{0}的战士相信，世界边缘的殖民者都是压迫者。现在他们来“解放”你们，不知为何还背着装战利品的袋子。</HSK_RaidMotive_Propaganda>
+  <HSK_RaidMotive_NewChief>{0}换了新首领，他需要一场胜利才能让人听话。你们恰好就在附近，于是成了他施政纲领的一部分。</HSK_RaidMotive_NewChief>
+  <HSK_RaidMotive_Mercenaries>{0}的雇佣兵很久没领到钱了。他们决定从碰上的第一个人身上把工钱拿回来，而你们第一个碰上他们，真是方便。</HSK_RaidMotive_Mercenaries>
+  <HSK_RaidMotive_OldMap>{0}手上有一张旧地图，上面写着这片土地归他们。他们不跟地图争辩，因为地图是文件，而文件差不多就是法律。</HSK_RaidMotive_OldMap>
+  <HSK_RaidMotive_Registry>在{0}的登记册上，你们这块地被记作无主荒地。他们来接收产权，无视你们住在这里、甚至还交税这一事实。</HSK_RaidMotive_Registry>
+  <HSK_RaidMotive_Embargo>{0}宣布封锁这一地区，而你们的殖民地光是存在就破坏了封锁。他们来恢复秩序，顺路补充物资。</HSK_RaidMotive_Embargo>
+
+  <!-- ===== 灾难与生存 ===== -->
+  <HSK_RaidMotive_Drought>{0}的水井干了，你们的溪流在他们看来简直是上天的恩赐。他们不会分享，因为在他们看来，上天的恩赐也是可以据为己有的。</HSK_RaidMotive_Drought>
+  <HSK_RaidMotive_Flood>洪水冲走了{0}的营地。他们要找干地和屋顶，而且是靠武力去取——因为求人收留很屈辱，抢掠却很熟悉。</HSK_RaidMotive_Flood>
+  <HSK_RaidMotive_HarshWinter>这个冬天对{0}毫不留情。他们认为没有你们的温暖和食物就活不过去，而且非常期待你们不用多劝就分出来。</HSK_RaidMotive_HarshWinter>
+  <HSK_RaidMotive_Wildfire>一场野火烧毁了{0}的定居点。幸存者满心怨气，想找个人出气，而你们的殖民地是最近的合适人选。</HSK_RaidMotive_Wildfire>
+  <HSK_RaidMotive_Fallout>毒性落尘污染了{0}的土地。他们往还能呼吸的地方走，并且不认为需要向已经在那里呼吸的人请求许可。</HSK_RaidMotive_Fallout>
+  <HSK_RaidMotive_Swarm>虫群把{0}赶出了家园。他们闯进别人的屋子却不道歉，毕竟现在他们有了共同的创伤和极差的心情。</HSK_RaidMotive_Swarm>
+  <HSK_RaidMotive_MechRaid>机械族毁了{0}的家园。幸存者在找新的庇护所，不会去想伦理，尤其是地平线上就有别人温暖的墙。</HSK_RaidMotive_MechRaid>
+  <HSK_RaidMotive_Shipwreck>{0}的一艘飞船坠毁在附近。幸存者需要食物、修理和落脚处，他们不会开口求人，但很会上门拿。</HSK_RaidMotive_Shipwreck>
+  <HSK_RaidMotive_Exiled>{0}被自己人流放了。他们来到异乡，行事就像一无所有、只剩下强烈想得到点什么的人。</HSK_RaidMotive_Exiled>
+  <HSK_RaidMotive_PoisonedWells>{0}的水井被下了毒。他们把这事怪在你们头上，尽管真正的原因完全是别的——可查明真相要花很久，而你们近得多。</HSK_RaidMotive_PoisonedWells>
+
+  <!-- ===== 古怪与私人 ===== -->
+  <HSK_RaidMotive_Mistake>{0}的侦察兵把你们当成了另一个他们听过许多坏话的殖民地。现在很难劝他们改主意，因为他们已经一心要打一场，不想空手回家、连个故事都讲不出。</HSK_RaidMotive_Mistake>
+  <HSK_RaidMotive_Bet>{0}的战士用骰子赌谁先攻下你们的基地。注已经下了，赌金不小，没人会因为你们不合时宜的抵抗而取消这一局。</HSK_RaidMotive_Bet>
+  <HSK_RaidMotive_Boredom>{0}在营地里待得无聊了。你们的殖民地看着像是这一周最好的乐子，你们的防御则像是给规则加了点花样。</HSK_RaidMotive_Boredom>
+  <HSK_RaidMotive_Fame>关于{1}的故事在整个星区流传。{0}想添上自己的一章，最好封面上写着他们的名字，附录里装着你们的补给。</HSK_RaidMotive_Fame>
+  <HSK_RaidMotive_Madness>{0}的首领最近开始说些奇怪的话。他的人跟着他，是因为不敢停下，而不是因为听懂了计划。</HSK_RaidMotive_Madness>
+  <HSK_RaidMotive_WeddingFeast>{0}的首领要成亲了，宴席需要肉和粮。他不想动自家的存货，因为婚礼是大家的喜事，而花销不知为何该由你们出。</HSK_RaidMotive_WeddingFeast>
+  <HSK_RaidMotive_TreasureMap>{0}买了一张藏宝图，而那个十字正画在你们的地上。你们挡多少他们就挖多少，因为那张图比你们的理由值钱。</HSK_RaidMotive_TreasureMap>
+  <HSK_RaidMotive_Psychoid>你们魔药草田的传闻传到了{0}耳中。他们想要收成，却不想麻烦，也不想种地或征得许可。</HSK_RaidMotive_Psychoid>
+  <HSK_RaidMotive_Trophy>{0}的指挥官们爱收集战利品。你们的殖民者在他们看来是像样的猎物，尤其是那些看着够英勇、适合摆上架子的。</HSK_RaidMotive_Trophy>
+  <HSK_RaidMotive_Training>{0}的一名指挥官认为他的新兵需要一场真刀真枪的仗。你们在距离、实力，以及缺少正经工事这几点上都正合适。</HSK_RaidMotive_Training>
+</LanguageData>

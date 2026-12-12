@@ -4,4 +4,6 @@
   <ST_ProblemBattery.description>A arma pesada que a povoação usa para bombardear uma colónia distante. Destrua-a para deter o bombardeamento.</ST_ProblemBattery.description>
   <ST_ProblemBeacon.label>farol psíquico hostil</ST_ProblemBeacon.label>
   <ST_ProblemBeacon.description>Um emissor psíquico ajustado para atormentar uma colónia distante. Destrua-o para terminar o efeito.</ST_ProblemBeacon.description>
+  <ST_ProblemDronerImperial.label>emissor psíquico imperial</ST_ProblemDronerImperial.label>
+  <ST_ProblemDronerImperial.description>Um emissor psíquico imperial apontado a uma colónia distante. Destrua-o para terminar o zumbido psíquico.</ST_ProblemDronerImperial.description>
 </LanguageData>

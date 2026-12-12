@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_BountyHunt.letterLabelEnemy>Caçadores de prémios</ST_BountyHunt.letterLabelEnemy>
+  <ST_BountyHunt.arrivalTextEnemy>Vieram buscar uma das suas pessoas. Se puderem, levam-na com vida e partem.</ST_BountyHunt.arrivalTextEnemy>
+  <ST_BountyHunt.letterLabelFriendly>Aliados</ST_BountyHunt.letterLabelFriendly>
+  <ST_BountyHunt.arrivalTextFriendly>Estão a avançar.</ST_BountyHunt.arrivalTextFriendly>
+  <ST_GrabCargo.letterLabelEnemy>Ataque pela carga</ST_GrabCargo.letterLabelEnemy>
+  <ST_GrabCargo.arrivalTextEnemy>Vieram buscar a sua carga. Vão levá-la e partir.</ST_GrabCargo.arrivalTextEnemy>
+  <ST_GrabCargo.letterLabelFriendly>Aliados</ST_GrabCargo.letterLabelFriendly>
+  <ST_GrabCargo.arrivalTextFriendly>Estão a avançar.</ST_GrabCargo.arrivalTextFriendly>
+</LanguageData>

@@ -1,6 +1,6 @@
 # Settlement Threats (HSK)
 
-**RimWorld 1.7 (Hardcore-SK)** mod that turns nearby hostile settlements into active mid- and late-game threats, adds rare multi-faction crusades, and lets factions expand by founding new settlements over time.
+**RimWorld 1.7 (Hardcore-SK)** mod that turns nearby faction settlements into active mid- and late-game threats with a reason behind them: tribute demands, a late-game Inquisition, contraband, wanted colonists and raid motives. Factions also expand by founding new settlements over time.
 
 - **Harmony-only**, no core XML overwrites — safe to add to or remove from an existing save.
 - Works standalone or alongside enemy settlement generation overhauls (such as Realistic Bases / RealisticBasesHSK).
@@ -30,12 +30,29 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 - **3× loot stockpile** on problem settlement maps and **2–3 wounded captives** from another faction near the center (rescue for goodwill or capture).
 - Destroying a Siege Battery or Psychic Beacon drops a tech-scaled trophy nearby (gold/silver, components, spacer components, or an AI persona core at Ultra+).
 
-### 4. Crusades (Late Game)
+### 4. The Inquisition (Late Game)
 - Very rare late-game event (defaults: **day 300+**, wealth **300,000+**, **240-day** cooldown, **120-day** MTB).
-- A hostile faction (preferring clashing Ideology memes when Ideology is active) marches a visible world-map army from its nearest settlement at half caravan speed (minimum 3 days), optionally joined by up to 3 allied hostile factions (`crusadeMinFactions`, default 1).
-- Making peace with or defeating members removes them; defeating the leader breaks up the crusade. On arrival, all remaining members assault together (**3×** shared raid points).
+- The reason comes from your colony: a psycaster is a **witch** (Royalty), a sanguophage a **blood witch** and a mechanitor a **machine heretic** (Biotech); otherwise your ideoligion is a **heresy** (Ideology).
+- A herald's letter names the accused and the price: hand them over to be burned, pay penance in silver, or defy.
+- The army (the leader plus up to 3 allied hostile factions) marches across the world map. Catch it on the road with a caravan to fight its vanguard and weaken it; it turns back if it loses enough.
+- On arrival it opens with an incendiary barrage, and part of the leader's raiders carry molotovs or incendiary launchers (Combat Extended: loaded, with spare magazines). If the colony moves away, the army re-routes or follows by drop pods.
 
-### 5. Faction Expansion
+### 5. Contraband
+- A smuggler asks to hide stolen cargo (organs, cybernetics, drugs or weapons) at your colony (defaults: **day 20+**, **45-day** cooldown, **30-day** MTB).
+- A lawful faction may come asking for it: hand it over for goodwill, or refuse and maybe fight them.
+- Later the owners send a courier to buy it back, or raid to grab the cargo and leave.
+
+### 6. Wanted Colonist
+- A non-hostile faction nearby wants one of your people: a deserter from their ranks, a colonist with a criminal past, or a grudge (defaults: **day 30+**, **60-day** cooldown, **40-day** MTB).
+- Hand them over (they can be rescued later), pay the bounty, or refuse: goodwill drops and bounty hunters come to carry them off.
+
+### 7. Raid Motives
+- Every raid letter, including other mods' raids, gets one line on why the raiders came: 100 motives picked by tech level, wealth, colony size and more. Can be turned off.
+
+### 8. Imperial Variants (Royalty)
+- Factions with imperial titles threaten in their own way: orbital salvos instead of a siege battery, a real psychic droner, raids and heralds by drop pod.
+
+### 9. Faction Expansion
 - Factions periodically found new settlements **3–10 tiles** from an existing base and at least **8 tiles** from the player (default MTB **30 days**, capped at **1.5×** starting settlement count).
 
 ---
@@ -50,15 +67,16 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 | :---: | :---: |
 | ![Problem settlement siege battery and captives](docs/showcase/st_03_problem_battery_captives.jpg) | ![Cannibal raid storming perimeter](docs/showcase/st_04_cannibal_raid_combat.jpg) |
 
-| Multi-Faction Crusade Joint Assault |
+| Multi-Faction Inquisition Joint Assault |
 | :---: |
-| ![Multi-faction crusade joint assault](docs/showcase/st_05_crusade_arrival_combat.jpg) |
+| ![Multi-faction inquisition joint assault](docs/showcase/st_05_crusade_arrival_combat.jpg) |
 
 ---
 
 ## Requirements & Installation
 
 - **RimWorld:** 1.7 (tested with Hardcore-SK 1.7 Alpha)
+- **Optional:** Royalty, Ideology, Biotech, Combat Extended.
 - **Dependencies:** [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) (load before `Settlement Threats (HSK)`)
 
 ### Install
@@ -73,7 +91,9 @@ In Dev Mode under **Settlement Threats**:
 - Trigger a tribute demand of each type (Battery, Beacon, Lair, Cannibals)
 - Act all active problems immediately / End all problems
 - Found a new faction settlement
-- Start a crusade / Make active crusade arrive immediately
+- Start an inquisition / Make the active inquisition arrive now
+- Contraband: offer / next stage now
+- Wanted: ask / next stage now
 
 ---
 
