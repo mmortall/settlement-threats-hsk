@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ProblemBattery.label>облогова батарея</ST_ProblemBattery.label>
+  <ST_ProblemBattery.description>Важка гармата, з якої поселення обстрілює далеку колонію. Знищіть гармату, щоб припинити обстріл.</ST_ProblemBattery.description>
+  <ST_ProblemBeacon.label>ворожий пси-маяк</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>Пси-випромінювач, налаштований на далеку колонію, щоб мучити її мешканців. Знищіть його, щоб усунути ефект.</ST_ProblemBeacon.description>
+</LanguageData>

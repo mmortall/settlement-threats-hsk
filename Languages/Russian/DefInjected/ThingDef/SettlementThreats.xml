@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ProblemBattery.label>осадная батарея</ST_ProblemBattery.label>
+  <ST_ProblemBattery.description>Тяжёлое орудие, из которого поселение обстреливает далёкую колонию. Уничтожьте орудие, чтобы прекратить обстрел.</ST_ProblemBattery.description>
+  <ST_ProblemBeacon.label>враждебный пси-маяк</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>Пси-излучатель, настроенный на далёкую колонию, чтобы мучить её жителей. Уничтожьте его, чтобы устранить эффект.</ST_ProblemBeacon.description>
+</LanguageData>

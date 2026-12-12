@@ -32,7 +32,7 @@ namespace SettlementThreats
 				s.Tile = tile;
 				s.Name = SettlementNameGenerator.GenerateSettlementName(s);
 				Find.WorldObjects.Add(s);
-				Messages.Message($"{f.Name} founded a new settlement: {s.LabelCap}.", s, MessageTypeDefOf.NeutralEvent, historical: false);
+				Messages.Message("ST_NewSettlement".Translate(f.Name, s.LabelCap), s, MessageTypeDefOf.NeutralEvent, historical: false);
 				ThreatsComponent.Log($"new settlement {s.LabelCap} of {f.Name} at {tile}, near {root.LabelCap}");
 				return s;
 			}

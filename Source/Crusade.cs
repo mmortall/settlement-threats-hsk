@@ -99,10 +99,11 @@ namespace SettlementThreats
 			Find.WorldObjects.Add(army);
 			ThreatsComponent.Get.lastCrusadeTick = Find.TickManager.TicksGame;
 			string why = ModsConfig.IdeologyActive && members[0].ideos?.PrimaryIdeo != null && Faction.OfPlayer.ideos?.PrimaryIdeo != null
-				? $"Their high priests call {Faction.OfPlayer.ideos.PrimaryIdeo.name} a heresy against {members[0].ideos.PrimaryIdeo.name}."
-				: "They call your colony a heresy that must be burned out.";
-			Find.LetterStack.ReceiveLetter("Crusade",
-				$"{members[0].Name} declares a crusade against your colony. {why}\n\nThe army marches from {from.LabelCap}: {string.Join(", ", members.Select(f => f.Name))}. It will reach your colony in about {ticks / (float)GenDate.TicksPerDay:F1} days and attack with everything it has, to loot your base and kill your people.\n\nYou can follow it on the world map.",
+				? "ST_CrusadeIdeology".Translate(Faction.OfPlayer.ideos.PrimaryIdeo.name, members[0].ideos.PrimaryIdeo.name)
+				: "ST_CrusadeHeresy".Translate();
+			Find.LetterStack.ReceiveLetter("ST_CrusadeTitle".Translate(),
+				"ST_CrusadeBody".Translate(
+				members[0].Name, why, from.LabelCap, string.Join(", ", members.Select(f => f.Name)), (ticks / (float)GenDate.TicksPerDay).ToString("F1")),
 				LetterDefOf.ThreatBig, new LookTargets(army), members[0]);
 			ThreatsComponent.Log($"crusade of {string.Join(", ", members.Select(f => f.Name))} from {from.LabelCap}, {nodes.Count} tiles, {ticks / (float)GenDate.TicksPerDay:F1} days");
 			return army;
@@ -162,7 +163,7 @@ namespace SettlementThreats
 			members.RemoveAll(f => f == null || f.defeated || !f.HostileTo(Faction.OfPlayer));
 			if (members.Count == 0 || members[0] != Faction || target == null || !Find.Maps.Contains(target))
 			{
-				Messages.Message($"The crusade of {Faction?.Name} has broken up.", MessageTypeDefOf.PositiveEvent);
+				Messages.Message("ST_CrusadeDisbanded".Translate(Faction?.Name), MessageTypeDefOf.PositiveEvent);
 				Destroy();
 			}
 		}
@@ -190,7 +191,7 @@ namespace SettlementThreats
 				};
 				if (IncidentDefOf.RaidEnemy.Worker.TryExecute(parms)) { started++; }
 			}
-			Find.LetterStack.ReceiveLetter("The crusade has arrived", $"The crusade of {Faction.Name} has reached your colony: {string.Join(", ", members.Select(f => f.Name))}.", LetterDefOf.ThreatBig, new LookTargets(target.Parent), Faction);
+			Find.LetterStack.ReceiveLetter("ST_CrusadeArrivedTitle".Translate(), "ST_CrusadeArrivedBody".Translate(Faction.Name, string.Join(", ", members.Select(f => f.Name))), LetterDefOf.ThreatBig, new LookTargets(target.Parent), Faction);
 			ThreatsComponent.Log($"crusade arrived: {started}/{members.Count} raids, {total:F0} points");
 			Destroy();
 			return started;
@@ -200,9 +201,9 @@ namespace SettlementThreats
 		{
 			var sb = new StringBuilder(base.GetInspectString());
 			if (sb.Length > 0) { sb.AppendLine(); }
-			sb.AppendLine($"Crusade against {target?.Parent?.LabelCap ?? "your colony"}");
-			sb.AppendLine($"Armies: {string.Join(", ", members.Select(f => f.Name))}");
-			sb.Append($"Arrives in {DaysLeft:F1} days");
+			sb.AppendLine("ST_CrusadeInspect".Translate(target?.Parent == null ? "ST_YourColony".Translate() : target.Parent.LabelCap).ToString());
+			sb.AppendLine("ST_CrusadeArmies".Translate(string.Join(", ", members.Select(f => f.Name))).ToString());
+			sb.Append("ST_CrusadeArrival".Translate(DaysLeft.ToString("F1")).ToString());
 			return sb.ToString();
 		}
 

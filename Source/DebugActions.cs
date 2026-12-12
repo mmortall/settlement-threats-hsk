@@ -18,7 +18,7 @@ namespace SettlementThreats
 			if (c == null || home == null) { return; }
 			List<(Settlement s, float days)> near = Candidates.Near(home);
 			Settlement s = near.Count > 0 ? near.RandomElement().s : Find.WorldObjects.Settlements.Where(x => Candidates.UsableFaction(x.Faction) && !c.IsProblem(x)).RandomElementWithFallback();
-			if (s == null) { Messages.Message("No hostile settlement.", MessageTypeDefOf.RejectInput, false); return; }
+			if (s == null) { Messages.Message("ST_DebugNoSettlement".Translate(), MessageTypeDefOf.RejectInput, false); return; }
 			c.TryStartDemand(s, kind);
 		}
 
@@ -43,7 +43,7 @@ namespace SettlementThreats
 		[DebugAction(Cat, "End all problems", allowedGameStates = AllowedGameStates.Playing)]
 		private static void EndAll()
 		{
-			foreach (Problem p in ThreatsComponent.Get?.problems.ToList() ?? new List<Problem>()) { ThreatsComponent.Get.EndProblem(p, "debug"); }
+			foreach (Problem p in ThreatsComponent.Get?.problems.ToList() ?? new List<Problem>()) { ThreatsComponent.Get.EndProblem(p, "ST_DebugEnded".Translate()); }
 		}
 
 		[DebugAction(Cat, "Found settlement", allowedGameStates = AllowedGameStates.Playing)]
@@ -52,7 +52,7 @@ namespace SettlementThreats
 		[DebugAction(Cat, "Start crusade", allowedGameStates = AllowedGameStates.PlayingOnMap)]
 		private static void StartCrusade()
 		{
-			if (Crusades.Start(Candidates.MainHome()) == null) { Messages.Message("No crusade: need enough hostile factions at peace with each other and a world path (see the log with debug log on).", MessageTypeDefOf.RejectInput, false); }
+			if (Crusades.Start(Candidates.MainHome()) == null) { Messages.Message("ST_DebugNoCrusade".Translate(), MessageTypeDefOf.RejectInput, false); }
 		}
 
 		[DebugAction(Cat, "Crusade arrives now", allowedGameStates = AllowedGameStates.PlayingOnMap)]

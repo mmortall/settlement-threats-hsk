@@ -29,7 +29,7 @@ namespace SettlementThreats
 			}
 			if (placed.Count > 0)
 			{
-				Messages.Message($"Trophy from the wreck: {string.Join(", ", placed.Select(t => t.LabelCap))}.", new LookTargets(placed), MessageTypeDefOf.PositiveEvent);
+				Messages.Message("ST_Trophies".Translate(string.Join(", ", placed.Select(t => t.LabelCap))), new LookTargets(placed), MessageTypeDefOf.PositiveEvent);
 			}
 			return placed;
 		}
@@ -56,8 +56,11 @@ namespace SettlementThreats
 			}
 			if (spawned.Count > 0)
 			{
-				string how = from.HostileTo(Faction.OfPlayer) ? "Capture them" : $"Rescue them for goodwill with {from.Name}, or capture them";
-				Find.LetterStack.ReceiveLetter($"Captives in {s.LabelCap}", $"{s.Faction.Name} hold {spawned.Count} wounded captives of {from.Name} here: {string.Join(", ", spawned.Select(x => x.LabelShort))}. {how}.", LetterDefOf.PositiveEvent, new LookTargets(spawned));
+				string how = from.HostileTo(Faction.OfPlayer) ? "ST_CaptureReward".Translate() : "ST_RescueReward".Translate(from.Name);
+				var body = "ST_RewardBody".Translate(s.Faction.Name, spawned.Count, from.Name,
+					string.Join(", ", spawned.Select(x => x.LabelShort)), how);
+				Find.LetterStack.ReceiveLetter("ST_RewardTitle".Translate(s.LabelCap), body,
+					LetterDefOf.PositiveEvent, new LookTargets(spawned));
 			}
 			ThreatsComponent.Log($"captives of {from.Name} on {s.LabelCap}: {spawned.Count}");
 			return spawned;

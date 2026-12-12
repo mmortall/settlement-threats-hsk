@@ -57,7 +57,7 @@ namespace SettlementThreats
 			graph.AddTransition(leave);
 			var done = new Transition(assault, exit);
 			done.AddTrigger(new Trigger_TickCondition(() => { UpdateTaken(); return Satisfied; }, 60));
-			done.AddPreAction(new TransitionAction_Message($"The cannibals of {faction?.Name} have taken what they came for and are leaving.", MessageTypeDefOf.NegativeEvent));
+			done.AddPreAction(new TransitionAction_Message("ST_CannibalsLeaving".Translate(faction?.Name), MessageTypeDefOf.NegativeEvent));
 			graph.AddTransition(done);
 			return graph;
 		}
@@ -147,7 +147,10 @@ namespace SettlementThreats
 			Pawn p = c.pawn;
 			if (c.faction.kidnapped.KidnappedPawnsListForReading.Contains(p)) { c.faction.kidnapped.RemoveKidnappedPawn(p); }
 			if (!p.Dead) { p.Kill(null); }
-			Find.LetterStack.ReceiveLetter($"{p.LabelShort} was eaten", $"{c.faction.Name} ate {p.LabelShort} at {c.settlement?.LabelCap ?? "their settlement"}.", LetterDefOf.Death, (LookTargets)c.settlement, c.faction);
+			TaggedString location = c.settlement == null ? "ST_CaptiveLocationFallback".Translate() : c.settlement.LabelCap;
+			Find.LetterStack.ReceiveLetter("ST_EatenTitle".Translate(p.LabelShort),
+				"ST_EatenBody".Translate(c.faction.Name, p.LabelShort, location),
+				LetterDefOf.Death, (LookTargets)c.settlement, c.faction);
 		}
 
 		// The holding settlement's map was generated: the captives are there, free, near the center.
@@ -168,7 +171,7 @@ namespace SettlementThreats
 				GenSpawn.Spawn(p, cell, map);
 				FloodFillerFog.FloodUnfog(cell, map);
 				freed++;
-				Find.LetterStack.ReceiveLetter($"{p.LabelShort} found", $"{p.LabelShort} is alive in {s.LabelCap}, held by {c.faction.Name}. Get them out.", LetterDefOf.PositiveEvent, p);
+				Find.LetterStack.ReceiveLetter("ST_FoundTitle".Translate(p.LabelShort), "ST_FoundBody".Translate(p.LabelShort, s.LabelCap, c.faction.Name), LetterDefOf.PositiveEvent, p);
 			}
 			return freed;
 		}

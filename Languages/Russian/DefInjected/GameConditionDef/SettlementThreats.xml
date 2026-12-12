@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>враждебный пси-маяк</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>Пси-излучатель в соседнем враждебном поселении давит на психику всех, кто находится здесь. Эффект пропадёт, когда угроза будет устранена.</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>Вражеский пси-излучатель заработал.</ST_HostileBeacon.letterText>
+</LanguageData>

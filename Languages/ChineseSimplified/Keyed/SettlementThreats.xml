@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>定居点威胁</ST_SettingsTitle>
+  <ST_EnableTribute>索要贡品与威胁定居点</ST_EnableTribute>
+  <ST_MinDays>定居后第 {0} 天起（每年 60 天）</ST_MinDays>
+  <ST_MinWealth>殖民地最低财富：{0}</ST_MinWealth>
+  <ST_Cooldown>两次索要的最短间隔：{0} 天</ST_Cooldown>
+  <ST_MeanDemand>满足条件后，平均 {0} 天会收到索要</ST_MeanDemand>
+  <ST_TileRange>候选定居点距殖民地最多 {0} 个世界地块</ST_TileRange>
+  <ST_TravelRange>同时，商队行程不超过 {0} 天</ST_TravelRange>
+  <ST_TributeRate>贡品：殖民地财富 × {0}（{1} 至 {2} 白银）。延后支付：× {3}</ST_TributeRate>
+  <ST_ProblemDuration>威胁持续 {0} 天</ST_ProblemDuration>
+  <ST_AttackIntervals>炮击间隔：{0} 天。劫掠者据点袭击间隔：{1} 天</ST_AttackIntervals>
+  <ST_RaidFactors>劫掠者袭击点数 × {0}。食人者袭击点数 × {1}</ST_RaidFactors>
+  <ST_CannibalMin>出现食人者威胁所需的最低殖民者人数：{0}</ST_CannibalMin>
+  <ST_CaptiveDuration>食人者将在 {0} 天后吃掉俘虏</ST_CaptiveDuration>
+  <ST_EnableBadge>在世界地图上显示威胁图标</ST_EnableBadge>
+  <ST_EnableCrusades>圣战</ST_EnableCrusades>
+  <ST_CrusadeSolo>圣战：与领袖派系保持和平的派系可以加入。领袖派系也可单独出征。</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>至少需要 {0} 个彼此和平的敌对派系才能发动圣战。</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>圣战：第 {0} 天起，最低财富 {1}，最短间隔 {2} 天，平均等待 {3} 天</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>圣战袭击点数 × {0}。行军时间：商队行程 × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>威胁定居点战利品 × {0}</ST_LootFactor>
+  <ST_EnableExpansion>派系建立新定居点</ST_EnableExpansion>
+  <ST_ExpansionRate>平均每 {0} 天建立一个新定居点。上限：初始定居点数量 × {1}</ST_ExpansionRate>
+  <ST_EnableLog>记录决策（开发者）</ST_EnableLog>
+  <ST_WarningBattery>他们会炮击你的殖民地</ST_WarningBattery>
+  <ST_WarningBeacon>他们会架设心灵发射器折磨你的居民</ST_WarningBeacon>
+  <ST_WarningLair>他们的劫掠者会反复袭击</ST_WarningLair>
+  <ST_WarningCannibals>他们会前来掳走并吃掉你的居民</ST_WarningCannibals>
+  <ST_DemandPerson>一个人：殖民者、奴隶或囚犯</ST_DemandPerson>
+  <ST_DemandSilver>{0} 白银</ST_DemandSilver>
+  <ST_DemandTitle>索要贡品：{0}</ST_DemandTitle>
+  <ST_DemandBody>{0}派来的使者从{1}抵达了你的殖民地（路程 {2} 天）。{3}要求进贡：{4}。
+
+如果拒绝，{5}。威胁会持续 {6} 天，摧毁该定居点也可解除威胁。
+
+使者会等半天。伤害使者视为拒绝。</ST_DemandBody>
+  <ST_MessengerDied>使者死亡</ST_MessengerDied>
+  <ST_NoAnswer>未答复</ST_NoAnswer>
+  <ST_AttackedMessenger>你攻击了使者</ST_AttackedMessenger>
+  <ST_Refused>你拒绝了要求</ST_Refused>
+  <ST_Refuse>拒绝</ST_Refuse>
+  <ST_HandOver>交出{0}</ST_HandOver>
+  <ST_HandOverPrisoner>交出{0}（囚犯）</ST_HandOverPrisoner>
+  <ST_HandOverSlave>交出{0}（奴隶）</ST_HandOverSlave>
+  <ST_PaySilver>支付 {0} 白银</ST_PaySilver>
+  <ST_NeedMapSilver>地图上需要有 {0} 白银</ST_NeedMapSilver>
+  <ST_NeedColonySilver>殖民地地图上需要有 {0} 白银</ST_NeedColonySilver>
+  <ST_TributeTaken>{0}收下了贡品。</ST_TributeTaken>
+  <ST_VictimTaken>{0}带走了{1}。</ST_VictimTaken>
+  <ST_ProblemTitle>威胁定居点：{0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0}已收到答复（{1}）。{2}现在是威胁定居点。{3}
+
+威胁持续 {4} 天。{5}你也可以稍后通过世界地图上该定居点的按钮支付贡品。</ST_ProblemBody>
+  <ST_DestroySettlement>摧毁定居点可提前解除威胁。</ST_DestroySettlement>
+  <ST_DestroyEither>摧毁定居点或其设施（{0}）可提前解除威胁。</ST_DestroyEither>
+  <ST_SettlementGone>定居点已消失</ST_SettlementGone>
+  <ST_FactionPacified>{0}不再敌对</ST_FactionPacified>
+  <ST_TimeExpired>威胁已到期</ST_TimeExpired>
+  <ST_ProblemFallback>威胁定居点</ST_ProblemFallback>
+  <ST_ProblemEnded>{0}的威胁已解除。原因：{1}。</ST_ProblemEnded>
+  <ST_PaidLate>已支付 {0} 白银</ST_PaidLate>
+  <ST_ProblemInspect>威胁定居点：{0}，剩余 {1} 天</ST_ProblemInspect>
+  <ST_LatePayTooltip>现在向{0}支付贡品（最初要价的 {1} 倍）即可解除威胁。白银从殖民地地图扣除。</ST_LatePayTooltip>
+  <ST_SourceFound>{1}的设施（{0}）就在这里。摧毁它即可解除威胁。</ST_SourceFound>
+  <ST_SettlementDestroyed>定居点已摧毁</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>设施已摧毁（{0}）</ST_SourceDestroyed>
+  <ST_SourceActive>摧毁设施即可解除威胁（剩余 {0} 天）。</ST_SourceActive>
+  <ST_SourceInactive>未激活。</ST_SourceInactive>
+  <ST_BatteryEffect>这里的火炮会不时炮击你的殖民地。</ST_BatteryEffect>
+  <ST_BeaconEffect>这里的心灵发射器只要还在，就会影响殖民者的心情。</ST_BeaconEffect>
+  <ST_LairEffect>这里的劫掠者会更频繁地袭击。</ST_LairEffect>
+  <ST_CannibalEffect>这里的战团正冲着你的居民而来。</ST_CannibalEffect>
+  <ST_BatteryShort>炮台</ST_BatteryShort>
+  <ST_BeaconShort>心灵信标</ST_BeaconShort>
+  <ST_LairShort>劫掠者据点</ST_LairShort>
+  <ST_CannibalShort>食人者战团</ST_CannibalShort>
+  <ST_ShellingTitle>来自{0}的炮击</ST_ShellingTitle>
+  <ST_ShellingBody>{0}（{1}）的火炮正在轰击你的殖民地。快找掩护。</ST_ShellingBody>
+  <ST_RaidTitle>来自{0}的袭击</ST_RaidTitle>
+  <ST_CannibalsLeaving>{0}的食人者已经得手，正在撤离。</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0}被带往{1}</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0}将{1}带到了{2}。食人者将在 {3} 天后吃掉俘虏。
+
+及时抵达定居点，把{1}带回家。</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0}被吃掉了</ST_EatenTitle>
+  <ST_EatenBody>{0}在{2}吃掉了{1}。</ST_EatenBody>
+  <ST_CaptiveLocationFallback>自己的定居点</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>找到{0}</ST_FoundTitle>
+  <ST_FoundBody>{0}还活着，被{2}关在{1}。快去救人。</ST_FoundBody>
+  <ST_CrusadeTitle>圣战</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>他们的大祭司称，{0}是背离{1}的异端。</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>他们认定你的殖民地是必须用烈火清除的异端。</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0}宣布对你的殖民地发动圣战。{1}
+
+大军从{2}出发，参战派系：{3}。预计约 {4} 天后抵达，将倾尽全力攻打殖民地、掠夺基地并杀死居民。
+
+你可以在世界地图上追踪他们的行进。</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>{0}的圣战军已经解散。</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>圣战军抵达</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>{0}率领的圣战军已抵达你的殖民地。参战派系：{1}。</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>圣战目标：{0}</ST_CrusadeInspect>
+  <ST_YourColony>你的殖民地</ST_YourColony>
+  <ST_CrusadeArmies>参战派系：{0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>{0} 天后到达</ST_CrusadeArrival>
+  <ST_NewSettlement>{0}建立了新定居点：{1}。</ST_NewSettlement>
+  <ST_Trophies>从废墟取得的战利品：{0}。</ST_Trophies>
+  <ST_CaptureReward>抓住他们。</ST_CaptureReward>
+  <ST_RescueReward>救出他们可改善与{0}的关系，也可以将他们俘虏。</ST_RescueReward>
+  <ST_RewardTitle>{0}的俘虏</ST_RewardTitle>
+  <ST_RewardBody>{0}在此关押了来自{2}的 {1} 名受伤俘虏：{3}。{4}</ST_RewardBody>
+  <ST_DebugNoSettlement>没有敌对定居点。</ST_DebugNoSettlement>
+  <ST_DebugEnded>调试操作</ST_DebugEnded>
+  <ST_DebugNoCrusade>无法发动圣战：需要足够多彼此和平的敌对派系，还需要可通行的路线。请启用并查看调试日志。</ST_DebugNoCrusade>
+</LanguageData>

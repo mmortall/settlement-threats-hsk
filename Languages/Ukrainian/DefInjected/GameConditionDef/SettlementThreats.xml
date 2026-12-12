@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>ворожий пси-маяк</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>Пси-випромінювач у сусідньому ворожому поселенні тисне на психіку всіх, хто тут перебуває. Ефект зникне, коли загрозу буде усунуто.</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>Ворожий пси-випромінювач запрацював.</ST_HostileBeacon.letterText>
+</LanguageData>

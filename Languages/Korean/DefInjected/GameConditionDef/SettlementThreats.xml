@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>적대 정신파 송신기</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>인근 적대 정착지의 정신파 발신기가 이곳의 모든 사람에게 영향을 줍니다. 정착지의 위협이 사라지면 효과가 끝납니다.</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>적대 정신파 발신기가 작동하기 시작했습니다.</ST_HostileBeacon.letterText>
+</LanguageData>

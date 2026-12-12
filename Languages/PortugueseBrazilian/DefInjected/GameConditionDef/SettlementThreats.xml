@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>farol psíquico hostil</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>Um emissor psíquico em um assentamento hostil próximo afeta todos aqui. O efeito cessa quando o assentamento deixa de ser uma ameaça.</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>Um emissor psíquico hostil foi ativado.</ST_HostileBeacon.letterText>
+</LanguageData>

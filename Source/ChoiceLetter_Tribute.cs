@@ -24,7 +24,8 @@ namespace SettlementThreats
 					foreach (Pawn p in offer)
 					{
 						Pawn victim = p;
-						yield return new DiaOption($"Hand over {victim.LabelShort}{(victim.IsPrisonerOfColony ? " (prisoner)" : victim.IsSlaveOfColony ? " (slave)" : "")}")
+						yield return new DiaOption((victim.IsPrisonerOfColony ? "ST_HandOverPrisoner" :
+							victim.IsSlaveOfColony ? "ST_HandOverSlave" : "ST_HandOver").Translate(victim.LabelShort))
 						{
 							action = () => { ThreatsComponent.Get.HandOver(victim); Find.LetterStack.RemoveLetter(this); },
 							resolveTree = true,
@@ -33,17 +34,17 @@ namespace SettlementThreats
 				}
 				else
 				{
-					var pay = new DiaOption($"Pay {d.fee} silver")
+					var pay = new DiaOption("ST_PaySilver".Translate(d.fee))
 					{
 						action = () => { ThreatsComponent.Get.Pay(); Find.LetterStack.RemoveLetter(this); },
 						resolveTree = true,
 					};
-					if (Candidates.SilverOn(d.map) < d.fee) { pay.Disable($"need {d.fee} silver on the map"); }
+					if (Candidates.SilverOn(d.map) < d.fee) { pay.Disable("ST_NeedMapSilver".Translate(d.fee)); }
 					yield return pay;
 				}
-				yield return new DiaOption("Refuse")
+				yield return new DiaOption("ST_Refuse".Translate())
 				{
-					action = () => { ThreatsComponent.Get.Refuse("refused"); Find.LetterStack.RemoveLetter(this); },
+					action = () => { ThreatsComponent.Get.Refuse("ST_Refused".Translate()); Find.LetterStack.RemoveLetter(this); },
 					resolveTree = true,
 				};
 				yield return Option_Postpone;

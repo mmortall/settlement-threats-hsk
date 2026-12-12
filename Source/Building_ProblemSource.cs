@@ -20,7 +20,7 @@ namespace SettlementThreats
 			Problem p = ThreatsComponent.Get?.ProblemOf(s);
 			if (p != null && Problems.BuildingDef(p.kind) == def)
 			{
-				ThreatsComponent.Get.EndProblem(p, $"its {label} was destroyed");
+				ThreatsComponent.Get.EndProblem(p, "ST_SourceDestroyed".Translate(label));
 				Rewards.Trophy(owner ?? p.faction, pos, map);
 			}
 		}
@@ -29,7 +29,7 @@ namespace SettlementThreats
 		{
 			string s = base.GetInspectString();
 			Problem p = (MapHeld?.Parent as Settlement) is Settlement st ? ThreatsComponent.Get?.ProblemOf(st) : null;
-			string extra = p != null && Problems.BuildingDef(p.kind) == def ? $"Destroy it to end the problem ({p.DaysLeft} days left)." : "Inactive.";
+			string extra = p != null && Problems.BuildingDef(p.kind) == def ? "ST_SourceActive".Translate(p.DaysLeft) : "ST_SourceInactive".Translate();
 			return s.NullOrEmpty() ? extra : s + "\n" + extra;
 		}
 	}

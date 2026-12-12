@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>Amenazas de asentamientos</ST_SettingsTitle>
+  <ST_EnableTribute>Exigencias de tributo y asentamientos amenazantes</ST_EnableTribute>
+  <ST_MinDays>A partir del día {0} desde la fundación (un año tiene 60 días)</ST_MinDays>
+  <ST_MinWealth>Riqueza mínima de la colonia: {0}</ST_MinWealth>
+  <ST_Cooldown>Intervalo mínimo entre exigencias (días): {0}</ST_Cooldown>
+  <ST_MeanDemand>Espera media tras cumplir las condiciones (días): {0}</ST_MeanDemand>
+  <ST_TileRange>Buscar asentamientos en un radio de {0} casillas del mapa mundial</ST_TileRange>
+  <ST_TravelRange>y a un máximo de {0} días de viaje en caravana</ST_TravelRange>
+  <ST_TributeRate>Tributo: riqueza de la colonia × {0} ({1}–{2} de plata). Pago posterior: × {3}</ST_TributeRate>
+  <ST_ProblemDuration>Duración de la amenaza (días): {0}</ST_ProblemDuration>
+  <ST_AttackIntervals>La batería dispara cada {0} días. La guarida envía atacantes cada {1} días.</ST_AttackIntervals>
+  <ST_RaidFactors>Puntos de incursión de la guarida × {0}. Puntos de incursión caníbal × {1}</ST_RaidFactors>
+  <ST_CannibalMin>Mínimo de colonos para la amenaza caníbal: {0}</ST_CannibalMin>
+  <ST_CaptiveDuration>Los caníbales devoran al cautivo al cabo de {0} días</ST_CaptiveDuration>
+  <ST_EnableBadge>Icono de amenaza en el mapa mundial</ST_EnableBadge>
+  <ST_EnableCrusades>Cruzadas</ST_EnableCrusades>
+  <ST_CrusadeSolo>Cruzada: las facciones en paz con el líder pueden unirse. El líder puede marchar solo.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>La cruzada exige al menos {0} facciones hostiles en paz entre sí.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Cruzada: desde el día {0}, riqueza mínima {1}, intervalo mínimo {2} días, espera media {3} días</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Puntos de ataque de la cruzada × {0}. Tiempo de marcha: viaje en caravana × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>Botín en el asentamiento amenazante × {0}</ST_LootFactor>
+  <ST_EnableExpansion>Las facciones fundan nuevos asentamientos</ST_EnableExpansion>
+  <ST_ExpansionRate>Un nuevo asentamiento cada {0} días de media. Límite: cantidad inicial × {1}</ST_ExpansionRate>
+  <ST_EnableLog>Registrar decisiones (desarrollo)</ST_EnableLog>
+  <ST_WarningBattery>su artillería bombardeará tu colonia</ST_WarningBattery>
+  <ST_WarningBeacon>instalarán un emisor psíquico para atormentar a tu gente</ST_WarningBeacon>
+  <ST_WarningLair>sus saqueadores atacarán una y otra vez</ST_WarningLair>
+  <ST_WarningCannibals>vendrán, secuestrarán a tu gente y se la comerán</ST_WarningCannibals>
+  <ST_DemandPerson>una persona de tu colonia: un colono, esclavo o prisionero</ST_DemandPerson>
+  <ST_DemandSilver>{0} de plata</ST_DemandSilver>
+  <ST_DemandTitle>Exigencia de tributo: {0}</ST_DemandTitle>
+  <ST_DemandBody>Un mensajero de {0} ha llegado a tu colonia desde {1} (a {2} días de viaje). {3} exige el siguiente tributo: {4}.
+
+Si te niegas, {5}. El asentamiento seguirá siendo una amenaza durante {6} días o hasta que lo destruyas.
+
+El mensajero esperará medio día. Hacerle daño se considerará una negativa.</ST_DemandBody>
+  <ST_MessengerDied>el mensajero murió</ST_MessengerDied>
+  <ST_NoAnswer>sin respuesta</ST_NoAnswer>
+  <ST_AttackedMessenger>atacaste al mensajero</ST_AttackedMessenger>
+  <ST_Refused>te negaste</ST_Refused>
+  <ST_Refuse>Rechazar</ST_Refuse>
+  <ST_HandOver>Entregar a {0}</ST_HandOver>
+  <ST_HandOverPrisoner>Entregar a {0} (prisionero)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>Entregar a {0} (esclavo)</ST_HandOverSlave>
+  <ST_PaySilver>Pagar {0} de plata</ST_PaySilver>
+  <ST_NeedMapSilver>Necesitas {0} de plata en el mapa</ST_NeedMapSilver>
+  <ST_NeedColonySilver>Necesitas {0} de plata en el mapa de la colonia</ST_NeedColonySilver>
+  <ST_TributeTaken>{0} ha recogido el tributo.</ST_TributeTaken>
+  <ST_VictimTaken>{0} se ha llevado a {1}.</ST_VictimTaken>
+  <ST_ProblemTitle>Asentamiento amenazante: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0} ha recibido la respuesta ({1}). Ahora {2} es un asentamiento amenazante: {3}
+
+La amenaza dura {4} días. {5} También puedes pagar más adelante desde el botón del asentamiento en el mapa mundial.</ST_ProblemBody>
+  <ST_DestroySettlement>Destruye el asentamiento para acabar antes con la amenaza.</ST_DestroySettlement>
+  <ST_DestroyEither>Para acabar antes con la amenaza, destruye el asentamiento o su estructura: {0}.</ST_DestroyEither>
+  <ST_SettlementGone>el asentamiento ya no existe</ST_SettlementGone>
+  <ST_FactionPacified>{0} ya no es hostil</ST_FactionPacified>
+  <ST_TimeExpired>ha vencido el plazo de la amenaza</ST_TimeExpired>
+  <ST_ProblemFallback>El asentamiento amenazante</ST_ProblemFallback>
+  <ST_ProblemEnded>{0} ya no es una amenaza: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>has pagado {0} de plata</ST_PaidLate>
+  <ST_ProblemInspect>Amenaza: {0}. Días restantes: {1}</ST_ProblemInspect>
+  <ST_LatePayTooltip>Paga ahora el tributo a {0} (× {1} respecto a la exigencia inicial) para acabar con la amenaza. La plata se retira del mapa de tu colonia.</ST_LatePayTooltip>
+  <ST_SourceFound>La estructura {0} de {1} está aquí. Destrúyela para acabar con la amenaza.</ST_SourceFound>
+  <ST_SettlementDestroyed>se ha destruido el asentamiento</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>se ha destruido su estructura ({0})</ST_SourceDestroyed>
+  <ST_SourceActive>Destruye la estructura para acabar con la amenaza (quedan {0} días).</ST_SourceActive>
+  <ST_SourceInactive>Estructura inactiva.</ST_SourceInactive>
+  <ST_BatteryEffect>su artillería bombardea tu colonia de vez en cuando.</ST_BatteryEffect>
+  <ST_BeaconEffect>su emisor psíquico empeora el ánimo de tus colonos mientras siga en pie.</ST_BeaconEffect>
+  <ST_LairEffect>sus saqueadores atacan con más frecuencia.</ST_LairEffect>
+  <ST_CannibalEffect>su banda viene a por tu gente.</ST_CannibalEffect>
+  <ST_BatteryShort>batería</ST_BatteryShort>
+  <ST_BeaconShort>baliza psíquica</ST_BeaconShort>
+  <ST_LairShort>guarida de saqueadores</ST_LairShort>
+  <ST_CannibalShort>banda de caníbales</ST_CannibalShort>
+  <ST_ShellingTitle>Bombardeo desde {0}</ST_ShellingTitle>
+  <ST_ShellingBody>La artillería de {0} ({1}) está disparando contra tu colonia. Ponte a cubierto.</ST_ShellingBody>
+  <ST_RaidTitle>Incursión desde {0}</ST_RaidTitle>
+  <ST_CannibalsLeaving>Los caníbales de {0} han conseguido lo que buscaban y se retiran.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0}: cautiverio en {1}</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0} se ha llevado a {1} a {2}. Los caníbales devorarán a su víctima en {3} días.
+
+Llega a tiempo al asentamiento para traer a {1} de vuelta.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0}: víctima de los caníbales</ST_EatenTitle>
+  <ST_EatenBody>{0} ha devorado a {1} en {2}.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>su propio asentamiento</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>Localización de {0}</ST_FoundTitle>
+  <ST_FoundBody>{0} sigue con vida en {1}, en manos de {2}. Rescata a esa persona.</ST_FoundBody>
+  <ST_CrusadeTitle>Cruzada</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>Sus sumos sacerdotes proclaman que {0} es una herejía contra {1}.</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>Consideran herética tu colonia y quieren reducirla a cenizas.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0} declara una cruzada contra tu colonia. {1}
+
+El ejército parte de {2}. Facciones participantes: {3}. Llegará en unos {4} días y atacará con todas sus fuerzas para saquear tu base y matar a tu gente.
+
+Puedes seguir su avance en el mapa mundial.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>El ejército de la cruzada de {0} se ha dispersado.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>La cruzada ha llegado</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>El ejército que dirige {0} ha llegado a tu colonia. Participantes: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Cruzada contra {0}</ST_CrusadeInspect>
+  <ST_YourColony>tu colonia</ST_YourColony>
+  <ST_CrusadeArmies>Ejércitos: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>Llegada en {0} días</ST_CrusadeArrival>
+  <ST_NewSettlement>{0} ha fundado un nuevo asentamiento: {1}.</ST_NewSettlement>
+  <ST_Trophies>Botín entre los restos: {0}.</ST_Trophies>
+  <ST_CaptureReward>Captúralos.</ST_CaptureReward>
+  <ST_RescueReward>Rescátalos para mejorar las relaciones con {0} o hazlos prisioneros.</ST_RescueReward>
+  <ST_RewardTitle>Cautivos en {0}</ST_RewardTitle>
+  <ST_RewardBody>{0} retiene aquí a {1} cautivos heridos de {2}: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>No hay ningún asentamiento hostil.</ST_DebugNoSettlement>
+  <ST_DebugEnded>depuración</ST_DebugEnded>
+  <ST_DebugNoCrusade>No hay cruzada: hacen falta suficientes facciones hostiles en paz entre sí y una ruta. Activa y consulta el registro de depuración.</ST_DebugNoCrusade>
+</LanguageData>

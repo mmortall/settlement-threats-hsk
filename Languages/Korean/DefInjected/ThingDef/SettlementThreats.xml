@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ProblemBattery.label>공성 포대</ST_ProblemBattery.label>
+  <ST_ProblemBattery.description>이 정착지가 멀리 떨어진 식민지를 포격하는 데 쓰는 중포입니다. 파괴하면 포격이 멈춥니다.</ST_ProblemBattery.description>
+  <ST_ProblemBeacon.label>적대 정신파 송신기</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>먼 식민지를 괴롭히도록 조정된 정신파 발신기입니다. 파괴하면 효과가 사라집니다.</ST_ProblemBeacon.description>
+</LanguageData>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>정착지의 위협</ST_SettingsTitle>
+  <ST_EnableTribute>공물 요구와 위협 정착지</ST_EnableTribute>
+  <ST_MinDays>정착 후 {0}일째부터 (1년은 60일)</ST_MinDays>
+  <ST_MinWealth>최소 식민지 재산: {0}</ST_MinWealth>
+  <ST_Cooldown>요구 사이의 최소 간격: {0}일</ST_Cooldown>
+  <ST_MeanDemand>발생 조건 충족 후 다음 요구까지 평균 {0}일</ST_MeanDemand>
+  <ST_TileRange>후보 정착지까지 최대 {0}칸 (세계 지도)</ST_TileRange>
+  <ST_TravelRange>대상까지의 최대 대상단 이동 시간: {0}일</ST_TravelRange>
+  <ST_TributeRate>공물: 식민지 재산 × {0} (은 {1}~{2}개). 나중에 지불하면 × {3}</ST_TributeRate>
+  <ST_ProblemDuration>위협 지속 시간: {0}일</ST_ProblemDuration>
+  <ST_AttackIntervals>포격 간격: {0}일. 은신처의 습격 간격: {1}일</ST_AttackIntervals>
+  <ST_RaidFactors>은신처 습격 점수 × {0}. 식인종 습격 점수 × {1}</ST_RaidFactors>
+  <ST_CannibalMin>식인종 위협이 발생하는 최소 정착민 수: {0}명</ST_CannibalMin>
+  <ST_CaptiveDuration>식인종이 포로를 잡아먹기까지 {0}일</ST_CaptiveDuration>
+  <ST_EnableBadge>세계 지도에 위협 아이콘 표시</ST_EnableBadge>
+  <ST_EnableCrusades>성전</ST_EnableCrusades>
+  <ST_CrusadeSolo>성전: 지도 세력과 평화 관계인 세력이 합류합니다. 지도 세력은 단독 출정할 수 있습니다.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>성전에는 서로 평화 관계인 적대 세력이 최소 {0}개 필요합니다.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>성전: {0}일째부터, 최소 재산 {1}, 최소 간격 {2}일, 평균 대기 {3}일</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>성전 습격 점수 × {0}. 행군 시간: 대상단 이동 시간 × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>위협 정착지의 전리품 × {0}</ST_LootFactor>
+  <ST_EnableExpansion>세력이 새 정착지를 건설함</ST_EnableExpansion>
+  <ST_ExpansionRate>평균 {0}일마다 새 정착지 건설. 최대 초기 정착지 수 × {1}</ST_ExpansionRate>
+  <ST_EnableLog>결정 기록 (개발용)</ST_EnableLog>
+  <ST_WarningBattery>적이 식민지를 포격합니다</ST_WarningBattery>
+  <ST_WarningBeacon>적이 주민들을 괴롭히는 정신파 발신기를 설치합니다</ST_WarningBeacon>
+  <ST_WarningLair>적 약탈자들이 계속 습격합니다</ST_WarningLair>
+  <ST_WarningCannibals>적이 쳐들어와 주민들을 끌고 가 잡아먹습니다</ST_WarningCannibals>
+  <ST_DemandPerson>주민 한 명(정착민, 노예, 포로 중 한 명)</ST_DemandPerson>
+  <ST_DemandSilver>은 {0}개</ST_DemandSilver>
+  <ST_DemandTitle>공물 요구: {0}</ST_DemandTitle>
+  <ST_DemandBody>{1}에서 {0}의 전령이 식민지에 도착했습니다({2}일 거리). {3}의 요구는 {4}입니다.
+
+거절 시: {5}. 이 정착지는 {6}일이 지나거나 파괴될 때까지 위협으로 남습니다.
+
+전령은 반나절 동안 기다립니다. 전령을 해치면 거절로 간주됩니다.</ST_DemandBody>
+  <ST_MessengerDied>전령 사망</ST_MessengerDied>
+  <ST_NoAnswer>응답 없음</ST_NoAnswer>
+  <ST_AttackedMessenger>전령을 공격함</ST_AttackedMessenger>
+  <ST_Refused>요구 거절</ST_Refused>
+  <ST_Refuse>거절</ST_Refuse>
+  <ST_HandOver>{0} 넘기기</ST_HandOver>
+  <ST_HandOverPrisoner>{0} 넘기기 (포로)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>{0} 넘기기 (노예)</ST_HandOverSlave>
+  <ST_PaySilver>은 {0}개 지불</ST_PaySilver>
+  <ST_NeedMapSilver>지도에 은 {0}개가 필요합니다</ST_NeedMapSilver>
+  <ST_NeedColonySilver>식민지 지도에 은 {0}개가 필요합니다</ST_NeedColonySilver>
+  <ST_TributeTaken>{0} 세력이 공물을 가져갔습니다.</ST_TributeTaken>
+  <ST_VictimTaken>{0} 세력이 {1}을(를) 데려갔습니다.</ST_VictimTaken>
+  <ST_ProblemTitle>위협 정착지: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0} 세력이 답변을 받았습니다({1}). 이제 {2} 정착지가 위협이 됩니다. {3}
+
+위협은 {4}일간 지속됩니다. {5} 나중에 세계 지도의 정착지 버튼으로 공물을 지불할 수도 있습니다.</ST_ProblemBody>
+  <ST_DestroySettlement>정착지를 파괴하면 위협을 일찍 끝낼 수 있습니다.</ST_DestroySettlement>
+  <ST_DestroyEither>정착지나 시설({0})을 파괴하면 위협을 일찍 끝낼 수 있습니다.</ST_DestroyEither>
+  <ST_SettlementGone>정착지 소멸</ST_SettlementGone>
+  <ST_FactionPacified>{0} 세력이 더 이상 적대적이지 않음</ST_FactionPacified>
+  <ST_TimeExpired>위협 기간 만료</ST_TimeExpired>
+  <ST_ProblemFallback>위협 정착지</ST_ProblemFallback>
+  <ST_ProblemEnded>{0} 위협 해제: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>은 {0}개 지불</ST_PaidLate>
+  <ST_ProblemInspect>위협 정착지: {0}, {1}일 남음</ST_ProblemInspect>
+  <ST_LatePayTooltip>{0} 세력에 공물(최초 요구액 × {1})을 지금 지불하면 위협이 끝납니다. 은은 식민지 지도에서 차감됩니다.</ST_LatePayTooltip>
+  <ST_SourceFound>{1}의 시설({0})이 여기에 있습니다. 파괴하면 위협이 끝납니다.</ST_SourceFound>
+  <ST_SettlementDestroyed>정착지 파괴</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>시설 파괴 ({0})</ST_SourceDestroyed>
+  <ST_SourceActive>시설을 파괴하면 위협이 끝납니다. {0}일 남았습니다.</ST_SourceActive>
+  <ST_SourceInactive>작동하지 않습니다.</ST_SourceInactive>
+  <ST_BatteryEffect>이곳의 포대가 주기적으로 식민지를 포격합니다.</ST_BatteryEffect>
+  <ST_BeaconEffect>발신기를 파괴할 때까지 정신파가 정착민들의 기분을 떨어뜨립니다.</ST_BeaconEffect>
+  <ST_LairEffect>이곳의 약탈자들이 더 자주 습격합니다.</ST_LairEffect>
+  <ST_CannibalEffect>이곳의 전투 무리가 주민들을 노리고 다가옵니다.</ST_CannibalEffect>
+  <ST_BatteryShort>포대</ST_BatteryShort>
+  <ST_BeaconShort>정신파 송신기</ST_BeaconShort>
+  <ST_LairShort>약탈자 은신처</ST_LairShort>
+  <ST_CannibalShort>식인종 전투 무리</ST_CannibalShort>
+  <ST_ShellingTitle>{0}의 포격</ST_ShellingTitle>
+  <ST_ShellingBody>{0}({1})의 포대가 식민지를 포격하고 있습니다. 엄폐하십시오.</ST_ShellingBody>
+  <ST_RaidTitle>{0}의 습격</ST_RaidTitle>
+  <ST_CannibalsLeaving>{0}의 식인종들이 노리던 것을 손에 넣고 물러납니다.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0}, {1}(으)로 납치됨</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0} 세력이 {1}을(를) {2}(으)로 끌고 갔습니다. 식인종은 {3}일 뒤 포로를 잡아먹습니다.
+
+늦기 전에 정착지에 도착해 {1}을(를) 데려오십시오.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0}, 식인종에게 잡아먹힘</ST_EatenTitle>
+  <ST_EatenBody>{0} 세력이 {2}에서 {1}을(를) 잡아먹었습니다.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>자신들의 정착지</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>{0} 발견</ST_FoundTitle>
+  <ST_FoundBody>{0}은(는) 살아 있으며 {1}에서 {2} 세력에 붙잡혀 있습니다. 구출하십시오.</ST_FoundBody>
+  <ST_CrusadeTitle>성전</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>적의 대사제들은 {0} 사상이 {1}에 대한 이단이라고 선포했습니다.</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>적은 식민지를 이단으로 규정하고 불태우려 합니다.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0} 세력이 식민지에 대한 성전을 선포했습니다. {1}
+
+연합군이 {2}에서 출발합니다. 참여 세력: {3}. 약 {4}일 뒤 도착하여 총공격으로 기지를 약탈하고 주민들을 죽이려 합니다.
+
+세계 지도에서 이동 경로를 확인할 수 있습니다.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>{0} 세력의 성전군이 해산했습니다.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>성전군 도착</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>{0} 세력이 이끄는 성전군이 식민지에 도착했습니다. 참여 세력: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>성전 목표: {0}</ST_CrusadeInspect>
+  <ST_YourColony>내 식민지</ST_YourColony>
+  <ST_CrusadeArmies>참여 세력: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>{0}일 뒤 도착</ST_CrusadeArrival>
+  <ST_NewSettlement>{0} 세력이 새 정착지를 건설했습니다: {1}.</ST_NewSettlement>
+  <ST_Trophies>폐허에서 회수한 전리품: {0}.</ST_Trophies>
+  <ST_CaptureReward>포로로 잡으십시오.</ST_CaptureReward>
+  <ST_RescueReward>구출하면 {0} 세력과의 관계가 개선됩니다. 포로로 잡을 수도 있습니다.</ST_RescueReward>
+  <ST_RewardTitle>{0}의 포로</ST_RewardTitle>
+  <ST_RewardBody>{0} 세력이 이곳에 {2} 소속의 부상당한 포로 {1}명을 가두고 있습니다: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>적대 정착지가 없습니다.</ST_DebugNoSettlement>
+  <ST_DebugEnded>디버그 조작</ST_DebugEnded>
+  <ST_DebugNoCrusade>성전 개시 불가: 서로 평화 관계인 적대 세력과 이동 경로가 필요합니다. 디버그 기록을 켜고 확인하십시오.</ST_DebugNoCrusade>
+</LanguageData>

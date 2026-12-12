@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>敌对心灵信标</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>附近敌对定居点的心灵发射器让这里的每个人都倍感压抑。解除定居点威胁后，效果就会消失。</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>敌对心灵发射器已启动。</ST_HostileBeacon.letterText>
+</LanguageData>

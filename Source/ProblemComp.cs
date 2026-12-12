@@ -17,7 +17,7 @@ namespace SettlementThreats
 		public override string CompInspectStringExtra()
 		{
 			Problem p = Problem;
-			return p == null ? null : $"Problem settlement: {Problems.Short(p.kind)}, {p.DaysLeft} days left";
+			return p == null ? null : "ST_ProblemInspect".Translate(Problems.Short(p.kind), p.DaysLeft);
 		}
 
 		public override IEnumerable<Gizmo> GetGizmos()
@@ -28,12 +28,12 @@ namespace SettlementThreats
 			Map map = p.map ?? Candidates.MainHome();
 			var cmd = new Command_Action
 			{
-				defaultLabel = $"Pay {fee} silver",
-				defaultDesc = $"Pay {p.faction.Name} the tribute now ({SettlementThreatsMod.Settings.latePayFactor:F1}x the first demand) to end the problem. The silver is taken from your colony map.",
+				defaultLabel = "ST_PaySilver".Translate(fee),
+				defaultDesc = "ST_LatePayTooltip".Translate(p.faction.Name, SettlementThreatsMod.Settings.latePayFactor.ToString("F1")),
 				icon = ThingDefOf.Silver.uiIcon,
 				action = () => ThreatsComponent.Get.PayLater(p),
 			};
-			if (map == null || Candidates.SilverOn(map) < fee) { cmd.Disable($"need {fee} silver on the colony map"); }
+			if (map == null || Candidates.SilverOn(map) < fee) { cmd.Disable("ST_NeedColonySilver".Translate(fee)); }
 			yield return cmd;
 		}
 
@@ -45,13 +45,13 @@ namespace SettlementThreats
 			if (p == null) { return; }
 			if (parent is Settlement ps && ps.Map != null) { Rewards.SpawnCaptives(ps, ps.Map); }
 			Building b = Problems.SpawnBuilding(p);
-			if (b != null) { Messages.Message($"The {b.LabelNoCount} of {parent.LabelCap} is here. Destroy it to end the problem.", b, MessageTypeDefOf.NeutralEvent, historical: false); }
+			if (b != null) { Messages.Message("ST_SourceFound".Translate(b.LabelNoCount, parent.LabelCap), b, MessageTypeDefOf.NeutralEvent, historical: false); }
 		}
 
 		public override void PostDestroy()
 		{
 			Problem p = Problem;
-			if (p != null) { ThreatsComponent.Get.EndProblem(p, "the settlement was destroyed"); }
+			if (p != null) { ThreatsComponent.Get.EndProblem(p, "ST_SettlementDestroyed".Translate()); }
 		}
 	}
 

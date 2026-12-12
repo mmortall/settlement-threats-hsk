@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>Settlement Threats</ST_SettingsTitle>
+  <ST_EnableTribute>Tribute demands and problem settlements</ST_EnableTribute>
+  <ST_MinDays>Not before day {0} since settling (a year is 60 days)</ST_MinDays>
+  <ST_MinWealth>Not below colony wealth {0}</ST_MinWealth>
+  <ST_Cooldown>Days between demands, at least: {0}</ST_Cooldown>
+  <ST_MeanDemand>Mean days until a demand once allowed: {0}</ST_MeanDemand>
+  <ST_TileRange>Candidate settlements within {0} world tiles</ST_TileRange>
+  <ST_TravelRange>and at most {0} days of caravan travel</ST_TravelRange>
+  <ST_TributeRate>Tribute = colony wealth x {0} ({1}-{2} silver); paying later costs x {3}</ST_TributeRate>
+  <ST_ProblemDuration>Problem lasts {0} days</ST_ProblemDuration>
+  <ST_AttackIntervals>Battery fires every {0} days; lair raids every {1} days</ST_AttackIntervals>
+  <ST_RaidFactors>Lair raid points x {0}; cannibal raid points x {1}</ST_RaidFactors>
+  <ST_CannibalMin>Cannibal threat only with at least {0} colonists</ST_CannibalMin>
+  <ST_CaptiveDuration>Cannibals eat a captive after {0} days</ST_CaptiveDuration>
+  <ST_EnableBadge>Problem badge on the world map</ST_EnableBadge>
+  <ST_EnableCrusades>Crusades</ST_EnableCrusades>
+  <ST_CrusadeSolo>Crusade: allies join when at peace with the leader; the leader may march alone</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>Crusade needs at least {0} hostile factions at peace with each other</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Crusade: not before day {0}, wealth {1}, {2} days apart, mean {3} days</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Crusade raid points x {0}; march time x {1} of a caravan's</ST_CrusadeFactors>
+  <ST_LootFactor>Loot on a problem settlement x {0}</ST_LootFactor>
+  <ST_EnableExpansion>Factions found new settlements</ST_EnableExpansion>
+  <ST_ExpansionRate>A new settlement every {0} days on average, up to starting count x {1}</ST_ExpansionRate>
+  <ST_EnableLog>Log decisions (dev)</ST_EnableLog>
+  <ST_WarningBattery>their guns will shell your colony</ST_WarningBattery>
+  <ST_WarningBeacon>they will raise a psychic emitter that torments your people</ST_WarningBeacon>
+  <ST_WarningLair>their raiders will come again and again</ST_WarningLair>
+  <ST_WarningCannibals>they will come, carry off your people and eat them all</ST_WarningCannibals>
+  <ST_DemandPerson>one of your people: a colonist, a slave or a prisoner</ST_DemandPerson>
+  <ST_DemandSilver>{0} silver</ST_DemandSilver>
+  <ST_DemandTitle>Demand: {0}</ST_DemandTitle>
+  <ST_DemandBody>A messenger of {0} from {1} ({2} days away) has come to your colony. {3} demands {4}.
+
+If you refuse, {5}. The settlement stays a threat for {6} days, or until you destroy it.
+
+The messenger will wait for half a day. Harming the messenger counts as a refusal.</ST_DemandBody>
+  <ST_MessengerDied>the messenger died</ST_MessengerDied>
+  <ST_NoAnswer>no answer</ST_NoAnswer>
+  <ST_AttackedMessenger>you attacked the messenger</ST_AttackedMessenger>
+  <ST_Refused>refused</ST_Refused>
+  <ST_Refuse>Refuse</ST_Refuse>
+  <ST_HandOver>Hand over {0}</ST_HandOver>
+  <ST_HandOverPrisoner>Hand over {0} (prisoner)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>Hand over {0} (slave)</ST_HandOverSlave>
+  <ST_PaySilver>Pay {0} silver</ST_PaySilver>
+  <ST_NeedMapSilver>need {0} silver on the map</ST_NeedMapSilver>
+  <ST_NeedColonySilver>need {0} silver on the colony map</ST_NeedColonySilver>
+  <ST_TributeTaken>{0} took the tribute.</ST_TributeTaken>
+  <ST_VictimTaken>{0} took {1}.</ST_VictimTaken>
+  <ST_ProblemTitle>Problem settlement: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0} took the answer ({1}). {2} is now a problem settlement: {3}
+
+The threat lasts {4} days. {5} You can also pay later from the settlement's button on the world map.</ST_ProblemBody>
+  <ST_DestroySettlement>Destroy the settlement to end the threat sooner.</ST_DestroySettlement>
+  <ST_DestroyEither>Destroy the settlement or its {0} to end the threat sooner.</ST_DestroyEither>
+  <ST_SettlementGone>the settlement is gone</ST_SettlementGone>
+  <ST_FactionPacified>{0} is no longer hostile</ST_FactionPacified>
+  <ST_TimeExpired>its time ran out</ST_TimeExpired>
+  <ST_ProblemFallback>The problem settlement</ST_ProblemFallback>
+  <ST_ProblemEnded>{0} is no longer a problem: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>you paid {0} silver</ST_PaidLate>
+  <ST_ProblemInspect>Problem settlement: {0}, {1} days left</ST_ProblemInspect>
+  <ST_LatePayTooltip>Pay {0} the tribute now ({1}x the first demand) to end the problem. The silver is taken from your colony map.</ST_LatePayTooltip>
+  <ST_SourceFound>The {0} of {1} is here. Destroy it to end the problem.</ST_SourceFound>
+  <ST_SettlementDestroyed>the settlement was destroyed</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>its {0} was destroyed</ST_SourceDestroyed>
+  <ST_SourceActive>Destroy it to end the problem ({0} days left).</ST_SourceActive>
+  <ST_SourceInactive>Inactive.</ST_SourceInactive>
+  <ST_BatteryEffect>its guns shell your colony from time to time.</ST_BatteryEffect>
+  <ST_BeaconEffect>its psychic emitter weighs on the mood of your colonists while it stands.</ST_BeaconEffect>
+  <ST_LairEffect>its raiders come more often.</ST_LairEffect>
+  <ST_CannibalEffect>its warband is coming for your people.</ST_CannibalEffect>
+  <ST_BatteryShort>battery</ST_BatteryShort>
+  <ST_BeaconShort>psychic beacon</ST_BeaconShort>
+  <ST_LairShort>raider lair</ST_LairShort>
+  <ST_CannibalShort>cannibal warband</ST_CannibalShort>
+  <ST_ShellingTitle>Shelling from {0}</ST_ShellingTitle>
+  <ST_ShellingBody>The guns of {0} ({1}) are firing at your colony. Take cover.</ST_ShellingBody>
+  <ST_RaidTitle>Raid from {0}</ST_RaidTitle>
+  <ST_CannibalsLeaving>The cannibals of {0} have taken what they came for and are leaving.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0} taken to {1}</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0} took {1} to {2}. They will eat the captive in {3} days.
+
+Reach the settlement in time to bring {1} home.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0} was eaten</ST_EatenTitle>
+  <ST_EatenBody>{0} ate {1} at {2}.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>their settlement</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>{0} found</ST_FoundTitle>
+  <ST_FoundBody>{1} is where {2} is holding {0}. The captive is alive. Get them out.</ST_FoundBody>
+  <ST_CrusadeTitle>Crusade</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>Their high priests call {0} a heresy against {1}.</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>They call your colony a heresy that must be burned out.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0} declares a crusade against your colony. {1}
+
+The army marches from {2}: {3}. It will reach your colony in about {4} days and attack with everything it has, to loot your base and kill your people.
+
+You can follow it on the world map.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>The crusade of {0} has broken up.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>The crusade has arrived</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>The crusade of {0} has reached your colony: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Crusade against {0}</ST_CrusadeInspect>
+  <ST_YourColony>your colony</ST_YourColony>
+  <ST_CrusadeArmies>Armies: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>Arrives in {0} days</ST_CrusadeArrival>
+  <ST_NewSettlement>{0} founded a new settlement: {1}.</ST_NewSettlement>
+  <ST_Trophies>Trophy from the wreck: {0}.</ST_Trophies>
+  <ST_CaptureReward>Capture them.</ST_CaptureReward>
+  <ST_RescueReward>Rescue them for goodwill with {0}, or capture them.</ST_RescueReward>
+  <ST_RewardTitle>Captives in {0}</ST_RewardTitle>
+  <ST_RewardBody>{0} is holding {1} wounded captives of {2} here: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>No hostile settlement.</ST_DebugNoSettlement>
+  <ST_DebugEnded>debug</ST_DebugEnded>
+  <ST_DebugNoCrusade>No crusade: need enough hostile factions at peace with each other and a world path (see the log with debug log on).</ST_DebugNoCrusade>
+</LanguageData>

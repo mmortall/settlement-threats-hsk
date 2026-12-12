@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>Загрози від поселень</ST_SettingsTitle>
+  <ST_EnableTribute>Вимоги данини й небезпечні поселення</ST_EnableTribute>
+  <ST_MinDays>Не раніше дня {0} від заснування колонії (у році 60 днів)</ST_MinDays>
+  <ST_MinWealth>Мінімальне багатство колонії: {0}</ST_MinWealth>
+  <ST_Cooldown>Мінімальний інтервал між вимогами (дн.): {0}</ST_Cooldown>
+  <ST_MeanDemand>Середнє очікування вимоги після виконання умов (дн.): {0}</ST_MeanDemand>
+  <ST_TileRange>Радіус пошуку поселень на мапі світу (клітинки): {0}</ST_TileRange>
+  <ST_TravelRange>і не далі ніж за {0} дн. шляху караваном</ST_TravelRange>
+  <ST_TributeRate>Данина: багатство колонії × {0} ({1}–{2} од. срібла). Пізня сплата: × {3}</ST_TributeRate>
+  <ST_ProblemDuration>Тривалість загрози (дн.): {0}</ST_ProblemDuration>
+  <ST_AttackIntervals>Інтервал обстрілів (дн.): {0}. Інтервал вилазок із лігва (дн.): {1}</ST_AttackIntervals>
+  <ST_RaidFactors>Очки нападу з лігва × {0}. Очки нападу людожерів × {1}</ST_RaidFactors>
+  <ST_CannibalMin>Мінімум колоністів для загрози від людожерів: {0}</ST_CannibalMin>
+  <ST_CaptiveDuration>До загибелі бранця в людожерів (дн.): {0}</ST_CaptiveDuration>
+  <ST_EnableBadge>Позначка загрози на мапі світу</ST_EnableBadge>
+  <ST_EnableCrusades>Хрестові походи</ST_EnableCrusades>
+  <ST_CrusadeSolo>Хрестовий похід: ватажок може вирушити сам, до нього приєднуються фракції, з якими в нього мир.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>Для походу потрібно щонайменше {0} ворожих фракцій, що не воюють між собою.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Похід: із дня {0}, багатство від {1}. Мінімальний інтервал (дн.): {2}, середнє очікування (дн.): {3}</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Очки нападу в поході × {0}. Час маршу: шлях каравану × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>Здобич у небезпечному поселенні × {0}</ST_LootFactor>
+  <ST_EnableExpansion>Фракції засновують нові поселення</ST_EnableExpansion>
+  <ST_ExpansionRate>Нове поселення в середньому кожні {0} дн. Межа: початкова кількість × {1}</ST_ExpansionRate>
+  <ST_EnableLog>Записувати рішення в журнал (для розробників)</ST_EnableLog>
+  <ST_WarningBattery>вони обстріляють вашу колонію</ST_WarningBattery>
+  <ST_WarningBeacon>вони запустять пси-випромінювач проти ваших людей</ST_WarningBeacon>
+  <ST_WarningLair>їхні нападники повертатимуться знову й знову</ST_WarningLair>
+  <ST_WarningCannibals>вони нападуть, викрадуть ваших людей і з’їдять їх</ST_WarningCannibals>
+  <ST_DemandPerson>одну людину: колоніста, раба або полоненого</ST_DemandPerson>
+  <ST_DemandSilver>{0} од. срібла</ST_DemandSilver>
+  <ST_DemandTitle>Вимога данини: {0}</ST_DemandTitle>
+  <ST_DemandBody>До колонії прибув посланець фракції «{0}» з поселення «{1}» ({2} дн. шляху). {3} вимагає данину: {4}.
+
+Якщо ви відмовитеся, {5}. Поселення загрожуватиме вам протягом {6} дн. або доки ви його не знищите.
+
+Посланець чекатиме пів дня. Напад на нього вважатиметься відмовою.</ST_DemandBody>
+  <ST_MessengerDied>посланець загинув</ST_MessengerDied>
+  <ST_NoAnswer>відповіді не було</ST_NoAnswer>
+  <ST_AttackedMessenger>ви напали на посланця</ST_AttackedMessenger>
+  <ST_Refused>ви відмовилися</ST_Refused>
+  <ST_Refuse>Відмовити</ST_Refuse>
+  <ST_HandOver>Видати: {0}</ST_HandOver>
+  <ST_HandOverPrisoner>Видати: {0} (полонений)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>Видати: {0} (раб)</ST_HandOverSlave>
+  <ST_PaySilver>Сплатити {0} од. срібла</ST_PaySilver>
+  <ST_NeedMapSilver>на мапі потрібно {0} од. срібла</ST_NeedMapSilver>
+  <ST_NeedColonySilver>на мапі колонії потрібно {0} од. срібла</ST_NeedColonySilver>
+  <ST_TributeTaken>Фракція «{0}» забрала данину.</ST_TributeTaken>
+  <ST_VictimTaken>Фракція «{0}» забрала бранця ({1}).</ST_VictimTaken>
+  <ST_ProblemTitle>Небезпечне поселення: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>Фракція «{0}» отримала відповідь ({1}). Тепер поселення «{2}» становить загрозу: {3}
+
+Загроза триватиме {4} дн. {5} Ви також можете сплатити данину пізніше через кнопку поселення на мапі світу.</ST_ProblemBody>
+  <ST_DestroySettlement>Знищіть поселення, щоб усунути загрозу достроково.</ST_DestroySettlement>
+  <ST_DestroyEither>Щоб усунути загрозу достроково, знищіть поселення або його споруду: {0}.</ST_DestroyEither>
+  <ST_SettlementGone>поселення більше немає</ST_SettlementGone>
+  <ST_FactionPacified>фракція «{0}» більше не ворожа</ST_FactionPacified>
+  <ST_TimeExpired>термін загрози минув</ST_TimeExpired>
+  <ST_ProblemFallback>Небезпечне поселення</ST_ProblemFallback>
+  <ST_ProblemEnded>Загрозу усунуто — {0}. Причина: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>ви сплатили {0} од. срібла</ST_PaidLate>
+  <ST_ProblemInspect>Загроза: {0}. Залишилося (дн.): {1}</ST_ProblemInspect>
+  <ST_LatePayTooltip>Сплатіть данину фракції «{0}» (× {1} від першої вимоги), щоб усунути загрозу. Срібло буде взято з мапи колонії.</ST_LatePayTooltip>
+  <ST_SourceFound>Тут розташована споруда поселення «{1}»: {0}. Знищіть її, щоб усунути загрозу.</ST_SourceFound>
+  <ST_SettlementDestroyed>поселення знищено</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>споруду знищено ({0})</ST_SourceDestroyed>
+  <ST_SourceActive>Знищіть споруду, щоб усунути загрозу. Залишилося (дн.): {0}.</ST_SourceActive>
+  <ST_SourceInactive>Неактивно.</ST_SourceInactive>
+  <ST_BatteryEffect>його гармати час від часу обстрілюють вашу колонію.</ST_BatteryEffect>
+  <ST_BeaconEffect>пси-випромінювач погіршує настрій колоністів, доки його не знищать.</ST_BeaconEffect>
+  <ST_LairEffect>його нападники навідуються частіше.</ST_LairEffect>
+  <ST_CannibalEffect>його загін іде по ваших людей.</ST_CannibalEffect>
+  <ST_BatteryShort>батарея</ST_BatteryShort>
+  <ST_BeaconShort>пси-маяк</ST_BeaconShort>
+  <ST_LairShort>лігво нападників</ST_LairShort>
+  <ST_CannibalShort>загін людожерів</ST_CannibalShort>
+  <ST_ShellingTitle>Обстріл із поселення «{0}»</ST_ShellingTitle>
+  <ST_ShellingBody>Гармати поселення «{0}» (фракція «{1}») обстрілюють вашу колонію. Сховайтеся в укритті.</ST_ShellingBody>
+  <ST_RaidTitle>Напад із поселення «{0}»</ST_RaidTitle>
+  <ST_CannibalsLeaving>Людожери з фракції «{0}» забрали те, по що прийшли, і йдуть.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0} — полон у поселенні «{1}»</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>Фракція «{0}» забрала бранця ({1}) до поселення «{2}». До того, як людожери з’їдять бранця, залишилося {3} дн.
+
+Дістаньтеся поселення вчасно, щоб повернути {1} додому.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0} — жертва людожерів</ST_EatenTitle>
+  <ST_EatenBody>Людожери фракції «{0}» з’їли {1}. Місце: {2}.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>їхнє поселення</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>Бранця знайдено: {0}</ST_FoundTitle>
+  <ST_FoundBody>Бранець на ім’я {0} ще живий. Фракція «{2}» утримує його в поселенні «{1}». Визволіть бранця.</ST_FoundBody>
+  <ST_CrusadeTitle>Хрестовий похід</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>Їхні верховні жерці оголосили, що вчення «{0}» — єресь проти віри «{1}».</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>Вони оголосили вашу колонію єретичною й хочуть її спалити.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>Фракція «{0}» оголошує хрестовий похід проти вашої колонії. {1}
+
+Військо вирушає з поселення «{2}». Учасники: {3}. Приблизно через {4} дн. воно нападе всіма силами, щоб пограбувати базу й перебити ваших людей.
+
+За військом можна стежити на мапі світу.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>Військо, яке вела фракція «{0}», розпалося.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>Військо хрестоносців прибуло</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>Військо на чолі з фракцією «{0}» дісталося вашої колонії. Учасники: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Хрестовий похід проти цілі «{0}»</ST_CrusadeInspect>
+  <ST_YourColony>ваша колонія</ST_YourColony>
+  <ST_CrusadeArmies>Війська фракцій: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>До прибуття (дн.): {0}</ST_CrusadeArrival>
+  <ST_NewSettlement>Фракція «{0}» заснувала нове поселення: {1}.</ST_NewSettlement>
+  <ST_Trophies>Здобич із руїн: {0}.</ST_Trophies>
+  <ST_CaptureReward>Візьміть їх у полон.</ST_CaptureReward>
+  <ST_RescueReward>Визволіть їх, щоб покращити відносини з фракцією «{0}», або візьміть їх у полон.</ST_RescueReward>
+  <ST_RewardTitle>Полонені в поселенні «{0}»</ST_RewardTitle>
+  <ST_RewardBody>Фракція «{0}» тримає тут поранених полонених фракції «{2}». Кількість: {1}. Імена: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>Немає ворожого поселення.</ST_DebugNoSettlement>
+  <ST_DebugEnded>зневадження</ST_DebugEnded>
+  <ST_DebugNoCrusade>Похід неможливий: потрібен маршрут і достатньо ворожих фракцій, що не воюють між собою. Подробиці в журналі зневадження.</ST_DebugNoCrusade>
+</LanguageData>

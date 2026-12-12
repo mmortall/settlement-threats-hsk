@@ -10,18 +10,18 @@ namespace SettlementThreats
 	{
 		public static string Describe(ProblemKind kind) => kind switch
 		{
-			ProblemKind.Battery => "its guns shell your colony from time to time.",
-			ProblemKind.Beacon => "its psychic emitter weighs on the mood of your colonists while it stands.",
-			ProblemKind.Lair => "its raiders come more often.",
-			_ => "its warband is coming for your people.",
+			ProblemKind.Battery => "ST_BatteryEffect".Translate(),
+			ProblemKind.Beacon => "ST_BeaconEffect".Translate(),
+			ProblemKind.Lair => "ST_LairEffect".Translate(),
+			_ => "ST_CannibalEffect".Translate(),
 		};
 
 		public static string Short(ProblemKind kind) => kind switch
 		{
-			ProblemKind.Battery => "battery",
-			ProblemKind.Beacon => "psychic beacon",
-			ProblemKind.Lair => "raider lair",
-			_ => "cannibal warband",
+			ProblemKind.Battery => "ST_BatteryShort".Translate(),
+			ProblemKind.Beacon => "ST_BeaconShort".Translate(),
+			ProblemKind.Lair => "ST_LairShort".Translate(),
+			_ => "ST_CannibalShort".Translate(),
 		};
 
 		public static ThingDef BuildingDef(ProblemKind kind) => kind switch
@@ -117,7 +117,7 @@ namespace SettlementThreats
 			}
 			b.randomFireRadius = 1;
 			b.warmupTicks = 600;
-			Find.LetterStack.ReceiveLetter($"Shelling from {p.settlement.LabelCap}", $"The guns of {p.settlement.LabelCap} ({p.faction.Name}) are firing at your colony. Take cover.", LetterDefOf.ThreatBig, new TargetInfo(target.Position, map), p.faction);
+			Find.LetterStack.ReceiveLetter("ST_ShellingTitle".Translate(p.settlement.LabelCap), "ST_ShellingBody".Translate(p.settlement.LabelCap, p.faction.Name), LetterDefOf.ThreatBig, new TargetInfo(target.Position, map), p.faction);
 			return true;
 		}
 
@@ -132,7 +132,7 @@ namespace SettlementThreats
 				parms.raidStrategy = strategy;
 				parms.raidNeverFleeIndividual = true;
 			}
-			parms.customLetterLabel = $"Raid from {p.settlement.LabelCap}";
+			parms.customLetterLabel = "ST_RaidTitle".Translate(p.settlement.LabelCap);
 			bool ok = IncidentDefOf.RaidEnemy.Worker.TryExecute(parms);
 			ThreatsComponent.Log($"raid from {p.settlement.LabelCap}, points {parms.points:F0}, ok {ok}");
 			return ok;

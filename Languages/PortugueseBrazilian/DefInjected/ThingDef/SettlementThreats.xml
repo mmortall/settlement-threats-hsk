@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ProblemBattery.label>bateria de cerco</ST_ProblemBattery.label>
+  <ST_ProblemBattery.description>A arma pesada que o assentamento usa para bombardear uma colônia distante. Destrua-a para deter o bombardeio.</ST_ProblemBattery.description>
+  <ST_ProblemBeacon.label>farol psíquico hostil</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>Um emissor psíquico ajustado para atormentar uma colônia distante. Destrua-o para cessar o efeito.</ST_ProblemBeacon.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_ProblemBattery.label>攻城炮台</ST_ProblemBattery.label>
+  <ST_ProblemBattery.description>该定居点用于炮击远方殖民地的重炮。摧毁它即可阻止炮击。</ST_ProblemBattery.description>
+  <ST_ProblemBeacon.label>敌对心灵信标</ST_ProblemBeacon.label>
+  <ST_ProblemBeacon.description>专门用于折磨远方殖民地居民的心灵发射器。摧毁它即可解除效果。</ST_ProblemBeacon.description>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_HostileBeacon.label>baliza psíquica hostil</ST_HostileBeacon.label>
+  <ST_HostileBeacon.description>Un emisor psíquico de un asentamiento hostil cercano afecta a todos aquí. El efecto cesa cuando el asentamiento deja de ser una amenaza.</ST_HostileBeacon.description>
+  <ST_HostileBeacon.letterText>Se ha activado un emisor psíquico hostil.</ST_HostileBeacon.letterText>
+</LanguageData>

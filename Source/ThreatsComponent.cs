@@ -41,8 +41,8 @@ namespace SettlementThreats
 
 			if (pending != null)
 			{
-				if (pending.messenger == null || pending.messenger.Dead || pending.messenger.Destroyed) { Refuse("the messenger died"); }
-				else if (now > pending.deadlineTick) { Refuse("no answer"); }
+				if (pending.messenger == null || pending.messenger.Dead || pending.messenger.Destroyed) { Refuse("ST_MessengerDied".Translate()); }
+				else if (now > pending.deadlineTick) { Refuse("ST_NoAnswer".Translate()); }
 			}
 			envoys.RemoveWhere(p => p == null || p.Destroyed || p.Dead || !p.Spawned);
 
@@ -107,14 +107,16 @@ namespace SettlementThreats
 
 			string threat = kind switch
 			{
-				ProblemKind.Battery => "their guns will shell your colony",
-				ProblemKind.Beacon => "they will raise a psychic emitter that torments your people",
-				ProblemKind.Lair => "their raiders will come again and again",
-				_ => "they will come, carry off your people and eat them all",
+				ProblemKind.Battery => "ST_WarningBattery".Translate(),
+				ProblemKind.Beacon => "ST_WarningBeacon".Translate(),
+				ProblemKind.Lair => "ST_WarningLair".Translate(),
+				_ => "ST_WarningCannibals".Translate(),
 			};
-			string demand = kind == ProblemKind.Cannibals ? "one of your people: a colonist, a slave or a prisoner" : $"{pending.fee} silver";
-			string text = $"A messenger of {s.Faction.Name} from {s.LabelCap} ({DaysTo(s, home):F1} days away) has come to your colony. {messenger.LabelShort} demands {demand}.\n\nIf you refuse, {threat}. The settlement stays a threat for {SettlementThreatsMod.Settings.problemDays:F0} days, or until you destroy it.\n\nThe messenger will wait for half a day. Harming the messenger counts as a refusal.";
-			var letter = (ChoiceLetter_Tribute)LetterMaker.MakeLetter($"Demand: {s.Faction.Name}", text, DefOfs.ST_TributeDemand, new LookTargets(messenger), s.Faction);
+			string demand = kind == ProblemKind.Cannibals ? "ST_DemandPerson".Translate() : "ST_DemandSilver".Translate(pending.fee);
+			string text = "ST_DemandBody".Translate(
+				s.Faction.Name, s.LabelCap, DaysTo(s, home).ToString("F1"), messenger.LabelShort, demand, threat,
+				SettlementThreatsMod.Settings.problemDays.ToString("F0"));
+			var letter = (ChoiceLetter_Tribute)LetterMaker.MakeLetter("ST_DemandTitle".Translate(s.Faction.Name), text, DefOfs.ST_TributeDemand, new LookTargets(messenger), s.Faction);
 			letter.StartTimeout(stay);
 			Find.LetterStack.ReceiveLetter(letter);
 			Log($"demand from {s.LabelCap} ({s.Faction.Name}), kind {kind}, fee {pending.fee}");
@@ -127,7 +129,7 @@ namespace SettlementThreats
 		{
 			if (pending == null) { return; }
 			Candidates.TakeSilver(pending.map, pending.fee);
-			Messages.Message($"{pending.faction.Name} took the tribute.", MessageTypeDefOf.NeutralEvent);
+			Messages.Message("ST_TributeTaken".Translate(pending.faction.Name), MessageTypeDefOf.NeutralEvent);
 			Messenger.SendAway(pending.messenger);
 			pending = null;
 		}
@@ -141,7 +143,7 @@ namespace SettlementThreats
 				if (victim.IsPrisonerOfColony) { victim.guest.SetGuestStatus(null); }
 				pending.faction.kidnapped.Kidnap(victim, messenger);
 			}
-			Messages.Message($"{pending.faction.Name} took {victim.LabelShort}.", MessageTypeDefOf.NegativeEvent);
+			Messages.Message("ST_VictimTaken".Translate(pending.faction.Name, victim.LabelShort), MessageTypeDefOf.NegativeEvent);
 			Messenger.SendAway(messenger);
 			pending = null;
 		}
@@ -149,7 +151,7 @@ namespace SettlementThreats
 		public void EnvoyAttacked(Pawn envoy)
 		{
 			envoys.Remove(envoy);
-			if (pending != null && pending.messenger == envoy) { Refuse("you attacked the messenger"); }
+			if (pending != null && pending.messenger == envoy) { Refuse("ST_AttackedMessenger".Translate()); }
 		}
 
 		public void Refuse(string why)
@@ -171,7 +173,13 @@ namespace SettlementThreats
 			p.nextActionTick = now + FirstDelay(kind);
 			problems.Add(p);
 			Problems.OnStart(p);
-			Find.LetterStack.ReceiveLetter($"Problem settlement: {s.LabelCap}", $"{s.Faction.Name} took the answer ({why}). {s.LabelCap} is now a problem settlement: {Problems.Describe(kind)}\n\nIt lasts {st.problemDays:F0} days. {(Problems.BuildingDef(kind) != null ? $"Destroy the settlement or its {Problems.BuildingDef(kind).label} to end it sooner" : "Destroy the settlement to end it sooner")}, or pay later from its world map button.", LetterDefOf.ThreatBig, new LookTargets(s));
+			string resolution = Problems.BuildingDef(kind) is ThingDef building
+				? "ST_DestroyEither".Translate(building.label)
+				: "ST_DestroySettlement".Translate();
+			var body = "ST_ProblemBody".Translate(s.Faction.Name, why, s.LabelCap, Problems.Describe(kind),
+				st.problemDays.ToString("F0"), resolution);
+			Find.LetterStack.ReceiveLetter("ST_ProblemTitle".Translate(s.LabelCap), body,
+				LetterDefOf.ThreatBig, new LookTargets(s));
 			return p;
 		}
 
@@ -190,9 +198,9 @@ namespace SettlementThreats
 
 		private void TickProblem(Problem p, int now)
 		{
-			if (p.settlement == null || p.settlement.Destroyed) { EndProblem(p, "the settlement is gone"); return; }
-			if (!Candidates.UsableFaction(p.faction)) { EndProblem(p, $"{p.faction?.Name} is no longer hostile"); return; }
-			if (now >= p.endTick) { EndProblem(p, "its time ran out"); return; }
+			if (p.settlement == null || p.settlement.Destroyed) { EndProblem(p, "ST_SettlementGone".Translate()); return; }
+			if (!Candidates.UsableFaction(p.faction)) { EndProblem(p, "ST_FactionPacified".Translate(p.faction?.Name)); return; }
+			if (now >= p.endTick) { EndProblem(p, "ST_TimeExpired".Translate()); return; }
 			if (p.map == null || !Find.Maps.Contains(p.map)) { p.map = Candidates.MainHome(); if (p.map == null) { return; } }
 			if (now >= p.nextActionTick) { Problems.Act(p, now); }
 		}
@@ -204,7 +212,12 @@ namespace SettlementThreats
 			float days = SettlementThreatsMod.Settings.captiveDays;
 			captives.Add(new Captive { pawn = pawn, faction = f, settlement = s, eatTick = Find.TickManager.TicksGame + Mathf.RoundToInt(days * GenDate.TicksPerDay) });
 			Log($"captive {pawn.LabelShort} held at {s?.LabelCap}");
-			if (s != null) { Find.LetterStack.ReceiveLetter($"{pawn.LabelShort} taken to {s.LabelCap}", $"{f.Name} took {pawn.LabelShort} to {s.LabelCap}. They will eat {pawn.ProObj()} in {days:F0} days.\n\nReach the settlement before that and {pawn.LabelShort} will be there, free to bring home.", LetterDefOf.ThreatBig, new LookTargets(s), f); }
+			if (s != null)
+			{
+				Find.LetterStack.ReceiveLetter("ST_CaptiveTakenTitle".Translate(pawn.LabelShort, s.LabelCap),
+					"ST_CaptiveTakenBody".Translate(f.Name, pawn.LabelShort, s.LabelCap, days.ToString("F0")),
+					LetterDefOf.ThreatBig, new LookTargets(s), f);
+			}
 		}
 
 		private void TickCaptives(int now)
@@ -220,7 +233,7 @@ namespace SettlementThreats
 		{
 			if (!problems.Remove(p)) { return; }
 			Problems.OnEnd(p);
-			Messages.Message($"{p.settlement?.LabelCap ?? "The problem settlement"} is no longer a problem: {why}.", MessageTypeDefOf.PositiveEvent);
+			Messages.Message("ST_ProblemEnded".Translate(p.settlement == null ? "ST_ProblemFallback".Translate() : p.settlement.LabelCap, why), MessageTypeDefOf.PositiveEvent);
 		}
 
 		public void PayLater(Problem p)
@@ -229,7 +242,7 @@ namespace SettlementThreats
 			int fee = Mathf.RoundToInt(p.fee * SettlementThreatsMod.Settings.latePayFactor);
 			if (map == null || Candidates.SilverOn(map) < fee) { return; }
 			Candidates.TakeSilver(map, fee);
-			EndProblem(p, $"you paid {fee} silver");
+			EndProblem(p, "ST_PaidLate".Translate(fee));
 		}
 
 		public static void Log(string msg)

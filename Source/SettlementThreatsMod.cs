@@ -20,7 +20,7 @@ namespace SettlementThreats
 			new Harmony("rimmodding.settlementthreats").PatchAll(typeof(SettlementThreatsMod).Assembly);
 		}
 
-		public override string SettingsCategory() => "Settlement Threats";
+		public override string SettingsCategory() => "ST_SettingsTitle".Translate();
 
 		public override void DoSettingsWindowContents(Rect inRect)
 		{
@@ -28,55 +28,55 @@ namespace SettlementThreats
 			var l = new Listing_Standard();
 			l.ColumnWidth = (inRect.width - 34f) / 2f;
 			l.Begin(inRect);
-			l.CheckboxLabeled("Tribute demands and problem settlements", ref s.threatsEnabled);
-			l.Label($"Not before day {s.minDaysPassed:F0} since settling (a year is 60 days)");
+			l.CheckboxLabeled("ST_EnableTribute".Translate(), ref s.threatsEnabled);
+			l.Label("ST_MinDays".Translate(s.minDaysPassed.ToString("F0")));
 			s.minDaysPassed = l.Slider(s.minDaysPassed, 0f, 300f);
-			l.Label($"Not below colony wealth {s.minWealth:F0}");
+			l.Label("ST_MinWealth".Translate(s.minWealth.ToString("F0")));
 			s.minWealth = l.Slider(s.minWealth, 0f, 1000000f);
-			l.Label($"Days between demands, at least: {s.cooldownDays:F0}");
+			l.Label("ST_Cooldown".Translate(s.cooldownDays.ToString("F0")));
 			s.cooldownDays = l.Slider(s.cooldownDays, 5f, 240f);
-			l.Label($"Mean days until a demand once allowed: {s.mtbDays:F0}");
+			l.Label("ST_MeanDemand".Translate(s.mtbDays.ToString("F0")));
 			s.mtbDays = l.Slider(s.mtbDays, 1f, 120f);
-			l.Label($"Candidate settlements within {s.maxTiles:F0} world tiles");
+			l.Label("ST_TileRange".Translate(s.maxTiles.ToString("F0")));
 			s.maxTiles = l.Slider(s.maxTiles, 5f, 60f);
-			l.Label($"and at most {s.maxTravelDays:F1} days of caravan travel");
+			l.Label("ST_TravelRange".Translate(s.maxTravelDays.ToString("F1")));
 			s.maxTravelDays = l.Slider(s.maxTravelDays, 0.5f, 10f);
-			l.Label($"Tribute = colony wealth x {s.tributeFactor:P1} ({s.tributeMin}-{s.tributeMax} silver); paying later costs x {s.latePayFactor:F1}");
+			l.Label("ST_TributeRate".Translate(s.tributeFactor.ToString("P1"), s.tributeMin, s.tributeMax, s.latePayFactor.ToString("F1")));
 			s.tributeFactor = l.Slider(s.tributeFactor, 0.005f, 0.1f);
 			s.latePayFactor = l.Slider(s.latePayFactor, 1f, 3f);
 			l.NewColumn();
-			l.Label($"Problem lasts {s.problemDays:F0} days");
+			l.Label("ST_ProblemDuration".Translate(s.problemDays.ToString("F0")));
 			s.problemDays = l.Slider(s.problemDays, 5f, 120f);
-			l.Label($"Battery fires every {s.batteryIntervalDays:F1} days; lair raids every {s.lairIntervalDays:F1} days");
+			l.Label("ST_AttackIntervals".Translate(s.batteryIntervalDays.ToString("F1"), s.lairIntervalDays.ToString("F1")));
 			s.batteryIntervalDays = l.Slider(s.batteryIntervalDays, 0.5f, 15f);
 			s.lairIntervalDays = l.Slider(s.lairIntervalDays, 1f, 30f);
-			l.Label($"Lair raid points x {s.lairPointsFactor:F1}; cannibal raid points x {s.cannibalPointsFactor:F1}");
+			l.Label("ST_RaidFactors".Translate(s.lairPointsFactor.ToString("F1"), s.cannibalPointsFactor.ToString("F1")));
 			s.lairPointsFactor = l.Slider(s.lairPointsFactor, 0.3f, 3f);
 			s.cannibalPointsFactor = l.Slider(s.cannibalPointsFactor, 1f, 5f);
-			l.Label($"Cannibal threat only with at least {s.cannibalMinColonists} colonists");
+			l.Label("ST_CannibalMin".Translate(s.cannibalMinColonists));
 			s.cannibalMinColonists = Mathf.RoundToInt(l.Slider(s.cannibalMinColonists, 2f, 20f));
-			l.Label($"Cannibals eat a captive after {s.captiveDays:F0} days");
+			l.Label("ST_CaptiveDuration".Translate(s.captiveDays.ToString("F0")));
 			s.captiveDays = l.Slider(s.captiveDays, 1f, 30f);
-			l.CheckboxLabeled("Problem badge on the world map", ref s.worldIcon);
-			l.CheckboxLabeled("Crusades", ref s.crusadesEnabled);
-			l.Label(s.crusadeMinFactions <= 1 ? "Crusade: allies join when at peace with the leader; the leader may march alone" : $"Crusade needs at least {s.crusadeMinFactions} hostile factions at peace with each other");
+			l.CheckboxLabeled("ST_EnableBadge".Translate(), ref s.worldIcon);
+			l.CheckboxLabeled("ST_EnableCrusades".Translate(), ref s.crusadesEnabled);
+			l.Label(s.crusadeMinFactions <= 1 ? "ST_CrusadeSolo".Translate() : "ST_CrusadeMinFactions".Translate(s.crusadeMinFactions));
 			s.crusadeMinFactions = Mathf.RoundToInt(l.Slider(s.crusadeMinFactions, 1f, 4f));
-			l.Label($"Crusade: not before day {s.crusadeMinDays:F0}, wealth {s.crusadeMinWealth:F0}, {s.crusadeCooldownDays:F0} days apart, mean {s.crusadeMtbDays:F0} days");
+			l.Label("ST_CrusadeSchedule".Translate(s.crusadeMinDays.ToString("F0"), s.crusadeMinWealth.ToString("F0"), s.crusadeCooldownDays.ToString("F0"), s.crusadeMtbDays.ToString("F0")));
 			s.crusadeMinDays = l.Slider(s.crusadeMinDays, 0f, 900f);
 			s.crusadeMinWealth = l.Slider(s.crusadeMinWealth, 0f, 1000000f);
 			s.crusadeCooldownDays = l.Slider(s.crusadeCooldownDays, 30f, 600f);
 			s.crusadeMtbDays = l.Slider(s.crusadeMtbDays, 10f, 600f);
-			l.Label($"Crusade raid points x {s.crusadePointsFactor:F1}; march time x {s.crusadeSlowdown:F1} of a caravan's");
+			l.Label("ST_CrusadeFactors".Translate(s.crusadePointsFactor.ToString("F1"), s.crusadeSlowdown.ToString("F1")));
 			s.crusadePointsFactor = l.Slider(s.crusadePointsFactor, 1f, 6f);
 			s.crusadeSlowdown = l.Slider(s.crusadeSlowdown, 1f, 4f);
-			l.Label($"Loot on a problem settlement x {s.lootFactor:F1}");
+			l.Label("ST_LootFactor".Translate(s.lootFactor.ToString("F1")));
 			s.lootFactor = l.Slider(s.lootFactor, 1f, 10f);
 			l.GapLine();
-			l.CheckboxLabeled("Factions found new settlements", ref s.newSettlementsEnabled);
-			l.Label($"A new settlement every {s.newSettlementDays:F0} days on average, up to starting count x {s.settlementCapFactor:F1}");
+			l.CheckboxLabeled("ST_EnableExpansion".Translate(), ref s.newSettlementsEnabled);
+			l.Label("ST_ExpansionRate".Translate(s.newSettlementDays.ToString("F0"), s.settlementCapFactor.ToString("F1")));
 			s.newSettlementDays = l.Slider(s.newSettlementDays, 3f, 120f);
 			s.settlementCapFactor = l.Slider(s.settlementCapFactor, 1f, 3f);
-			l.CheckboxLabeled("Log decisions (dev)", ref s.debugLog);
+			l.CheckboxLabeled("ST_EnableLog".Translate(), ref s.debugLog);
 			l.End();
 		}
 	}
