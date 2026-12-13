@@ -69,4 +69,27 @@
 		<letterLabelFriendly>Friendlies</letterLabelFriendly>
 		<arrivalTextFriendly>They are moving in.</arrivalTextFriendly>
 	</RaidStrategyDef>
+
+	<!-- Blockade: a camp near the colony that keeps traders and visitors away until it leaves, is paid or broken. Forced only. -->
+	<RaidStrategyDef>
+		<defName>ST_Blockade</defName>
+		<workerClass>SettlementThreats.RaidStrategyWorker_Blockade</workerClass>
+		<selectionWeightPerPointsCurve>
+			<points>
+				<li>(0, 0)</li>
+			</points>
+		</selectionWeightPerPointsCurve>
+		<pointsFactorCurve>
+			<points>
+				<li>0, 1</li>
+			</points>
+		</pointsFactorCurve>
+		<arriveModes>
+			<li>EdgeWalkIn</li>
+		</arriveModes>
+		<letterLabelEnemy>Blockade</letterLabelEnemy>
+		<arrivalTextEnemy>They are setting up camp near your colony. No trader or visitor will get through while they hold it.</arrivalTextEnemy>
+		<letterLabelFriendly>Friendlies</letterLabelFriendly>
+		<arrivalTextFriendly>They are moving in.</arrivalTextFriendly>
+	</RaidStrategyDef>
 </Defs>

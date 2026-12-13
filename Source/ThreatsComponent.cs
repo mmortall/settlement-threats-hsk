@@ -26,6 +26,7 @@ namespace SettlementThreats
 		public int lastContrabandTick = -999999;
 		public WantedRun wanted;
 		public int lastWantedTick = -999999;
+		public VariantsData variants = new VariantsData();
 		private int nextNewSettlementCheck;
 		private Dictionary<Faction, int> startCounts = new Dictionary<Faction, int>();
 		public Dictionary<Faction, int> StartCounts => startCounts;
@@ -60,6 +61,7 @@ namespace SettlementThreats
 			{
 				Contraband.TryStart(null, null);
 			}
+			Variants.Tick(now);
 			WantedColonist.Tick(now);
 			if (st.wantedEnabled && wanted == null && CanWantedNow(now) && Rand.MTBEventOccurs(st.wantedMtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
@@ -138,6 +140,7 @@ namespace SettlementThreats
 			Pawn messenger = Messenger.Spawn(s.Faction, home, stay);
 			if (messenger == null) { Log("no entry cell for the messenger"); return false; }
 			lastDemandTick = Find.TickManager.TicksGame;
+			Variants.MarkMajor();
 			pending = new PendingDemand { settlement = s, faction = s.Faction, kind = kind, messenger = messenger, map = home, fee = Candidates.Tribute(home), deadlineTick = Find.TickManager.TicksGame + stay };
 
 			string threat = kind switch
@@ -187,6 +190,7 @@ namespace SettlementThreats
 		{
 			envoys.Remove(envoy);
 			if (pending != null && pending.messenger == envoy) { Refuse("ST_AttackedMessenger".Translate()); }
+			Variants.EnvoyAttacked(envoy);
 		}
 
 		public void Refuse(string why)
@@ -297,6 +301,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref lastContrabandTick, "lastContrabandTick", -999999);
 			Scribe_Deep.Look(ref wanted, "wanted");
 			Scribe_Values.Look(ref lastWantedTick, "lastWantedTick", -999999);
+			Scribe_Deep.Look(ref variants, "variants");
 			Scribe_Values.Look(ref nextNewSettlementCheck, "nextNewSettlementCheck");
 			Scribe_Collections.Look(ref startCounts, "startCounts", LookMode.Reference, LookMode.Value, ref tmpFactions, ref tmpCounts);
 			Scribe_Collections.Look(ref outposts, "outposts", LookMode.Reference, LookMode.Value, ref tmpOutposts, ref tmpOutpostTicks);
@@ -312,6 +317,7 @@ namespace SettlementThreats
 				startCounts.RemoveAll(kv => kv.Key == null);
 				outposts ??= new Dictionary<Settlement, int>();
 				outposts.RemoveAll(kv => kv.Key == null);
+				variants ??= new VariantsData();
 			}
 		}
 	}
@@ -325,6 +331,9 @@ namespace SettlementThreats
 		public static LetterDef ST_WantedChoice;
 		public static RaidStrategyDef ST_BountyHunt;
 		public static RaidStrategyDef ST_GrabCargo;
+		public static RaidStrategyDef ST_Blockade;
+		public static LetterDef ST_VariantChoice;
+		public static ThingDef ST_ContrabandCrate;
 		public static ThingDef ST_FireBarrage;
 		public static GameConditionDef ST_HostileBeacon;
 		public static ThingDef ST_ProblemBattery;

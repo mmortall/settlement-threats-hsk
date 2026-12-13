@@ -116,35 +116,16 @@
   <ST_EnableContraband>Сброс контрабанды</ST_EnableContraband>
   <ST_EnableRaidMotives>Мотивы нападения в письмах о рейдах</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Контрабанда: не раньше дня {0}, не чаще раза в {1} дн., в среднем через {2} дн.</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Ценность груза = богатство колонии x {0}; отказ полиции стоит {1} отношений; очки налёта x {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Цена груза = богатство колонии x {0}; нападение на патруль стоит не меньше {1} отношений; очки набега x {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>органы</ST_CargoOrgans>
   <ST_CargoCybernetics>кибернетика</ST_CargoCybernetics>
   <ST_CargoDrugs>наркотики</ST_CargoDrugs>
   <ST_CargoWeapons>оружие</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>Предложение контрабандиста</ST_ContrabandOfferTitle>
-  <ST_ContrabandPolice>За этим грузом охотится фракция {0}, и за ним придут.</ST_ContrabandPolice>
-  <ST_ContrabandNoPolice>Законных властей поблизости нет, требовать груз никто не станет.</ST_ContrabandNoPolice>
-  <ST_ContrabandOfferBody>На связь вышел контрабандист: ему нужно сбросить горячий груз рядом с вашей колонией и залечь на дно. Груз: {0}, примерно на {1} серебра, украден у фракции {2} ({3}).
-
-{4} Хозяева груза рано или поздно придут за ним.
-
-Если согласиться, капсулы упадут сразу, и груз останется вам. Контрабандист ждёт ответа полдня.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Принять сброс</ST_ContrabandAccept>
   <ST_ContrabandDecline>Отказаться</ST_ContrabandDecline>
   <ST_ContrabandDeclined>Контрабандист увозит груз в другое место.</ST_ContrabandDeclined>
-  <ST_ContrabandDroppedTitle>Контрабанда сброшена</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>Капсулы контрабандиста упали рядом с колонией: {0} на {1} серебра. Фракция {2} захочет вернуть своё.</ST_ContrabandDroppedBody>
-  <ST_ContrabandPoliceTitle>Фракция {0} требует груз</ST_ContrabandPoliceTitle>
-  <ST_ContrabandPoliceBody>Фракция {0} выследила украденный груз ({1}) до вашей колонии и требует его выдать.
-
-Выдадите — уйдут с миром и благодарностью, а фракция {3} потеряет след груза. Оставите себе — отношения с {0} упадут на {2}; если это сделает их врагами, они придут забрать груз силой. И в любом случае за грузом придёт фракция {3}.
-
-Ответа ждут полдня; молчание считается отказом.</ST_ContrabandPoliceBody>
-  <ST_ContrabandHandOver>Выдать груз</ST_ContrabandHandOver>
   <ST_ContrabandKeep>Оставить груз себе</ST_ContrabandKeep>
-  <ST_ContrabandHandedOver>Фракция {0} забирает контрабанду.</ST_ContrabandHandedOver>
-  <ST_ContrabandPoliceBackOff>Фракция {0} пока отступает, но запомнит это.</ST_ContrabandPoliceBackOff>
-  <ST_ContrabandPoliceRaid>Фракция {0} идёт за контрабандой</ST_ContrabandPoliceRaid>
   <ST_ContrabandOwnersRaid>Фракция {0} идёт за украденным грузом</ST_ContrabandOwnersRaid>
   <ST_DebugNoContraband>Контрабанды не будет: она уже идёт или нет враждебной фракции-хозяина груза.</ST_DebugNoContraband>
   <ST_CrusadeTitleWitch>Охота на ведьм</ST_CrusadeTitleWitch>
@@ -171,7 +152,6 @@
   <ST_EnableWanted>Беглый колонист: фракция требует выдать одного из колонистов</ST_EnableWanted>
   <ST_WantedSchedule>Беглый: первый через {0} дн., перерыв {1} дн., в среднем раз в {2} дн.</ST_WantedSchedule>
   <ST_WantedFactors>Беглый: награда {0} стоимости, отношения {1}, рейд охотников x{2}</ST_WantedFactors>
-  <ST_ContrabandBuyback>Хозяева предлагают выкуп: шанс {0}, цена {1} стоимости</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Бой каравана с армией инквизиции: в поле выходит {0} её силы</ST_CrusadeBattleShare>
   <ST_EnableImperial>Имперские варианты (Royalty): орбитальные удары, пси-излучатели, капсулы</ST_EnableImperial>
   <ST_WantedTitle>{0} в розыске</ST_WantedTitle>
@@ -191,10 +171,6 @@
   <ST_WantedHuntersTitle>Охотники за головами: {0}</ST_WantedHuntersTitle>
   <ST_WantedHuntersBody>Охотники фракции {0} пришли за {1}. Они попробуют свалить и унести цель и уйдут, когда сделают дело.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>Охотники фракции {0} уходят: охота на {1} окончена.</ST_HuntersLeaving>
-  <ST_ContrabandBuybackTitle>{0} хотят вернуть груз</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>Курьер фракции {0} нашёл у вас груз: {1}. Вместо налёта они предлагают выкупить его за {2} серебра. Откажете — придут забрать силой.</ST_ContrabandBuybackBody>
-  <ST_ContrabandSellBack>Продать груз обратно (+{0} серебра)</ST_ContrabandSellBack>
-  <ST_ContrabandSoldBack>{0} выкупили свой груз за {1} серебра.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>{0} заберут груз силой.</ST_ContrabandBuybackRefused>
   <ST_OwnersGotCargo>{0} забрали свой груз и уходят.</ST_OwnersGotCargo>
   <ST_AttackCrusade>Атаковать инквизицию фракции {0}</ST_AttackCrusade>
@@ -215,4 +191,71 @@
   <ST_OutpostInspect>Аванпост: станет полноценным поселением через {0} дн.</ST_OutpostInspect>
   <ST_OutpostGrown>{0} ({1}) вырос из аванпоста в полноценное поселение.</ST_OutpostGrown>
   <ST_OutpostSettings>Новые поселения начинают как аванпосты: рост {0} дн. (0 = выкл.), защитники и добыча {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>Контрабандист спрашивает заранее (старый вариант)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>Контрабандист выходит на связь: ему нужно сбросить горячий груз рядом с вашей колонией и залечь на дно. Это {0}, примерно на {1} серебра, украдено у фракции {2} ({3}). Груз ищет {4}.\n\nСогласитесь, и запечатанные ящики спустятся сейчас. За ними придёт патруль, а хозяева захотят свою долю. Контрабандист ждёт ответа полдня.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Странные переговоры</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Связь ловит обрывки переговоров: какой-то корабль ищет тихое место, чтобы что-то сбросить неподалёку. Что бы это ни было, это ищет кто-то ещё.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Ящики без маркировки</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>Рядом с колонией спустились запечатанные ящики без маркировки: {0} шт. Никто их не заявил. Посмотрите, что внутри, прежде чем решать, что с ними делать.</ST_CratesDroppedBody>
+  <ST_CrateContents>Запечатан. Внутри: {0} (около {1} серебра)</ST_CrateContents>
+  <ST_CrateHunted>Этот ящик ищут. Если вскрыть его сейчас, вернуть груз будет уже нельзя.</ST_CrateHunted>
+  <ST_CrateOpen>Вскрыть ящик</ST_CrateOpen>
+  <ST_CrateOpenDesc>Сорвать пломбу и достать груз.</ST_CrateOpenDesc>
+  <ST_CratesYours>Ящики больше никто не ищет. Теперь они ваши.</ST_CratesYours>
+  <ST_PatrolTitle>Патруль: {0}</ST_PatrolTitle>
+  <ST_PatrolBody>Патруль фракции {0} ({1} чел.) пришёл изъять ящики контрабандиста. Они не враждебны.\n\nДайте им забрать ящики, и отношения с ними вырастут на {2}.\n\nНападёте, и {0} сразу станет враждебной (потеря не меньше {3} отношений). Оставите ящики себе, и хозяева всё равно потребуют свою долю.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>напали на полицейский патруль</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} прекращает поиски и уходит.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} забрала все ящики (около {1} серебра) и ушла.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} хочет свой груз</ST_CourierTitle>
+  <ST_CourierBody>Курьер фракции {0} нашёл груз ({1}), который вы держите. Они хотят свою половину: {2} ящ. примерно на {3} серебра. Остальное ваше: {4} ящ. примерно на {5} серебра.\n\nОткажете, и они придут забрать всё силой.</ST_CourierBody>
+  <ST_CourierGiveHalf>Отдать их половину (около {0} серебра)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} забрала свою долю (около {1} серебра). Остальное ваше.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>Старая история с контрабандой из прошлой версии Settlement Threats закончена. Всё, что было сброшено, остаётся у вас.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>Новые варианты набегов: не чаще раза в {0} дн.</ST_VariantGap>
+  <ST_EnableTurncoats>Перебежчики в больших набегах</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Перебежчики: шанс {0} на набег, цена x{1} от их стоимости</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Перебежчики</ST_TurncoatTitle>
+  <ST_TurncoatBody>Часть налётчиков фракции {0} недовольна своей долей. {1} из них ({2}) кричат: за {3} серебра они перейдут к вам. За {4} серебра просто уйдут.\n\nПредложение действует шесть часов.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Заплатить {0} серебра: перейдут к вам</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Заплатить {0} серебра: уйдут</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Отказать</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>Налётчики перешли на вашу сторону: {0}, за {1} серебра.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>Налётчики взяли {1} серебра и вышли из боя: {0}.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Ночные диверсанты</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Диверсанты: в среднем раз в {0} дн., очки набега x{1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Диверсанты</ST_SaboteursTitle>
+  <ST_SaboteursBody>Диверсанты фракции {0} ({1}) проникли под покровом ночи. Им нужны ваше электричество и склады, и они сбегут, как только начнётся пожар.</ST_SaboteursBody>
+  <ST_EnableBlockade>Блокады</ST_EnableBlockade>
+  <ST_BlockadeSettings>Блокада: в среднем раз в {0} дн., длится {1} дн., очки набега x{2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Блокада: {0}</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} требует пошлину</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} разбила лагерь рядом с вашей колонией. Пока он стоит, ни торговцы, ни гости к вам не пройдут.\n\nЗаплатите {1} серебра, и они уйдут. Иначе они простоят до {2} дн., если вы их не разобьёте: потеряв половину людей, они бегут, а вскоре придёт торговый караван.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Заплатить {0} серебра</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Отказать</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} взяла {1} серебра и снимает блокаду.</ST_BlockadePaid>
+  <ST_BlockadeBroken>Блокада фракции {0} прорвана. Торговцы скоро снова придут.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} снимает блокаду и уходит.</ST_BlockadeLifted>
+  <ST_EnableRansom>Выкуп пленных</ST_EnableRansom>
+  <ST_RansomSettings>Выкуп: в среднем раз в {0} дн., цена {1} от стоимости пленника</ST_RansomSettings>
+  <ST_RansomTitle>Выкуп за {0}</ST_RansomTitle>
+  <ST_RansomBody>{0} хочет вернуть {1} и посылает {3} с {2} серебра.\n\nСогласитесь, и гонец оставит серебро и уведёт {1} домой. Отношения с фракцией {0} немного вырастут. Откажете, и они могут прийти за {1} силой.</ST_RansomBody>
+  <ST_RansomOptAccept>Взять {0} серебра</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Отказать</ST_RansomOptRefuse>
+  <ST_RansomNotReady>гонец и пленник должны быть здесь</ST_RansomNotReady>
+  <ST_RansomPaid>{0} заплатила {2} серебра за {1}.</ST_RansomPaid>
+  <ST_RansomRefused>{0} не получит {1}: {2}.</ST_RansomRefused>
+  <ST_RansomNo>вы отказали</ST_RansomNo>
+  <ST_RansomAttacked>вы напали на гонца</ST_RansomAttacked>
+  <ST_RansomRaid>{0} идёт за {1}</ST_RansomRaid>
+  <ST_EnableScouts>Разведчики</ST_EnableScouts>
+  <ST_ScoutSettings>Разведчики: в среднем раз в {0} дн.; набег после доклада {1}, очки набега x{2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Разведчики: {0}</ST_ScoutsTitle>
+  <ST_ScoutsBody>Разведчики фракции {0} ({1}) следят за вашей колонией. Прогоните или убейте их, пока они не доложили своим.</ST_ScoutsBody>
+  <ST_ScoutsLost>Разведчики фракции {0} не вернулись с докладом.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: набег после доклада разведчиков</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Сейчас это событие не запустить.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>Вокруг ящика нет места: часть вещей осталась внутри. Освободите место и откройте снова.</ST_CrateNoRoom>
+  <ST_VariantGates>Не раньше дня {0}, перерыв {1} дн.</ST_VariantGates>
+  <ST_RansomNoExit>{0} не может уйти с карты отсюда. Сначала откройте путь наружу.</ST_RansomNoExit>
 </LanguageData>

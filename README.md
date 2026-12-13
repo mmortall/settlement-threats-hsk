@@ -38,9 +38,10 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 - On arrival it opens with an incendiary barrage, and part of the leader's raiders carry molotovs or incendiary launchers (Combat Extended: loaded, with spare magazines). If the colony moves away, the army re-routes or follows by drop pods.
 
 ### 5. Contraband
-- A smuggler asks to hide stolen cargo (organs, cybernetics, drugs or weapons) at your colony (defaults: **day 20+**, **45-day** cooldown, **30-day** MTB).
-- A lawful faction may come asking for it: hand it over for goodwill, or refuse and maybe fight them.
-- Later the owners send a courier to buy it back, or raid to grab the cargo and leave.
+- Smugglers hide sealed crates of stolen cargo (organs, cybernetics, drugs or weapons) at your colony. It is an event, not a quest: only a hint letter, no warning (defaults: **day 20+**, **45-day** cooldown, **30-day** MTB; an optional ask mode brings the old offer back).
+- A lawful faction sends a police patrol to seize the crates. Let them, and they take all of it for a little goodwill.
+- Fight the patrol, and the police turn hostile; the owners' courier then asks for half the cargo. Hand it over and keep the rest.
+- Refuse the courier, and the owners raid to grab the crates and leave. Beat them too, and you keep everything.
 
 ### 6. Wanted Colonist
 - A non-hostile faction nearby wants one of your people: a deserter from their ranks, a colonist with a criminal past, or a grudge (defaults: **day 30+**, **60-day** cooldown, **40-day** MTB).
@@ -56,6 +57,14 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 - Factions periodically found new settlements **3–10 tiles** from an existing base and at least **8 tiles** from the player (default MTB **30 days**, capped at **1.5×** starting settlement count).
 - A new settlement starts as an **outpost**: **40%** of the defenders and loot, no demands or problems from it, no new settlements from it. After **60 days** it grows into a full settlement (both values in the settings; 0 days turns outposts off).
 
+
+### 10. Raid Variants
+Small events around raids, at most one major variant every **8 days**, and not right after a tribute demand, contraband or wanted case. Every gate is in the settings.
+- **Turncoats** (12% of raids): a few raiders offer to join for silver, or to leave for half the price.
+- **Saboteurs** (day 25+, ~35-day MTB): a small group slips in at night to set fire to power and stockpiles, then runs.
+- **Blockade** (day 40+, ~40-day MTB): raiders camp near the colony for up to 4 days; no trader or visitor gets through. Pay the toll, or break the camp (half of them down) and a trader comes soon after.
+- **Prisoner ransom** (day 15+): a prisoner's faction sends a messenger with silver. Accept and the prisoner walks home; refuse and they may come by force.
+- **Scouts** (day 10+, ~30-day MTB, 20-day cooldown): a few scouts watch the colony and leave. If they get home, a raid may follow.
 ---
 
 ## Showcase
@@ -95,6 +104,7 @@ In Dev Mode under **Settlement Threats**:
 - Start an inquisition / Make the active inquisition arrive now
 - Contraband: offer / next stage now
 - Wanted: ask / next stage now
+- Variants: turncoats in a raid on the map, saboteurs, blockade, ransom, scouts
 
 ---
 

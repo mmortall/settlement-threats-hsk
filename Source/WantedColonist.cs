@@ -142,6 +142,7 @@ namespace SettlementThreats
 				deadlineTick = Find.TickManager.TicksGame + AnswerTicks,
 			};
 			comp.wanted = run;
+			Variants.MarkMajor();
 			comp.lastWantedTick = Find.TickManager.TicksGame;
 			string why = reason switch
 			{

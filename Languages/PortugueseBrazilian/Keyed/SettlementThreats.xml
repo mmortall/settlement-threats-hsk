@@ -116,35 +116,16 @@ Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
   <ST_EnableContraband>Lançamentos de contrabando</ST_EnableContraband>
   <ST_EnableRaidMotives>Motivos do ataque nas cartas de ataque</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Contrabando: não antes do dia {0}, intervalo mínimo {1} dias, em média {2} dias</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Valor da carga = riqueza da colônia × {0}; recusar as autoridades custa {1} de boa vontade; pontos de ataque × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Valor da carga = riqueza da colônia × {0}; atacar a patrulha custa pelo menos {1} de boa vontade; pontos de ataque × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>órgãos</ST_CargoOrgans>
   <ST_CargoCybernetics>cibernética</ST_CargoCybernetics>
   <ST_CargoDrugs>drogas</ST_CargoDrugs>
   <ST_CargoWeapons>armas</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>Oferta de contrabandista</ST_ContrabandOfferTitle>
-  <ST_ContrabandPolice>{0} está atrás dessa carga e virá exigi-la.</ST_ContrabandPolice>
-  <ST_ContrabandNoPolice>Não há nenhuma facção legalista por perto para exigi-la.</ST_ContrabandNoPolice>
-  <ST_ContrabandOfferBody>Um contrabandista chama pelo rádio: ele precisa largar uma carga quente perto da sua colônia e desaparecer por um tempo. A carga é {0}, vale cerca de {1} de prata e foi roubada de {2} ({3}).
-
-{4} Os donos virão buscá-la mais cedo ou mais tarde.
-
-Se aceitar, as cápsulas de transporte caem agora e a carga fica com você. O contrabandista espera meio dia pela resposta.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Aceitar a entrega</ST_ContrabandAccept>
   <ST_ContrabandDecline>Recusar</ST_ContrabandDecline>
   <ST_ContrabandDeclined>O contrabandista leva a carga para outro lugar.</ST_ContrabandDeclined>
-  <ST_ContrabandDroppedTitle>Contrabando entregue</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>As cápsulas de transporte do contrabandista caíram perto da sua colônia: {0} no valor de {1} de prata. {2} vai querer a carga de volta.</ST_ContrabandDroppedBody>
-  <ST_ContrabandPoliceTitle>{0} exige a carga</ST_ContrabandPoliceTitle>
-  <ST_ContrabandPoliceBody>{0} rastreou a carga roubada ({1}) até sua colônia e exige que você a entregue.
-
-Se entregar, eles vão embora em paz e agradecidos, e {3} perde o rastro da carga. Se ficar com ela, sua boa vontade com {0} cai {2}; se isso os tornar hostis, eles virão tomá-la à força. De todo modo, ficar com a carga significa que {3} também virá buscá-la.
-
-Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_ContrabandPoliceBody>
-  <ST_ContrabandHandOver>Entregar a carga</ST_ContrabandHandOver>
   <ST_ContrabandKeep>Ficar com a carga</ST_ContrabandKeep>
-  <ST_ContrabandHandedOver>{0} levou o contrabando.</ST_ContrabandHandedOver>
-  <ST_ContrabandPoliceBackOff>{0} recua por enquanto, mas não vai esquecer.</ST_ContrabandPoliceBackOff>
-  <ST_ContrabandPoliceRaid>{0} vem buscar o contrabando</ST_ContrabandPoliceRaid>
   <ST_ContrabandOwnersRaid>{0} vem buscar a carga roubada</ST_ContrabandOwnersRaid>
   <ST_DebugNoContraband>Sem contrabando: já existe um em andamento ou não há facção hostil para ser dona da carga.</ST_DebugNoContraband>
   <ST_CrusadeTitleWitch>Caça às bruxas</ST_CrusadeTitleWitch>
@@ -171,7 +152,6 @@ Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_Contraba
   <ST_EnableWanted>Colono procurado: uma facção exige a entrega de um dos seus colonos</ST_EnableWanted>
   <ST_WantedSchedule>Procurado: o primeiro após {0} dias, intervalo {1} dias, em média a cada {2} dias</ST_WantedSchedule>
   <ST_WantedFactors>Procurado: recompensa {0} do valor, boa vontade {1}, ataque dos caçadores ×{2}</ST_WantedFactors>
-  <ST_ContrabandBuyback>Os donos oferecem recompra: chance {0}, preço {1} do valor</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Combate da caravana com um exército da inquisição: {0} da força dele entra em campo</ST_CrusadeBattleShare>
   <ST_EnableImperial>Variantes imperiais (Royalty): bombardeios orbitais, drenadores psíquicos, cápsulas de transporte</ST_EnableImperial>
   <ST_WantedTitle>{0} está na lista de procurados</ST_WantedTitle>
@@ -191,10 +171,6 @@ Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_Contraba
   <ST_WantedHuntersTitle>Caçadores de recompensas: {0}</ST_WantedHuntersTitle>
   <ST_WantedHuntersBody>Os caçadores de {0} vieram buscar {1}. Vão tentar derrubar e carregar a pessoa embora, e partirão quando o trabalho estiver feito.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>Os caçadores de {0} estão indo embora: a caça a {1} terminou.</ST_HuntersLeaving>
-  <ST_ContrabandBuybackTitle>{0} quer sua carga de volta</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>Um mensageiro de {0} descobriu a carga que você guarda: {1}. Em vez de um ataque, eles oferecem recomprá-la por {2} de prata. Se recusar, virão tomá-la à força.</ST_ContrabandBuybackBody>
-  <ST_ContrabandSellBack>Vender a carga de volta (+{0} de prata)</ST_ContrabandSellBack>
-  <ST_ContrabandSoldBack>{0} recomprou sua carga por {1} de prata.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>{0} vai tomar a carga à força.</ST_ContrabandBuybackRefused>
   <ST_OwnersGotCargo>{0} recuperou sua carga e está indo embora.</ST_OwnersGotCargo>
   <ST_AttackCrusade>Atacar a inquisição de {0}</ST_AttackCrusade>
@@ -215,4 +191,71 @@ Eles esperam meio dia pela resposta; o silêncio conta como recusa.</ST_Contraba
   <ST_OutpostInspect>Posto avançado: vira um assentamento completo em {0} dias</ST_OutpostInspect>
   <ST_OutpostGrown>{0} ({1}) passou de posto avançado a assentamento completo.</ST_OutpostGrown>
   <ST_OutpostSettings>Novos assentamentos começam como postos avançados: {0} dias para crescer (0 = desligado), defensores e saque {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>O contrabandista pergunta primeiro (oferta à moda antiga)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>Um contrabandista chama pelo rádio: ele precisa largar uma carga quente perto da sua colônia e desaparecer por um tempo. A carga é {0}, vale cerca de {1} de prata e foi roubada de {2} ({3}). {4} está atrás dela.\n\nSe aceitar, as caixas lacradas caem agora. Uma patrulha policial vai vir buscá-las, e os donos vão querer a parte deles. O contrabandista espera meio dia pela resposta.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Transmissões estranhas</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Seu rádio capta uma conversa truncada: uma nave procura um lugar tranquilo para largar algo aqui perto. Seja o que for, tem mais alguém atrás disso.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Caixas sem identificação</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>Caíram {0} caixas lacradas e sem identificação perto da sua colônia. Ninguém as reclamou. Veja o que tem dentro antes de decidir o que fazer com elas.</ST_CratesDroppedBody>
+  <ST_CrateContents>Lacrada. Dentro: {0} (cerca de {1} de prata)</ST_CrateContents>
+  <ST_CrateHunted>Alguém está atrás desta caixa. Abri-la agora só tornaria mais difícil devolvê-la.</ST_CrateHunted>
+  <ST_CrateOpen>Abrir a caixa</ST_CrateOpen>
+  <ST_CrateOpenDesc>Romper o lacre e tirar a carga.</ST_CrateOpenDesc>
+  <ST_CratesYours>Ninguém procura mais as caixas. Elas são suas.</ST_CratesYours>
+  <ST_PatrolTitle>Patrulha de {0}</ST_PatrolTitle>
+  <ST_PatrolBody>Uma patrulha de {0} ({1} pessoas) veio apreender as caixas de contrabando. Eles não são hostis.\n\nDeixe que levem as caixas e as relações com eles sobem {2}.\n\nSe atacar, {0} fica hostil na hora (você perde pelo menos {3} de boa vontade). Se ficar com as caixas, os donos ainda vão querer a parte deles.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>você atacou uma patrulha policial</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} desiste da busca e vai embora.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} levou todas as caixas (cerca de {1} de prata) e foi embora.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} quer sua carga</ST_CourierTitle>
+  <ST_CourierBody>Um mensageiro de {0} descobriu a carga ({1}) que você guarda. Eles querem a metade deles: {2} caixas no valor de cerca de {3} de prata. O resto fica com você: {4} caixas no valor de cerca de {5} de prata.\n\nSe recusar, eles virão tomar tudo à força.</ST_CourierBody>
+  <ST_CourierGiveHalf>Entregar a metade deles (cerca de {0} de prata)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} levou a parte dele (cerca de {1} de prata). O resto é seu.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>Um antigo caso de contrabando de uma versão anterior do Settlement Threats terminou. O que foi largado fica com você.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>Novas variantes de ataque: pelo menos {0} dias de intervalo</ST_VariantGap>
+  <ST_EnableTurncoats>Desertores nos ataques grandes</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Desertores: chance {0} por ataque, preço × {1} do valor deles</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Desertores</ST_TurncoatTitle>
+  <ST_TurncoatBody>Alguns invasores de {0} não estão satisfeitos com a parte que receberam. {1} deles ({2}) gritam: por {3} de prata eles se juntam à sua colônia. Por {4} de prata eles simplesmente vão embora.\n\nA oferta vale por seis horas.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Pagar {0} de prata: eles se juntam a você</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Pagar {0} de prata: eles vão embora</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Recusar</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>{0} invasores mudaram de lado por {1} de prata.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>{0} invasores pegaram {1} de prata e saíram do combate.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Sabotadores noturnos</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Sabotadores: em média a cada {0} dias, pontos de ataque × {1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Sabotadores</ST_SaboteursTitle>
+  <ST_SaboteursBody>Sabotadores de {0} ({1}) entraram escondidos sob a proteção da noite. Eles querem sua energia e seus estoques, e vão fugir assim que o fogo começar.</ST_SaboteursBody>
+  <ST_EnableBlockade>Bloqueios</ST_EnableBlockade>
+  <ST_BlockadeSettings>Bloqueio: em média a cada {0} dias, dura {1} dias, pontos de ataque × {2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Bloqueio de {0}</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} exige pedágio</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} montou acampamento perto da sua colônia. Enquanto eles o mantiverem, nenhum comerciante ou visitante passa.\n\nPague {1} de prata e eles vão embora. Caso contrário, ficam até {2} dias, a menos que você os quebre: se perderem metade da gente, fogem, e pouco depois chega uma caravana de comércio.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Pagar {0} de prata</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Recusar</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} aceitou {1} de prata e levanta o bloqueio.</ST_BlockadePaid>
+  <ST_BlockadeBroken>O bloqueio de {0} foi rompido. Os comerciantes voltarão em breve.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} levanta o bloqueio e vai embora.</ST_BlockadeLifted>
+  <ST_EnableRansom>Resgate de prisioneiros</ST_EnableRansom>
+  <ST_RansomSettings>Resgate: em média a cada {0} dias, preço {1} do valor do prisioneiro</ST_RansomSettings>
+  <ST_RansomTitle>Resgate por {0}</ST_RansomTitle>
+  <ST_RansomBody>{0} quer {1} de volta e manda {3} com {2} de prata.\n\nSe aceitar, o mensageiro deixa a prata e leva {1} para casa. As relações com {0} melhoram um pouco. Se recusar, eles podem vir buscar {1} à força.</ST_RansomBody>
+  <ST_RansomOptAccept>Aceitar {0} de prata</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Recusar</ST_RansomOptRefuse>
+  <ST_RansomNotReady>o mensageiro e o prisioneiro precisam estar os dois aqui</ST_RansomNotReady>
+  <ST_RansomPaid>{0} pagou {2} de prata por {1}.</ST_RansomPaid>
+  <ST_RansomRefused>{0} não vai ter {1} de volta: {2}.</ST_RansomRefused>
+  <ST_RansomNo>você recusou</ST_RansomNo>
+  <ST_RansomAttacked>você atacou o mensageiro</ST_RansomAttacked>
+  <ST_RansomRaid>{0} vem buscar {1}</ST_RansomRaid>
+  <ST_EnableScouts>Batedores</ST_EnableScouts>
+  <ST_ScoutSettings>Batedores: em média a cada {0} dias; ataque depois de um relato {1}, pontos de ataque × {2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Batedores de {0}</ST_ScoutsTitle>
+  <ST_ScoutsBody>{1} batedores de {0} estão vigiando sua colônia. Espante-os ou mate-os antes que eles levem o relato.</ST_ScoutsBody>
+  <ST_ScoutsLost>Os batedores de {0} não voltaram com o relato.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: ataque depois de um relato dos batedores</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Não é possível iniciar este evento agora.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>Não há espaço ao redor da caixa: alguns itens ficaram dentro. Libere espaço e abra de novo.</ST_CrateNoRoom>
+  <ST_VariantGates>A partir do dia {0}, intervalo de {1} dias</ST_VariantGates>
+  <ST_RansomNoExit>{0} não consegue sair do mapa daqui. Abra primeiro um caminho para fora.</ST_RansomNoExit>
 </LanguageData>

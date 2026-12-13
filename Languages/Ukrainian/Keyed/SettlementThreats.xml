@@ -116,35 +116,16 @@
   <ST_EnableContraband>Скидання контрабанди</ST_EnableContraband>
   <ST_EnableRaidMotives>Мотиви рейду в листах про рейди</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Контрабанда: не раніше дня {0}, мінімальний інтервал (дн.): {1}, середнє очікування (дн.): {2}</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Вартість вантажу = багатство колонії × {0}; відмова владі коштує {1} прихильності; очки рейду × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Вартість вантажу = багатство колонії × {0}; напад на патруль коштує щонайменше {1} прихильності; очки рейду × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>органи</ST_CargoOrgans>
   <ST_CargoCybernetics>кібернетика</ST_CargoCybernetics>
   <ST_CargoDrugs>наркотики</ST_CargoDrugs>
   <ST_CargoWeapons>зброя</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>Пропозиція контрабандиста</ST_ContrabandOfferTitle>
-  <ST_ContrabandPolice>За цим вантажем полює фракція «{0}», і за ним прийдуть.</ST_ContrabandPolice>
-  <ST_ContrabandNoPolice>Законної влади поблизу немає — вантаж ніхто не вимагатиме.</ST_ContrabandNoPolice>
-  <ST_ContrabandOfferBody>На зв’язок вийшов контрабандист: йому треба скинути гарячий вантаж біля вашої колонії й залягти на дно. Вантаж: {0}, приблизно на {1} од. срібла, украдений у фракції «{2}» ({3}).
-
-{4} Господарі вантажу рано чи пізно прийдуть за ним.
-
-Якщо погодитеся, транспортні капсули впадуть одразу, і вантаж залишиться вам. Контрабандист чекає відповіді пів дня.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Прийняти скидання</ST_ContrabandAccept>
   <ST_ContrabandDecline>Відмовитися</ST_ContrabandDecline>
   <ST_ContrabandDeclined>Контрабандист повіз вантаж в інше місце.</ST_ContrabandDeclined>
-  <ST_ContrabandDroppedTitle>Контрабанду скинуто</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>Транспортні капсули контрабандиста впали біля вашої колонії: {0} на {1} од. срібла. Фракція «{2}» захоче повернути своє.</ST_ContrabandDroppedBody>
-  <ST_ContrabandPoliceTitle>Фракція «{0}» вимагає вантаж</ST_ContrabandPoliceTitle>
-  <ST_ContrabandPoliceBody>Фракція «{0}» відстежила крадений вантаж ({1}) до вашої колонії й вимагає його видати.
-
-Видасте — вони підуть із миром і вдячністю, а фракція «{3}» втратить слід вантажу. Залишите собі — прихильність фракції «{0}» впаде на {2}; якщо це зробить її ворогом, вона прийде забрати вантаж силою. Та й у будь-якому разі за вантажем прийде фракція «{3}».
-
-Відповіді чекають пів дня; тиша вважається відмовою.</ST_ContrabandPoliceBody>
-  <ST_ContrabandHandOver>Видати вантаж</ST_ContrabandHandOver>
   <ST_ContrabandKeep>Залишити вантаж собі</ST_ContrabandKeep>
-  <ST_ContrabandHandedOver>Фракція «{0}» забрала контрабанду.</ST_ContrabandHandedOver>
-  <ST_ContrabandPoliceBackOff>Фракція «{0}» поки відступає, але цього не забуде.</ST_ContrabandPoliceBackOff>
-  <ST_ContrabandPoliceRaid>Фракція «{0}» іде за контрабандою</ST_ContrabandPoliceRaid>
   <ST_ContrabandOwnersRaid>Фракція «{0}» іде за краденим вантажем</ST_ContrabandOwnersRaid>
   <ST_DebugNoContraband>Контрабанди не буде: вона вже триває або немає ворожої фракції — господаря вантажу.</ST_DebugNoContraband>
   <ST_CrusadeTitleWitch>Полювання на відьом</ST_CrusadeTitleWitch>
@@ -171,7 +152,6 @@
   <ST_EnableWanted>Розшук колоніста: фракція вимагає видати одного з колоністів</ST_EnableWanted>
   <ST_WantedSchedule>Розшук: перший через {0} дн., перерва {1} дн., у середньому раз на {2} дн.</ST_WantedSchedule>
   <ST_WantedFactors>Розшук: винагорода {0} вартості, прихильність {1}, рейд мисливців ×{2}</ST_WantedFactors>
-  <ST_ContrabandBuyback>Господарі пропонують викуп: шанс {0}, ціна {1} вартості</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Бій каравану з військом інквізиції: у поле виходить {0} його сили</ST_CrusadeBattleShare>
   <ST_EnableImperial>Імперські варіанти (Royalty): орбітальні бомбардування, генератори психічного гулу, транспортні капсули</ST_EnableImperial>
   <ST_WantedTitle>{0} у розшуку</ST_WantedTitle>
@@ -191,10 +171,6 @@
   <ST_WantedHuntersTitle>Мисливці за головами: {0}</ST_WantedHuntersTitle>
   <ST_WantedHuntersBody>Мисливці фракції «{0}» прийшли за {1}. Вони спробують звалити ціль і забрати її з собою, а зроблять своє — підуть.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>Мисливці фракції «{0}» ідуть: полювання на {1} закінчено.</ST_HuntersLeaving>
-  <ST_ContrabandBuybackTitle>Фракція «{0}» хоче повернути вантаж</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>Кур’єр фракції «{0}» знайшов у вас вантаж: {1}. Замість рейду вони пропонують викупити його за {2} од. срібла. Відмовите — прийдуть забрати силою.</ST_ContrabandBuybackBody>
-  <ST_ContrabandSellBack>Продати вантаж назад (+{0} од. срібла)</ST_ContrabandSellBack>
-  <ST_ContrabandSoldBack>Фракція «{0}» викупила свій вантаж за {1} од. срібла.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>Фракція «{0}» забере вантаж силою.</ST_ContrabandBuybackRefused>
   <ST_OwnersGotCargo>Фракція «{0}» забрала свій вантаж і йде.</ST_OwnersGotCargo>
   <ST_AttackCrusade>Атакувати інквізицію фракції «{0}»</ST_AttackCrusade>
@@ -215,4 +191,71 @@
   <ST_OutpostInspect>Форпост: стане повноцінним поселенням через {0} дн.</ST_OutpostInspect>
   <ST_OutpostGrown>{0} ({1}) виріс з форпосту в повноцінне поселення.</ST_OutpostGrown>
   <ST_OutpostSettings>Нові поселення починають як форпости: ріст {0} дн. (0 = вимк.), захисники та здобич {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>Контрабандист питає заздалегідь (давній варіант пропозиції)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>На зв’язок вийшов контрабандист: йому треба скинути гарячий вантаж біля вашої колонії й залягти на дно. Вантаж: {0}, приблизно на {1} од. срібла, украдений у фракції «{2}» ({3}). За ним полює {4}.\n\nЯкщо погодитеся, запечатані ящики впадуть одразу. По них прийде поліцейський патруль, а господарі захочуть свою частку. Контрабандист чекає відповіді пів дня.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Дивні перемовини</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Зв’язок ловить обривки перемовин: якийсь корабель шукає тихе місце, щоб неподалік дещо скинути. Хай там що це, його шукає ще хтось.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Ящики без маркування</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>Біля вашої колонії впали запечатані ящики без маркування: {0} шт. Ніхто їх не заявив. Зазирніть усередину, перш ніж вирішувати, що з ними робити.</ST_CratesDroppedBody>
+  <ST_CrateContents>Запечатаний. Усередині: {0} (близько {1} од. срібла)</ST_CrateContents>
+  <ST_CrateHunted>Цей ящик шукають. Якщо відкрити його зараз, повернути вантаж буде значно важче.</ST_CrateHunted>
+  <ST_CrateOpen>Відкрити ящик</ST_CrateOpen>
+  <ST_CrateOpenDesc>Зірвати пломбу й дістати вантаж.</ST_CrateOpenDesc>
+  <ST_CratesYours>Ящиків більше ніхто не шукає. Тепер вони ваші.</ST_CratesYours>
+  <ST_PatrolTitle>Патруль фракції «{0}»</ST_PatrolTitle>
+  <ST_PatrolBody>Патруль фракції «{0}» ({1} ос.) прибув вилучити контрабандні ящики. Він не ворожий.\n\nДайте забрати ящики — і відносини з нею зростуть на {2}.\n\nНападете — фракція «{0}» одразу стане ворожою (втрата щонайменше {3} прихильності). Залишите ящики собі — господарі все одно вимагатимуть свою частку.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>ви напали на поліцейський патруль</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>Фракція «{0}» припиняє пошуки й іде.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>Фракція «{0}» забрала всі ящики (близько {1} од. срібла) і пішла.</ST_PatrolTookAll>
+  <ST_CourierTitle>Фракція «{0}» хоче свій вантаж</ST_CourierTitle>
+  <ST_CourierBody>Кур’єр фракції «{0}» знайшов у вас вантаж: {1}. Вони хочуть свою половину: {2} ящ. приблизно на {3} од. срібла. Решта ваша: {4} ящ. приблизно на {5} од. срібла.\n\nВідмовите — вони прийдуть забрати все силою.</ST_CourierBody>
+  <ST_CourierGiveHalf>Віддати їхню половину (близько {0} од. срібла)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>Фракція «{0}» забрала свою частку (близько {1} од. срібла). Решта ваша.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>Давню історію з контрабандою з попередньої версії Settlement Threats завершено. Усе, що було скинуто, залишається вам.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>Нові варіанти рейдів: не частіше ніж раз на {0} дн.</ST_VariantGap>
+  <ST_EnableTurncoats>Перебіжчики у великих рейдах</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Перебіжчики: шанс {0} на рейд, ціна ×{1} від їхньої вартості</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Перебіжчики</ST_TurncoatTitle>
+  <ST_TurncoatBody>Частина рейдерів фракції «{0}» невдоволена своєю часткою. {1} з них ({2}) викрикують: за {3} од. срібла вони перейдуть до вашої колонії. За {4} од. срібла просто підуть геть.\n\nПропозиція дійсна шість годин.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Сплатити {0} од. срібла: перейдуть до вас</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Сплатити {0} од. срібла: підуть геть</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Відмовити</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>Рейдери перейшли на ваш бік: {0}, за {1} од. срібла.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>Рейдери взяли {1} од. срібла й вийшли з бою: {0}.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Нічні диверсанти</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Диверсанти: у середньому раз на {0} дн., очки рейду ×{1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Диверсанти</ST_SaboteursTitle>
+  <ST_SaboteursBody>Диверсанти фракції «{0}» ({1}) прокралися під покровом ночі. Їм потрібні ваша електрика й склади, а щойно займеться вогонь — вони втечуть.</ST_SaboteursBody>
+  <ST_EnableBlockade>Блокади</ST_EnableBlockade>
+  <ST_BlockadeSettings>Блокада: у середньому раз на {0} дн., триває {1} дн., очки рейду ×{2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Блокада фракції «{0}»</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>Фракція «{0}» вимагає мито</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>Фракція «{0}» розбила табір біля вашої колонії. Доки він стоїть, ні торговці, ні гості до вас не пройдуть.\n\nСплатіть {1} од. срібла — і вони підуть. Інакше вони простоять до {2} дн., якщо ви їх не розіб’єте: утративши половину людей, вони втікають, а невдовзі приходить торговий караван.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Сплатити {0} од. срібла</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Відмовити</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>Фракція «{0}» взяла {1} од. срібла й знімає блокаду.</ST_BlockadePaid>
+  <ST_BlockadeBroken>Блокаду фракції «{0}» прорвано. Торговці скоро прийдуть знову.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>Фракція «{0}» знімає блокаду й іде.</ST_BlockadeLifted>
+  <ST_EnableRansom>Викуп в’язнів</ST_EnableRansom>
+  <ST_RansomSettings>Викуп: у середньому раз на {0} дн., ціна {1} від вартості в’язня</ST_RansomSettings>
+  <ST_RansomTitle>Викуп за {0}</ST_RansomTitle>
+  <ST_RansomBody>Фракція «{0}» хоче повернути {1} і надсилає {3} з {2} од. срібла.\n\nПогодитеся — посланець залишить срібло й поведе {1} додому. Прихильність фракції «{0}» трохи зросте. Відмовите — вони можуть прийти за {1} силою.</ST_RansomBody>
+  <ST_RansomOptAccept>Узяти {0} од. срібла</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Відмовити</ST_RansomOptRefuse>
+  <ST_RansomNotReady>посланець і в’язень мусять бути тут</ST_RansomNotReady>
+  <ST_RansomPaid>Фракція «{0}» заплатила {2} од. срібла за {1}.</ST_RansomPaid>
+  <ST_RansomRefused>Фракція «{0}» не отримає {1}: {2}.</ST_RansomRefused>
+  <ST_RansomNo>ви відмовили</ST_RansomNo>
+  <ST_RansomAttacked>ви напали на посланця</ST_RansomAttacked>
+  <ST_RansomRaid>Фракція «{0}» іде за {1}</ST_RansomRaid>
+  <ST_EnableScouts>Розвідники</ST_EnableScouts>
+  <ST_ScoutSettings>Розвідники: у середньому раз на {0} дн.; рейд після доповіді {1}, очки рейду ×{2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Розвідники фракції «{0}»</ST_ScoutsTitle>
+  <ST_ScoutsBody>Розвідники фракції «{0}» ({1} ос.) стежать за вашою колонією. Проженіть або вбийте їх, доки вони не доповіли своїм.</ST_ScoutsBody>
+  <ST_ScoutsLost>Розвідники фракції «{0}» не повернулися з доповіддю.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: рейд після доповіді розвідників</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Зараз цю подію запустити не можна.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>Навколо ящика немає місця: частина речей лишилася всередині. Звільніть місце й відкрийте знову.</ST_CrateNoRoom>
+  <ST_VariantGates>Не раніше дня {0}, перерва {1} дн.</ST_VariantGates>
+  <ST_RansomNoExit>{0} не може піти з мапи звідси. Спершу відкрийте шлях назовні.</ST_RansomNoExit>
 </LanguageData>

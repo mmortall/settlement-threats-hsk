@@ -88,4 +88,43 @@
 			</li>
 		</stages>
 	</ThoughtDef>
+
+	<LetterDef ParentName="CustomChoiceLetterBase">
+		<defName>ST_VariantChoice</defName>
+		<letterClass>SettlementThreats.ChoiceLetter_Variant</letterClass>
+		<color>(200, 120, 60)</color>
+		<flashColor>(255, 160, 80)</flashColor>
+		<flashInterval>90</flashInterval>
+		<bounce>true</bounce>
+	</LetterDef>
+
+	<!-- Sealed smuggler's crate: holds the contraband; can be opened once no one hunts it. -->
+	<ThingDef ParentName="ResourceBase">
+		<defName>ST_ContrabandCrate</defName>
+		<label>sealed crate</label>
+		<description>A sealed, unmarked crate. Someone wants it back.</description>
+		<thingClass>SettlementThreats.ContrabandCrate</thingClass>
+		<graphicData>
+			<texPath>Things/Building/Ruins/AncientMilitaryCrate</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+			<drawSize>(1, 1)</drawSize>
+		</graphicData>
+		<stackLimit>1</stackLimit>
+		<tradeability>None</tradeability>
+		<useHitPoints>true</useHitPoints>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<MarketValue>50</MarketValue>
+			<Mass>20</Mass>
+			<Flammability>1.0</Flammability>
+			<DeteriorationRate>0</DeteriorationRate>
+		</statBases>
+		<thingCategories>
+			<li>Items</li>
+		</thingCategories>
+		<tickerType>Never</tickerType>
+		<rotatable>false</rotatable>
+		<pathCost>14</pathCost>
+	</ThingDef>
 </Defs>

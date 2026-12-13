@@ -4,6 +4,7 @@ using LudeonTK;
 using RimWorld;
 using RimWorld.Planet;
 using Verse;
+using Verse.AI.Group;
 
 namespace SettlementThreats
 {
@@ -47,6 +48,40 @@ namespace SettlementThreats
 			if (run == null) { return; }
 			run.nextTick = run.deadlineTick = Find.TickManager.TicksGame - 1;
 			Contraband.Tick(Find.TickManager.TicksGame);
+		}
+
+		[DebugAction(Cat, "Variant: saboteurs now", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void SaboteursNow()
+		{
+			Map map = Find.CurrentMap;
+			Faction f = Variants.PickHostile(map);
+			if (f == null || !Saboteurs.Arrive(f, map)) { Messages.Message("ST_DebugNoVariant".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Variant: blockade", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void BlockadeNow()
+		{
+			if (!Blockade.TryStart(Find.CurrentMap, null)) { Messages.Message("ST_DebugNoVariant".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Variant: ransom", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void RansomNow()
+		{
+			if (!Ransom.TryStart(Find.CurrentMap, null)) { Messages.Message("ST_DebugNoVariant".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Variant: scouts", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void ScoutsNow()
+		{
+			if (!Scouts.TryStart(Find.CurrentMap, null)) { Messages.Message("ST_DebugNoVariant".Translate(), MessageTypeDefOf.RejectInput, false); }
+		}
+
+		[DebugAction(Cat, "Variant: turncoats in raid on map", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+		private static void TurncoatsNow()
+		{
+			Map map = Find.CurrentMap;
+			Lord lord = map.lordManager.lords.Where(l => l.faction != null && l.faction.HostileTo(Faction.OfPlayer) && l.ownedPawns.Count > 1).MaxByWithFallback(l => l.ownedPawns.Count);
+			if (lord == null || !Turncoats.TryOffer(lord.faction, map, lord.ownedPawns.ToList())) { Messages.Message("ST_DebugNoVariant".Translate(), MessageTypeDefOf.RejectInput, false); }
 		}
 
 		[DebugAction(Cat, "Wanted: ask", allowedGameStates = AllowedGameStates.PlayingOnMap)]

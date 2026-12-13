@@ -57,6 +57,8 @@ namespace SettlementThreats
 		// Raids this mod starts itself already have a reason (tribute, contraband, inquisition).
 		[ThreadStatic] private static int silent;
 
+		public static bool IsSilent => silent > 0;
+
 		public static bool Silent(Func<bool> raid)
 		{
 			silent++;

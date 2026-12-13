@@ -116,35 +116,16 @@ You can follow it on the world map.</ST_CrusadeBody>
   <ST_EnableContraband>Contraband drops</ST_EnableContraband>
   <ST_EnableRaidMotives>Raid motives in raid letters</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>Contraband: not before day {0}, {1} days apart, mean {2} days</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>Cargo value = colony wealth x {0}; refusing the police costs {1} goodwill; raid points x {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>Cargo value = colony wealth x {0}; attacking the patrol costs at least {1} goodwill; raid points x {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>organs</ST_CargoOrgans>
   <ST_CargoCybernetics>cybernetics</ST_CargoCybernetics>
   <ST_CargoDrugs>drugs</ST_CargoDrugs>
   <ST_CargoWeapons>weapons</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>Smuggler's offer</ST_ContrabandOfferTitle>
-  <ST_ContrabandPolice>{0} hunts this cargo and will come asking for it.</ST_ContrabandPolice>
-  <ST_ContrabandNoPolice>No lawful faction around will ask for it.</ST_ContrabandNoPolice>
-  <ST_ContrabandOfferBody>A smuggler calls on the comms: they need to drop a hot cargo near your colony and lie low. It is {0}, worth about {1} silver, stolen from {2} ({3}).
-
-{4} Its owners will come for it sooner or later.
-
-Accept, and the drop pods come down now; the cargo is yours to keep. The smuggler waits half a day for an answer.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>Accept the drop</ST_ContrabandAccept>
   <ST_ContrabandDecline>Decline</ST_ContrabandDecline>
   <ST_ContrabandDeclined>The smuggler takes the cargo elsewhere.</ST_ContrabandDeclined>
-  <ST_ContrabandDroppedTitle>Contraband dropped</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>The smuggler's drop pods have come down near your colony: {0} worth {1} silver. {2} will want it back.</ST_ContrabandDroppedBody>
-  <ST_ContrabandPoliceTitle>{0} wants the cargo</ST_ContrabandPoliceTitle>
-  <ST_ContrabandPoliceBody>{0} has tracked the stolen {1} to your colony and demands you hand it over.
-
-Hand it over and they leave in peace, grateful; {3} lose track of it. Keep it and your goodwill with {0} drops by {2}; if that makes them hostile, they come to take it by force. Either way, keeping it means {3} will come for it too.
-
-They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandPoliceBody>
-  <ST_ContrabandHandOver>Hand the cargo over</ST_ContrabandHandOver>
   <ST_ContrabandKeep>Keep the cargo</ST_ContrabandKeep>
-  <ST_ContrabandHandedOver>{0} takes the contraband away.</ST_ContrabandHandedOver>
-  <ST_ContrabandPoliceBackOff>{0} backs off for now, but will not forget.</ST_ContrabandPoliceBackOff>
-  <ST_ContrabandPoliceRaid>{0} comes for the contraband</ST_ContrabandPoliceRaid>
   <ST_ContrabandOwnersRaid>{0} comes for its stolen cargo</ST_ContrabandOwnersRaid>
   <ST_DebugNoContraband>No contraband: one is already running, or there is no hostile faction to own the cargo.</ST_DebugNoContraband>
   <ST_CrusadeTitleWitch>Witch hunt</ST_CrusadeTitleWitch>
@@ -171,7 +152,6 @@ They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandP
   <ST_EnableWanted>Wanted colonist: a faction asks for one of your colonists</ST_EnableWanted>
   <ST_WantedSchedule>Wanted: first after {0} days, cooldown {1} days, mean every {2} days</ST_WantedSchedule>
   <ST_WantedFactors>Wanted: bounty {0} of value, goodwill {1}, hunter raid x{2}</ST_WantedFactors>
-  <ST_ContrabandBuyback>Owners offer to buy back: chance {0}, price {1} of value</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>Caravan battle with an inquisition army: {0} of its strength on the field</ST_CrusadeBattleShare>
   <ST_EnableImperial>Imperial variants (Royalty): orbital strikes, psychic droners, drop pods</ST_EnableImperial>
   <ST_WantedTitle>{0} is wanted</ST_WantedTitle>
@@ -191,10 +171,6 @@ They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandP
   <ST_WantedHuntersTitle>Bounty hunters: {0}</ST_WantedHuntersTitle>
   <ST_WantedHuntersBody>Hunters of {0} came for {1}. They will try to down and carry them away, and will leave when the job is done.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>The hunters of {0} are leaving: the hunt for {1} is over.</ST_HuntersLeaving>
-  <ST_ContrabandBuybackTitle>{0} wants its cargo back</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>A courier of {0} found the {1} you keep. Instead of a raid they offer to buy it back for {2} silver. Refuse and they will come to take it by force.</ST_ContrabandBuybackBody>
-  <ST_ContrabandSellBack>Sell the cargo back (+{0} silver)</ST_ContrabandSellBack>
-  <ST_ContrabandSoldBack>{0} bought its cargo back for {1} silver.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>{0} will take its cargo by force.</ST_ContrabandBuybackRefused>
   <ST_OwnersGotCargo>{0} got its cargo and is leaving.</ST_OwnersGotCargo>
   <ST_AttackCrusade>Attack the inquisition of {0}</ST_AttackCrusade>
@@ -215,4 +191,71 @@ They wait half a day for an answer; silence counts as a refusal.</ST_ContrabandP
   <ST_OutpostInspect>Outpost: grows into a full settlement in {0} days</ST_OutpostInspect>
   <ST_OutpostGrown>{0} ({1}) has grown from an outpost into a full settlement.</ST_OutpostGrown>
   <ST_OutpostSettings>New settlements start as outposts: {0} days to grow (0 = off), defenders and loot {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>Smuggler asks first (old style offer)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>A smuggler calls on the comms: they need to drop a hot cargo near your colony and lie low. It is {0}, worth about {1} silver, stolen from {2} ({3}). {4} hunts it.\n\nAccept, and sealed crates come down now. A police patrol will come for them; the owners will want their share. The smuggler waits half a day for an answer.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Strange chatter</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Your comms pick up broken chatter: a ship is looking for a quiet place to drop something nearby. Whatever it is, someone else is looking for it too.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Unmarked crates</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>{0} sealed unmarked crates came down near your colony. No one claimed them. Look inside before you decide what to do with them.</ST_CratesDroppedBody>
+  <ST_CrateContents>Sealed. Inside: {0} (about {1} silver)</ST_CrateContents>
+  <ST_CrateHunted>Someone is hunting this crate. Opening it now would only make it harder to give back.</ST_CrateHunted>
+  <ST_CrateOpen>Open crate</ST_CrateOpen>
+  <ST_CrateOpenDesc>Break the seal and take the cargo out.</ST_CrateOpenDesc>
+  <ST_CratesYours>No one is looking for the crates any more. They are yours.</ST_CratesYours>
+  <ST_PatrolTitle>Patrol of {0}</ST_PatrolTitle>
+  <ST_PatrolBody>A patrol of {0} ({1} people) has come to seize the smuggled crates. They are not hostile.\n\nLet them take the crates, and relations with them rise by {2}.\n\nAttack them, and {0} turns hostile at once (at least {3} goodwill lost). Keep the crates, and the owners will still want their share.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>attacked a police patrol</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} gives up the search and leaves.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} took all the crates (about {1} silver) and left.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} wants its cargo</ST_CourierTitle>
+  <ST_CourierBody>A courier of {0} found the {1} you keep. They want their half: {2} crates worth about {3} silver. You keep the rest: {4} crates worth about {5} silver.\n\nRefuse, and they will come to take all of it by force.</ST_CourierBody>
+  <ST_CourierGiveHalf>Hand over their half (about {0} silver)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} took its share (about {1} silver). The rest is yours.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>An old contraband affair from an earlier version of Settlement Threats has ended. Whatever was dropped stays with you.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>New raid variants: at least {0} days apart</ST_VariantGap>
+  <ST_EnableTurncoats>Turncoats in big raids</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Turncoats: chance {0} per raid, price x{1} of their value</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Turncoats</ST_TurncoatTitle>
+  <ST_TurncoatBody>Some raiders of {0} are not happy with their share. {1} of them ({2}) call out: for {3} silver they will join your colony. For {4} silver they will just walk away.\n\nThe offer stands for six hours.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Pay {0} silver: they join you</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Pay {0} silver: they leave</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Refuse</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>{0} raiders changed sides for {1} silver.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>{0} raiders took {1} silver and left the fight.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Night saboteurs</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Saboteurs: mean every {0} days, raid points x{1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Saboteurs</ST_SaboteursTitle>
+  <ST_SaboteursBody>Saboteurs of {0} ({1}) have slipped in under cover of night. They are after your power and your stockpiles, and will run once the fire starts.</ST_SaboteursBody>
+  <ST_EnableBlockade>Blockades</ST_EnableBlockade>
+  <ST_BlockadeSettings>Blockade: mean every {0} days, lasts {1} days, raid points x{2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Blockade by {0}</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} demands a toll</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} has set up camp near your colony. No trader or visitor gets through while they hold it.\n\nPay {1} silver and they leave. Otherwise they stay up to {2} days, unless you break them: lose half their people and they run, and a trader caravan comes soon after.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Pay {0} silver</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Refuse</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} took {1} silver and lifts the blockade.</ST_BlockadePaid>
+  <ST_BlockadeBroken>The blockade of {0} is broken. Traders will come again soon.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} lifts the blockade and leaves.</ST_BlockadeLifted>
+  <ST_EnableRansom>Prisoner ransom</ST_EnableRansom>
+  <ST_RansomSettings>Ransom: mean every {0} days, price {1} of the prisoner's value</ST_RansomSettings>
+  <ST_RansomTitle>Ransom for {0}</ST_RansomTitle>
+  <ST_RansomBody>{0} wants {1} back and sends {3} with {2} silver.\n\nAccept, and the messenger leaves the silver and takes {1} home. Relations with {0} rise a little. Refuse, and they may come for {1} by force.</ST_RansomBody>
+  <ST_RansomOptAccept>Accept {0} silver</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Refuse</ST_RansomOptRefuse>
+  <ST_RansomNotReady>the messenger and the prisoner must both be here</ST_RansomNotReady>
+  <ST_RansomPaid>{0} paid {2} silver for {1}.</ST_RansomPaid>
+  <ST_RansomRefused>{0} will not get {1} back: {2}.</ST_RansomRefused>
+  <ST_RansomNo>you refused</ST_RansomNo>
+  <ST_RansomAttacked>you attacked the messenger</ST_RansomAttacked>
+  <ST_RansomRaid>{0} comes for {1}</ST_RansomRaid>
+  <ST_EnableScouts>Scouts</ST_EnableScouts>
+  <ST_ScoutSettings>Scouts: mean every {0} days; raid after a report {1}, raid points x{2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Scouts of {0}</ST_ScoutsTitle>
+  <ST_ScoutsBody>{1} scouts of {0} are watching your colony. Drive them off or kill them before they report back.</ST_ScoutsBody>
+  <ST_ScoutsLost>The scouts of {0} did not report back.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0} raid after a scout report</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Cannot start this event now.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>No room around the crate: some items stay inside. Clear space and open it again.</ST_CrateNoRoom>
+  <ST_VariantGates>Earliest day {0}, cooldown {1} days</ST_VariantGates>
+  <ST_RansomNoExit>{0} cannot walk off the map from here. Open a way out first.</ST_RansomNoExit>
 </LanguageData>

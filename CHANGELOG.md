@@ -1,8 +1,50 @@
 # Changelog / Список изменений
 
-Changes since 0.1.0-hsk (2026-12-10 – 2026-12-13). / Изменения с 0.1.0-hsk (10–13 декабря 2026).
+## 0.4.0-hsk — English
+
+Changes since 0.3.0-hsk (2026-12-13).
+
+### New
+- Raid variants, at most one every 8 days and never right after a demand, contraband or wanted case (all gates in the settings):
+  - Turncoats: a few raiders offer to join for silver, or to leave for half the price.
+  - Saboteurs: a small night group sets fire to power and stockpiles (smashes steel generators until they break), then runs.
+  - Blockade: raiders camp near the colony for up to 4 days; no traders or visitors. Pay the toll or break the camp.
+  - Prisoner ransom: a prisoner's faction sends a messenger with silver for them.
+  - Scouts: a few scouts watch the colony; if they get home, a raid may follow.
+- Contraband reworked into an event: sealed crates and a hint, no warning. Let the police take it, fight the police and give the owners half, or fight both and keep everything.
+- Envoys (messengers, released prisoners, paid turncoats) open your doors and never dig through your walls.
+- Settings window scrolls; earliest day and cooldown sliders for every variant.
+
+### Balance
+- Balance check of every event by game stage: docs/balance-0.4.md.
+
+### Tests
+- New regression tests for all variants and the contraband flow; save/load, pace and live runs.
+
+## 0.4.0-hsk — Русский
+
+Изменения с 0.3.0-hsk (13 декабря 2026).
+
+### Новое
+- Варианты рейдов: не чаще одного раза в 8 дней и не сразу после требования, контрабанды или розыска (все пороги в настройках):
+  - Перебежчики: несколько рейдеров предлагают перейти к вам за серебро или уйти за полцены.
+  - Диверсанты: малая группа ночью поджигает энергосеть и склады (стальные генераторы ломает) и убегает.
+  - Блокада: рейдеры встают лагерем у колонии до 4 дней; торговцы и гости не приходят. Заплатите пошлину или разбейте лагерь.
+  - Выкуп пленника: фракция пленника присылает гонца с серебром.
+  - Разведчики: несколько разведчиков осматривают колонию; если они вернутся домой, может прийти рейд.
+- Контрабанда переделана в событие: запечатанные ящики и подсказка, без предупреждения. Отдайте груз полиции, отбейтесь от полиции и отдайте владельцам половину, или отбейтесь от всех и оставьте всё.
+- Посланники (гонцы, отпущенные пленники, оплаченные перебежчики) открывают ваши двери и не роют стены.
+- Окно настроек прокручивается; у каждого варианта есть ползунки «не раньше дня» и «перерыв».
+
+### Баланс
+- Проверка баланса всех событий по стадиям игры: docs/balance-0.4.md.
+
+### Тесты
+- Новые регрессионные тесты всех вариантов и контрабанды; прогоны сохранения/загрузки, темпа и живой игры.
 
 ## 0.3.0-hsk — English
+
+Changes since 0.1.0-hsk (2026-12-10 – 2026-12-13). / Изменения с 0.1.0-hsk (10–13 декабря 2026).
 
 ### New
 - Outposts: a new faction settlement starts as an outpost (40% defenders and loot, no demands, no new settlements from it) and grows into a full base in 60 days. Both values are in the settings.

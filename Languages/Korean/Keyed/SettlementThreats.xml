@@ -116,35 +116,16 @@
   <ST_EnableContraband>밀수품 투하</ST_EnableContraband>
   <ST_EnableRaidMotives>습격 편지에 습격 동기 표시</ST_EnableRaidMotives>
   <ST_ContrabandSchedule>밀수품: {0}일째부터, 최소 간격 {1}일, 평균 대기 {2}일</ST_ContrabandSchedule>
-  <ST_ContrabandFactors>화물 가치 = 식민지 재산 × {0}. 당국의 요구를 거절하면 우호도 {1} 하락. 습격 점수 × {2}</ST_ContrabandFactors>
+  <ST_ContrabandFactors>화물 가치 = 식민지 재산 × {0}. 순찰대를 공격하면 우호도 {1} 이상 하락. 습격 점수 × {2}</ST_ContrabandFactors>
   <ST_CargoOrgans>장기</ST_CargoOrgans>
   <ST_CargoCybernetics>생체공학 부품</ST_CargoCybernetics>
   <ST_CargoDrugs>약물</ST_CargoDrugs>
   <ST_CargoWeapons>무기</ST_CargoWeapons>
   <ST_ContrabandOfferTitle>밀수업자의 제안</ST_ContrabandOfferTitle>
-  <ST_ContrabandPolice>{0} 세력이 이 화물을 추적하고 있으며, 반환을 요구하러 올 것입니다.</ST_ContrabandPolice>
-  <ST_ContrabandNoPolice>근처에 이 화물을 요구할 법질서 세력은 없습니다.</ST_ContrabandNoPolice>
-  <ST_ContrabandOfferBody>밀수업자가 통신으로 연락했습니다. 뜨거운 화물을 식민지 근처에 떨어뜨리고 한동안 몸을 숨겨야 한다고 합니다. 화물은 {0}, 은 약 {1}개 상당이며 {2} 세력의 {3}에서 훔친 것입니다.
-
-{4} 화물의 주인은 언젠가 반드시 찾아옵니다.
-
-받아들이면 수송 포드가 즉시 떨어지고, 화물은 모두 당신 것이 됩니다. 밀수업자는 반나절 동안 답을 기다립니다.</ST_ContrabandOfferBody>
   <ST_ContrabandAccept>투하를 받아들이기</ST_ContrabandAccept>
   <ST_ContrabandDecline>거절</ST_ContrabandDecline>
   <ST_ContrabandDeclined>밀수업자가 화물을 다른 곳으로 가져갑니다.</ST_ContrabandDeclined>
-  <ST_ContrabandDroppedTitle>밀수품 투하됨</ST_ContrabandDroppedTitle>
-  <ST_ContrabandDroppedBody>밀수업자의 수송 포드가 식민지 근처에 떨어졌습니다: {0}, 은 {1}개 상당. {2} 세력이 되찾으려 할 것입니다.</ST_ContrabandDroppedBody>
-  <ST_ContrabandPoliceTitle>{0} 세력이 화물을 요구함</ST_ContrabandPoliceTitle>
-  <ST_ContrabandPoliceBody>{0} 세력이 도난당한 화물({1})을 식민지까지 추적해 인도를 요구합니다.
-
-넘기면 그들은 고마워하며 평화롭게 돌아가고, {3} 세력은 화물의 행방을 놓칩니다. 가지고 있으면 {0} 세력과의 우호도가 {2} 떨어지며, 그 때문에 적대 관계가 되면 힘으로 빼앗으러 옵니다. 어느 쪽이든 화물을 계속 가지고 있으면 {3} 세력도 찾아옵니다.
-
-답을 반나절 기다리며, 침묵은 거절로 간주됩니다.</ST_ContrabandPoliceBody>
-  <ST_ContrabandHandOver>화물 넘기기</ST_ContrabandHandOver>
   <ST_ContrabandKeep>화물을 그대로 보유</ST_ContrabandKeep>
-  <ST_ContrabandHandedOver>{0} 세력이 밀수품을 가져갔습니다.</ST_ContrabandHandedOver>
-  <ST_ContrabandPoliceBackOff>{0} 세력이 일단 물러나지만, 이 일을 잊지 않습니다.</ST_ContrabandPoliceBackOff>
-  <ST_ContrabandPoliceRaid>{0} 세력이 밀수품을 가지러 옵니다</ST_ContrabandPoliceRaid>
   <ST_ContrabandOwnersRaid>{0} 세력이 도난당한 화물을 가지러 옵니다</ST_ContrabandOwnersRaid>
   <ST_DebugNoContraband>밀수품을 시작할 수 없습니다: 이미 진행 중이거나, 화물의 주인이 될 적대 세력이 없습니다.</ST_DebugNoContraband>
   <ST_CrusadeTitleWitch>마녀사냥</ST_CrusadeTitleWitch>
@@ -171,7 +152,6 @@
   <ST_EnableWanted>수배된 정착민: 세력이 정착민 한 명을 넘기라고 요구함</ST_EnableWanted>
   <ST_WantedSchedule>수배: {0}일째부터, 최소 간격 {1}일, 평균 대기 {2}일</ST_WantedSchedule>
   <ST_WantedFactors>수배: 현상금은 가치의 {0}, 우호도 {1}, 사냥꾼 습격 점수 × {2}</ST_WantedFactors>
-  <ST_ContrabandBuyback>주인의 재구매 제안: 확률 {0}, 가격은 가치의 {1}</ST_ContrabandBuyback>
   <ST_CrusadeBattleShare>이단심문군과의 상단 전투: 전장에 나오는 병력은 전체 전력의 {0}</ST_CrusadeBattleShare>
   <ST_EnableImperial>제국식 변형 (Royalty): 궤도 폭격, 정신 파동 발신기, 수송 포드</ST_EnableImperial>
   <ST_WantedTitle>{0} 수배 중</ST_WantedTitle>
@@ -191,10 +171,6 @@
   <ST_WantedHuntersTitle>현상금 사냥꾼: {0}</ST_WantedHuntersTitle>
   <ST_WantedHuntersBody>{0} 세력의 사냥꾼들이 {1}을(를) 잡으러 왔습니다. 쓰러뜨려 데려가려 하며, 목적을 이루면 떠납니다.</ST_WantedHuntersBody>
   <ST_HuntersLeaving>{0} 세력의 사냥꾼들이 떠납니다: {1}에 대한 추적이 끝났습니다.</ST_HuntersLeaving>
-  <ST_ContrabandBuybackTitle>{0} 세력이 화물을 되찾으려 함</ST_ContrabandBuybackTitle>
-  <ST_ContrabandBuybackBody>{0} 세력의 전령이 당신이 가진 화물({1})을 찾아냈습니다. 습격 대신 은 {2}개에 되사겠다고 제안합니다. 거절하면 힘으로 빼앗으러 옵니다.</ST_ContrabandBuybackBody>
-  <ST_ContrabandSellBack>화물을 되팔기 (+은 {0}개)</ST_ContrabandSellBack>
-  <ST_ContrabandSoldBack>{0} 세력이 은 {1}개에 자기 화물을 되사갔습니다.</ST_ContrabandSoldBack>
   <ST_ContrabandBuybackRefused>{0} 세력이 힘으로 화물을 빼앗으러 옵니다.</ST_ContrabandBuybackRefused>
   <ST_OwnersGotCargo>{0} 세력이 자기 화물을 되찾아 물러납니다.</ST_OwnersGotCargo>
   <ST_AttackCrusade>{0} 세력의 이단심문군 공격</ST_AttackCrusade>
@@ -215,4 +191,71 @@
   <ST_OutpostInspect>전초기지: {0}일 후 완전한 정착지가 됩니다</ST_OutpostInspect>
   <ST_OutpostGrown>{0}({1})이(가) 전초기지에서 완전한 정착지로 성장했습니다.</ST_OutpostGrown>
   <ST_OutpostSettings>새 정착지는 전초기지로 시작: 성장 {0}일 (0 = 끔), 수비대와 전리품 {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>밀수업자가 먼저 묻기 (예전 방식의 제안)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>밀수업자가 통신으로 연락했습니다. 뜨거운 화물을 식민지 근처에 떨어뜨리고 한동안 몸을 숨겨야 한다고 합니다. 화물은 {0}, 은 약 {1}개 상당이며 {2}({3})에서 훔친 것입니다. {4} 세력이 이 화물을 쫓고 있습니다.\n\n받아들이면 밀봉된 상자가 지금 떨어집니다. 경찰 순찰대가 상자를 가지러 오고, 주인도 자기 몫을 요구할 것입니다. 밀수업자는 반나절 동안 답을 기다립니다.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>수상한 교신</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>통신에 끊긴 교신이 잡힙니다. 어떤 배가 근처에 무언가를 떨어뜨릴 조용한 장소를 찾고 있습니다. 그게 무엇이든, 그것을 찾는 자가 또 있습니다.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>표식 없는 상자</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>표식 없이 밀봉된 상자 {0}개가 식민지 근처에 떨어졌습니다. 주인을 자처하는 자는 없습니다. 어떻게 할지 정하기 전에 안을 들여다보십시오.</ST_CratesDroppedBody>
+  <ST_CrateContents>밀봉됨. 내용물: {0} (은 약 {1}개)</ST_CrateContents>
+  <ST_CrateHunted>누군가 이 상자를 쫓고 있습니다. 지금 열면 돌려주기가 더 어려워질 뿐입니다.</ST_CrateHunted>
+  <ST_CrateOpen>상자 열기</ST_CrateOpen>
+  <ST_CrateOpenDesc>봉인을 뜯고 화물을 꺼냅니다.</ST_CrateOpenDesc>
+  <ST_CratesYours>이제 아무도 상자를 찾지 않습니다. 상자는 당신 것입니다.</ST_CratesYours>
+  <ST_PatrolTitle>{0}의 순찰대</ST_PatrolTitle>
+  <ST_PatrolBody>{0} 세력의 순찰대({1}명)가 밀수된 상자를 압수하러 왔습니다. 적대적이지 않습니다.\n\n상자를 넘기면 그들과의 관계가 {2} 올라갑니다.\n\n공격하면 {0} 세력은 즉시 적대하게 됩니다(우호도 최소 {3} 하락). 상자를 계속 가지고 있으면 주인도 자기 몫을 요구할 것입니다.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>경찰 순찰대를 공격함</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} 세력이 수색을 포기하고 떠납니다.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} 세력이 상자를 모두(은 약 {1}개 상당) 가지고 떠났습니다.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} 세력이 화물을 요구함</ST_CourierTitle>
+  <ST_CourierBody>{0} 세력의 전령이 당신이 가진 {1}을(를) 찾아냈습니다. 그들은 절반을 원합니다: 상자 {2}개, 은 약 {3}개 상당. 나머지는 당신 것입니다: 상자 {4}개, 은 약 {5}개 상당.\n\n거절하면 힘으로 전부 빼앗으러 옵니다.</ST_CourierBody>
+  <ST_CourierGiveHalf>그들의 몫 넘기기 (은 약 {0}개)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} 세력이 자기 몫(은 약 {1}개)을 가져갔습니다. 나머지는 당신 것입니다.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>예전 버전 Settlement Threats의 오래된 밀수 사건이 끝났습니다. 투하된 것은 모두 당신에게 남습니다.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>새 습격 변형: 최소 {0}일 간격</ST_VariantGap>
+  <ST_EnableTurncoats>대규모 습격의 변절자</ST_EnableTurncoats>
+  <ST_TurncoatSettings>변절자: 습격당 확률 {0}, 값은 가치의 ×{1}</ST_TurncoatSettings>
+  <ST_TurncoatTitle>변절자</ST_TurncoatTitle>
+  <ST_TurncoatBody>{0} 세력의 습격자 일부가 자기 몫에 불만을 품었습니다. 그중 {1}명({2})이 외칩니다: 은 {3}개를 주면 식민지에 합류하고, 은 {4}개를 주면 그냥 물러나겠다고 합니다.\n\n제안은 여섯 시간 동안 유효합니다.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>은 {0}개 지불: 합류시키기</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>은 {0}개 지불: 물러나게 하기</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>거절</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>습격자 {0}명이 은 {1}개를 받고 편을 바꿨습니다.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>습격자 {0}명이 은 {1}개를 받고 전투에서 빠졌습니다.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>야간 파괴 공작원</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>파괴 공작원: 평균 {0}일마다, 습격 점수 × {1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>파괴 공작원</ST_SaboteursTitle>
+  <ST_SaboteursBody>{0} 세력의 파괴 공작원({1})이 밤의 어둠을 타고 숨어들었습니다. 전력 설비와 창고를 노리며, 불이 붙으면 곧 달아납니다.</ST_SaboteursBody>
+  <ST_EnableBlockade>봉쇄</ST_EnableBlockade>
+  <ST_BlockadeSettings>봉쇄: 평균 {0}일마다, {1}일간 지속, 습격 점수 × {2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>{0}의 봉쇄</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} 세력이 통행료를 요구함</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} 세력이 식민지 근처에 진을 쳤습니다. 그들이 버티는 동안 상인도 방문객도 들어오지 못합니다.\n\n은 {1}개를 내면 떠납니다. 그러지 않으면 최대 {2}일간 머무릅니다. 다만 무너뜨릴 수는 있습니다: 인원의 절반을 잃으면 달아나고, 얼마 뒤 상인 상단이 찾아옵니다.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>은 {0}개 지불</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>거절</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} 세력이 은 {1}개를 받고 봉쇄를 풉니다.</ST_BlockadePaid>
+  <ST_BlockadeBroken>{0} 세력의 봉쇄가 무너졌습니다. 곧 상인들이 다시 찾아옵니다.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} 세력이 봉쇄를 풀고 떠납니다.</ST_BlockadeLifted>
+  <ST_EnableRansom>수감자 몸값</ST_EnableRansom>
+  <ST_RansomSettings>몸값: 평균 {0}일마다, 값은 수감자 가치의 {1}</ST_RansomSettings>
+  <ST_RansomTitle>{0}의 몸값</ST_RansomTitle>
+  <ST_RansomBody>{0} 세력이 {1}을(를) 돌려받고자 은 {2}개를 든 {3}을(를) 보냈습니다.\n\n받아들이면 전령이 은을 남기고 {1}을(를) 데려갑니다. {0} 세력과의 관계도 조금 좋아집니다. 거절하면 힘으로 {1}을(를) 데려가려 할 수 있습니다.</ST_RansomBody>
+  <ST_RansomOptAccept>은 {0}개 받기</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>거절</ST_RansomOptRefuse>
+  <ST_RansomNotReady>전령과 수감자가 모두 여기에 있어야 합니다</ST_RansomNotReady>
+  <ST_RansomPaid>{0} 세력이 {1}의 몸값으로 은 {2}개를 지불했습니다.</ST_RansomPaid>
+  <ST_RansomRefused>{0} 세력은 {1}을(를) 돌려받지 못합니다: {2}.</ST_RansomRefused>
+  <ST_RansomNo>거절함</ST_RansomNo>
+  <ST_RansomAttacked>전령을 공격함</ST_RansomAttacked>
+  <ST_RansomRaid>{0} 세력이 {1}을(를) 데리러 옵니다</ST_RansomRaid>
+  <ST_EnableScouts>정찰병</ST_EnableScouts>
+  <ST_ScoutSettings>정찰병: 평균 {0}일마다. 보고 후 습격 확률 {1}, 습격 점수 × {2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>{0}의 정찰병</ST_ScoutsTitle>
+  <ST_ScoutsBody>{0} 세력의 정찰병 {1}명이 식민지를 살피고 있습니다. 보고하러 돌아가기 전에 쫓아내거나 죽이십시오.</ST_ScoutsBody>
+  <ST_ScoutsLost>{0} 세력의 정찰병들이 보고하러 돌아가지 못했습니다.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: 정찰 보고 후의 습격</ST_ScoutsRaid>
+  <ST_DebugNoVariant>지금은 이 사건을 시작할 수 없습니다.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>상자 주변에 공간이 없어 일부 물건이 안에 남았습니다. 공간을 비우고 다시 여십시오.</ST_CrateNoRoom>
+  <ST_VariantGates>최소 {0}일차부터, 재사용 대기 {1}일</ST_VariantGates>
+  <ST_RansomNoExit>{0}이(가) 여기서 지도를 벗어날 수 없습니다. 먼저 나갈 길을 여세요.</ST_RansomNoExit>
 </LanguageData>
