@@ -113,6 +113,10 @@ namespace SettlementThreats
 			s.variantGapDays = Mathf.Round(l.Slider(s.variantGapDays, 0f, 60f));
 			l.Label("ST_EventMtb".Translate(s.eventMtbDays.ToString("F0")));
 			s.eventMtbDays = Mathf.Round(l.Slider(s.eventMtbDays, 1f, 60f));
+			l.Label("ST_PhoebeFactor".Translate(s.phoebeFactor.ToString("F1")));
+			s.phoebeFactor = Mathf.Round(l.Slider(s.phoebeFactor, 1f, 3f) * 10f) / 10f;
+			l.Label("ST_StoryThreatGap".Translate(s.storyThreatGapDays.ToString("F0")));
+			s.storyThreatGapDays = Mathf.Round(l.Slider(s.storyThreatGapDays, 0f, 15f));
 			l.CheckboxLabeled("ST_EnableTurncoats".Translate(), ref s.turncoatsEnabled);
 			l.Label("ST_TurncoatSettings".Translate(s.turncoatChance.ToString("P0"), s.turncoatPriceFactor.ToString("F2")));
 			s.turncoatChance = l.Slider(s.turncoatChance, 0f, 0.5f);
@@ -213,6 +217,8 @@ namespace SettlementThreats
 		public bool contrabandAsk = false;
 		public float variantGapDays = 20f;
 		public float eventMtbDays = 5f;
+		public float phoebeFactor = 1.5f;
+		public float storyThreatGapDays = 3f;
 		public bool turncoatsEnabled = true;
 		public float turncoatChance = 0.12f;
 		public float turncoatPriceFactor = 1.1f;
@@ -300,6 +306,8 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref contrabandAsk, "contrabandAsk", false);
 			Scribe_Values.Look(ref variantGapDays, "variantGapDays", 20f);
 			Scribe_Values.Look(ref eventMtbDays, "eventMtbDays", 5f);
+			Scribe_Values.Look(ref phoebeFactor, "phoebeFactor", 1.5f);
+			Scribe_Values.Look(ref storyThreatGapDays, "storyThreatGapDays", 3f);
 			Scribe_Values.Look(ref turncoatsEnabled, "turncoatsEnabled", true);
 			Scribe_Values.Look(ref turncoatChance, "turncoatChance", 0.12f);
 			Scribe_Values.Look(ref turncoatPriceFactor, "turncoatPriceFactor", 1.1f);

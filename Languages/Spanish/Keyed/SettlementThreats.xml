@@ -214,6 +214,8 @@ Puedes seguir su avance en el mapa del mundo.</ST_CrusadeBody>
   <ST_ContrabandLegacyEnded>Un viejo asunto de contrabando de una versión anterior de Settlement Threats ha terminado. Lo que se lanzó se queda contigo.</ST_ContrabandLegacyEnded>
   <ST_VariantGap>Todos los eventos del mod: al menos {0} días entre ellos</ST_VariantGap>
   <ST_EventMtb>Tras el intervalo, llega un evento en unos {0} días; el tipo se elige al azar, y un tipo con media menor llega más a menudo</ST_EventMtb>
+  <ST_PhoebeFactor>Narradora Phoebe: el intervalo y la media son {0}× más largos</ST_PhoebeFactor>
+  <ST_StoryThreatGap>Tras una incursión u otra gran amenaza del narrador, el mod espera {0} días</ST_StoryThreatGap>
   <ST_EnableTurncoats>Desertores en los asaltos grandes</ST_EnableTurncoats>
   <ST_TurncoatSettings>Desertores: probabilidad {0} por asalto, precio × {1} de su valor</ST_TurncoatSettings>
   <ST_TurncoatTitle>Desertores</ST_TurncoatTitle>

@@ -214,6 +214,8 @@ You can follow it on the world map.</ST_CrusadeBody>
   <ST_ContrabandLegacyEnded>An old contraband affair from an earlier version of Settlement Threats has ended. Whatever was dropped stays with you.</ST_ContrabandLegacyEnded>
   <ST_VariantGap>Any events of this mod: at least {0} days apart</ST_VariantGap>
   <ST_EventMtb>After the gap one event comes in about {0} days; the kind is picked at random, a kind with a shorter mean comes more often</ST_EventMtb>
+  <ST_PhoebeFactor>Phoebe storyteller: the gap and the mean are {0}× longer</ST_PhoebeFactor>
+  <ST_StoryThreatGap>After a storyteller raid or other big threat the mod waits {0} days</ST_StoryThreatGap>
   <ST_EnableTurncoats>Turncoats in big raids</ST_EnableTurncoats>
   <ST_TurncoatSettings>Turncoats: chance {0} per raid, price x{1} of their value</ST_TurncoatSettings>
   <ST_TurncoatTitle>Turncoats</ST_TurncoatTitle>

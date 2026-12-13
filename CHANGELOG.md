@@ -1,5 +1,29 @@
 # Changelog / Список изменений
 
+## 0.4.2-hsk — English
+
+Changes since 0.4.1-hsk (2026-12-13). The mod now follows the storyteller and the difficulty.
+
+### Changed
+- Peaceful difficulty (no big threats): the mod starts no threats of its own: no tribute demands, contraband, wanted cases, saboteurs, blockades, scouts or inquisition. Only the peaceful prisoner ransom offer can still come. Events already running end as before.
+- Phoebe: the gap between mod events and the director's mean are 1.5× longer (about one event every 37 days). A new slider sets the factor. Cassandra, Randy and modded storytellers keep the base pace.
+- After a storyteller raid or other big threat the mod waits at least 3 days before its own event (new slider, 0–15 days), so a mod event no longer lands on the same day as the storyteller's raid.
+
+### Fixed
+- Before, the mod ignored the storyteller: on Peaceful it still sent raids, and its events could come right after a storyteller raid.
+
+## 0.4.2-hsk — Русский
+
+Изменения с 0.4.1-hsk (13 декабря 2026). Мод теперь учитывает рассказчика и сложность.
+
+### Изменено
+- Мирная сложность (без крупных угроз): мод не запускает свои угрозы — ни дани, ни контрабанды, ни розыска, ни диверсантов, ни блокады, ни разведчиков, ни инквизиции. Может прийти только мирное предложение выкупа пленника. Уже идущие события заканчиваются как раньше.
+- Фиби: пауза между событиями мода и средний срок режиссёра в 1.5 раза длиннее (примерно одно событие раз в 37 дней). Коэффициент задаётся новым ползунком. Кассандра, Рэнди и рассказчики из модов — базовый темп.
+- После рейда или другой крупной угрозы рассказчика мод ждёт не меньше 3 дней до своего события (новый ползунок, 0–15 дней), чтобы событие мода не приходило в один день с рейдом рассказчика.
+
+### Исправлено
+- Раньше мод не учитывал рассказчика: на мирной сложности он всё равно присылал рейды, а его события могли прийти сразу после рейда рассказчика.
+
 ## 0.4.1-hsk — English
 
 Changes since 0.4.0-hsk (2026-12-13). Mod events come about half as often.

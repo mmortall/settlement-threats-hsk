@@ -60,7 +60,7 @@ namespace SettlementThreats
 			Variants.Tick(now);
 			WantedColonist.Tick(now);
 			TryEvent(now);
-			if (st.crusadesEnabled && CanCrusadeNow(now) && Rand.MTBEventOccurs(st.crusadeMtbDays, GenDate.TicksPerDay, CheckInterval))
+			if (st.crusadesEnabled && BigThreatsAllowed() && CanCrusadeNow(now) && Rand.MTBEventOccurs(st.crusadeMtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
 				Crusades.Start(Candidates.MainHome());
 			}
@@ -81,11 +81,28 @@ namespace SettlementThreats
 
 		// The event director: player-facing events come one at a time. After the gap (variantGapDays) one roll with
 		// mean eventMtbDays; then a kind is picked among those allowed now, weighted 1/its mean days, so a kind with a
-		// shorter mean comes more often. If the pick cannot start, the next one is tried.
+		// shorter mean comes more often. If the pick cannot start, the next one is tried. The storyteller: Peaceful (no big threats) leaves only the peaceful ransom offer; Phoebe makes the gap and the
+		// mean StorytellerFactor times longer; a storyteller big threat holds the director for storyThreatGapDays.
 		private void TryEvent(int now)
 		{
 			Settings st = SettlementThreatsMod.Settings;
-			if (!Variants.GapOk(now) || !Rand.MTBEventOccurs(st.eventMtbDays, GenDate.TicksPerDay, CheckInterval)) { return; }
+			if (!Variants.GapOk(now) || !Rand.MTBEventOccurs(st.eventMtbDays * StorytellerFactor(), GenDate.TicksPerDay, CheckInterval)) { return; }
+			float since = DaysSinceStoryThreat(now);
+			if (since < st.storyThreatGapDays) { Log($"director: storyteller big threat {since:F1} days ago, waiting"); return; }
+			List<EventPick> picks = DirectorPicks(now);
+			while (picks.Count > 0)
+			{
+				EventPick pick = picks.RandomElementByWeight(x => x.weight);
+				if (pick.start()) { Log($"director: {pick.name}"); return; }
+				Log($"director: {pick.name} could not start");
+				picks.Remove(pick);
+			}
+		}
+
+		// The kinds the director may start now. Peaceful keeps only the ransom offer. Public for tests.
+		public List<EventPick> DirectorPicks(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
 			var picks = new List<EventPick>();
 			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now))
 			{
@@ -100,13 +117,24 @@ namespace SettlementThreats
 				picks.Add(new EventPick { name = "wanted", weight = 1f / st.wantedMtbDays, start = () => WantedColonist.TryStart(null, null) });
 			}
 			Variants.AddPicks(now, picks);
-			while (picks.Count > 0)
+			if (!BigThreatsAllowed()) { picks.RemoveAll(x => x.name != "ransom"); }
+			return picks;
+		}
+
+		public static bool BigThreatsAllowed() => Find.Storyteller?.difficulty?.allowBigThreats != false;
+
+		// Phoebe gives longer quiet spells; other storytellers (modded ones too) keep the base pace.
+		public static float StorytellerFactor() => Find.Storyteller?.def?.defName == "Phoebe" ? SettlementThreatsMod.Settings.phoebeFactor : 1f;
+
+		// Raids the mod starts itself bypass the storyteller, so they are not counted here: only the storyteller's own.
+		public static float DaysSinceStoryThreat(int now)
+		{
+			int last = -1;
+			foreach (Map m in Find.Maps)
 			{
-				EventPick pick = picks.RandomElementByWeight(x => x.weight);
-				if (pick.start()) { Log($"director: {pick.name}"); return; }
-				Log($"director: {pick.name} could not start");
-				picks.Remove(pick);
+				if (m.IsPlayerHome && m.storyState != null) { last = Mathf.Max(last, m.storyState.LastThreatBigTick); }
 			}
+			return last < 0 ? 9999f : (now - last) / (float)GenDate.TicksPerDay;
 		}
 
 		public bool CanDemandNow(int now)

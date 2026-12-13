@@ -191,7 +191,7 @@ namespace SettlementThreats
 		// (saboteurs, blockade, ransom, scouts) all start it and all wait for it, variantGapDays apart.
 		public static void MarkMajor() { if (Data != null) { Data.lastMajorTick = Find.TickManager.TicksGame; } }
 
-		public static bool GapOk(int now) => Data != null && now - Data.lastMajorTick >= SettlementThreatsMod.Settings.variantGapDays * GenDate.TicksPerDay;
+		public static bool GapOk(int now) => Data != null && now - Data.lastMajorTick >= SettlementThreatsMod.Settings.variantGapDays * ThreatsComponent.StorytellerFactor() * GenDate.TicksPerDay;
 
 		public static bool HasCombatGroup(Faction f) => f?.def.pawnGroupMakers?.Any(g => g.kindDef == PawnGroupKindDefOf.Combat) == true;
 

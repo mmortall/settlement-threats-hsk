@@ -214,6 +214,8 @@
   <ST_ContrabandLegacyEnded>Давню історію з контрабандою з попередньої версії Settlement Threats завершено. Усе, що було скинуто, залишається вам.</ST_ContrabandLegacyEnded>
   <ST_VariantGap>Події мода: не частіше ніж раз на {0} дн.</ST_VariantGap>
   <ST_EventMtb>Після паузи подія приходить в середньому через {0} дн.; вид обирається випадково, вид із меншим середнім приходить частіше</ST_EventMtb>
+  <ST_PhoebeFactor>Оповідачка Фібі: пауза й середній строк у {0} раза довші</ST_PhoebeFactor>
+  <ST_StoryThreatGap>Після рейду чи іншої великої загрози оповідача мод чекає {0} дн.</ST_StoryThreatGap>
   <ST_EnableTurncoats>Перебіжчики у великих рейдах</ST_EnableTurncoats>
   <ST_TurncoatSettings>Перебіжчики: шанс {0} на рейд, ціна ×{1} від їхньої вартості</ST_TurncoatSettings>
   <ST_TurncoatTitle>Перебіжчики</ST_TurncoatTitle>
