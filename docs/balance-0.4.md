@@ -157,3 +157,37 @@ Reading: one mod event every ~12–14 days from year 2, never two variants withi
 ~110 and no inquisition before the last year of the run. The estimate in section 3 (~5.6/yr mid) is close; the
 measurement is a bit lower. Saboteurs are the most frequent variant late (1.1/yr, 1.7 in one year); watch it in
 player feedback before changing. Three replicas are a small sample.
+
+## 6. 0.4.1: event director (pace run p, 2026-12-13)
+
+Owner feedback on section 5: one event every 12–14 days is too much on top of everything else the player gets
+(storyteller, other mods). Also, section 5's "gap for all mod events" was only partly true: demands, contraband and
+wanted cases started the gap but did not wait for it.
+
+Change (source: `Source/ThreatsComponent.cs` `TryEvent`, `Source/Variants.cs` `AddPicks`): one director for every
+player-facing event. After the gap (`variantGapDays` 20) one roll with mean `eventMtbDays` 5; then a kind is
+picked among those allowed now (earliest day, cooldown, nothing of that kind running), weighted 1/its mean days;
+if it cannot start, the next is tried. A first try with one shared gap and independent rolls cut the pace but
+crowded out contraband and wanted cases (0–0.1/yr), because the open window is short and kinds that often fail
+to start lost their retries; the director fixed that. Scouts and ransom moved to day 30: alone in the early game,
+each took the first event of most colonies.
+
+Pace run p, 8 colonies × 6 years, 172 events, 0 errors (`S:\AgentWork\temp\st\pace-041.txt`):
+
+| Event | Early (y1) | Mid (y2–3) | Late (y4–6) |
+|---|---|---|---|
+| Tribute demand | 0 | 0.35 | 0.47 |
+| Problem (after a refusal) | 0 | 0.1 | 0.2 |
+| Contraband | 0.1 | 0.1 | 0.17 |
+| Wanted colonist | 0 | 0.15 | 0 |
+| Inquisition | 0 | 0 | 0.07 |
+| Saboteurs | 0.9 | 0.5 | 0.53 |
+| Blockade | 0.2 | 0.35 | 0.4 |
+| Ransom | 0.1 | 0.3 | 0.33 |
+| Scouts | 0.5 | 0.4 | 0.43 |
+| **All player-facing (no problems)** | **1.8** | **2.15** | **2.4** |
+
+Reading: about one mod event every 25–30 days, never two within 20 days; first event on day 23–120. Per-kind
+numbers are noisy: across three runs that day, wanted cases ranged 0–0.6/yr. Contraband stays low in the
+simulation because many generated worlds have no lawful faction to send the patrol (debug log
+`contraband: no lawful faction`), so it fails to start and the director picks another kind.

@@ -187,8 +187,8 @@ namespace SettlementThreats
 
 		public static bool ValidHome(Map map) => map != null && Find.Maps.Contains(map) && map.IsPlayerHome;
 
-		// One major variant (saboteurs, blockade, ransom, scouts) at a time, variantGapDays apart. A tribute demand,
-		// contraband or wanted case also starts the gap, so variants do not pile onto them.
+		// One gap for every player-facing mod event: a tribute demand, contraband, a wanted case and the variants
+		// (saboteurs, blockade, ransom, scouts) all start it and all wait for it, variantGapDays apart.
 		public static void MarkMajor() { if (Data != null) { Data.lastMajorTick = Find.TickManager.TicksGame; } }
 
 		public static bool GapOk(int now) => Data != null && now - Data.lastMajorTick >= SettlementThreatsMod.Settings.variantGapDays * GenDate.TicksPerDay;
@@ -338,17 +338,32 @@ namespace SettlementThreats
 			Saboteurs.Tick(now);
 			Blockade.Tick(now);
 			Ransom.Tick(now);
+		}
 
+		// The variants the event director may pick now (ThreatsComponent.TryEvent); each kind keeps its earliest day and cooldown.
+		public static void AddPicks(int now, List<ThreatsComponent.EventPick> picks)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			VariantsData d = Data;
 			Map home = Candidates.MainHome();
-			if (home == null || !GapOk(now)) { return; }
+			if (d == null || home == null) { return; }
 			float days = GenDate.DaysPassedSinceSettleFloat;
-			const int check = 2500;
-			if (st.blockadeEnabled && d.blockade == null && days >= st.blockadeMinDays && now - d.lastBlockadeTick >= st.blockadeCooldownDays * GenDate.TicksPerDay
-				&& Rand.MTBEventOccurs(st.blockadeMtbDays, GenDate.TicksPerDay, check)) { Blockade.TryStart(home, null); return; }
-			if (st.ransomEnabled && d.ransom == null && days >= st.ransomMinDays && now - d.lastRansomTick >= st.ransomCooldownDays * GenDate.TicksPerDay
-				&& Rand.MTBEventOccurs(st.ransomMtbDays, GenDate.TicksPerDay, check)) { Ransom.TryStart(home, null); return; }
-			if (st.scoutsEnabled && days >= st.scoutMinDays && now - d.lastScoutTick >= st.scoutCooldownDays * GenDate.TicksPerDay
-				&& Rand.MTBEventOccurs(st.scoutMtbDays, GenDate.TicksPerDay, check)) { Scouts.TryStart(home, null); return; }
+			if (st.saboteursEnabled && d.saboteurTick < 0 && days >= st.saboteurMinDays && now - d.lastSaboteurTick >= st.saboteurCooldownDays * GenDate.TicksPerDay)
+			{
+				picks.Add(new ThreatsComponent.EventPick { name = "saboteurs", weight = 1f / st.saboteurMtbDays, start = () => Saboteurs.TrySchedule(home, null) });
+			}
+			if (st.blockadeEnabled && d.blockade == null && days >= st.blockadeMinDays && now - d.lastBlockadeTick >= st.blockadeCooldownDays * GenDate.TicksPerDay)
+			{
+				picks.Add(new ThreatsComponent.EventPick { name = "blockade", weight = 1f / st.blockadeMtbDays, start = () => Blockade.TryStart(home, null) });
+			}
+			if (st.ransomEnabled && d.ransom == null && days >= st.ransomMinDays && now - d.lastRansomTick >= st.ransomCooldownDays * GenDate.TicksPerDay)
+			{
+				picks.Add(new ThreatsComponent.EventPick { name = "ransom", weight = 1f / st.ransomMtbDays, start = () => Ransom.TryStart(home, null) });
+			}
+			if (st.scoutsEnabled && days >= st.scoutMinDays && now - d.lastScoutTick >= st.scoutCooldownDays * GenDate.TicksPerDay)
+			{
+				picks.Add(new ThreatsComponent.EventPick { name = "scouts", weight = 1f / st.scoutMtbDays, start = () => Scouts.TryStart(home, null) });
+			}
 		}
 
 		public static void EnvoyAttacked(Pawn envoy)
@@ -557,12 +572,7 @@ namespace SettlementThreats
 				Arrive(f, map);
 				return;
 			}
-			if (!st.saboteursEnabled || now < d.nextSaboteurRoll) { return; }
-			d.nextSaboteurRoll = now + GenDate.TicksPerDay;
-			Map home = Candidates.MainHome();
-			if (home == null || GenDate.DaysPassedSinceSettleFloat < st.saboteurMinDays || now - d.lastSaboteurTick < st.saboteurCooldownDays * GenDate.TicksPerDay
-				|| !Variants.GapOk(now) || !Rand.MTBEventOccurs(st.saboteurMtbDays, GenDate.TicksPerDay, GenDate.TicksPerDay)) { return; }
-			TrySchedule(home, null);
+			// A new night is picked by the event director (Variants.AddPicks).
 		}
 
 		// The night after: around 23h plus 0..3 hours, local time.

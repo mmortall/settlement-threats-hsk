@@ -212,7 +212,8 @@ Puedes seguir su avance en el mapa del mundo.</ST_CrusadeBody>
   <ST_CourierGiveHalf>Entregar su mitad (unas {0} de plata)</ST_CourierGiveHalf>
   <ST_CourierTookHalf>{0} se ha llevado su parte (unas {1} de plata). El resto es tuyo.</ST_CourierTookHalf>
   <ST_ContrabandLegacyEnded>Un viejo asunto de contrabando de una versión anterior de Settlement Threats ha terminado. Lo que se lanzó se queda contigo.</ST_ContrabandLegacyEnded>
-  <ST_VariantGap>Nuevas variantes de asalto: al menos {0} días entre ellas</ST_VariantGap>
+  <ST_VariantGap>Todos los eventos del mod: al menos {0} días entre ellos</ST_VariantGap>
+  <ST_EventMtb>Tras el intervalo, llega un evento en unos {0} días; el tipo se elige al azar, y un tipo con media menor llega más a menudo</ST_EventMtb>
   <ST_EnableTurncoats>Desertores en los asaltos grandes</ST_EnableTurncoats>
   <ST_TurncoatSettings>Desertores: probabilidad {0} por asalto, precio × {1} de su valor</ST_TurncoatSettings>
   <ST_TurncoatTitle>Desertores</ST_TurncoatTitle>

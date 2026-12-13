@@ -57,21 +57,9 @@ namespace SettlementThreats
 			foreach (Problem p in problems.ToList()) { TickProblem(p, now); }
 			TickCaptives(now);
 			Contraband.Tick(now);
-			if (st.contrabandEnabled && contraband == null && pending == null && CanContrabandNow(now) && Rand.MTBEventOccurs(st.contrabandMtbDays, GenDate.TicksPerDay, CheckInterval))
-			{
-				Contraband.TryStart(null, null);
-			}
 			Variants.Tick(now);
 			WantedColonist.Tick(now);
-			if (st.wantedEnabled && wanted == null && CanWantedNow(now) && Rand.MTBEventOccurs(st.wantedMtbDays, GenDate.TicksPerDay, CheckInterval))
-			{
-				WantedColonist.TryStart(null, null);
-			}
-
-			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now) && Rand.MTBEventOccurs(st.mtbDays, GenDate.TicksPerDay, CheckInterval))
-			{
-				TryStartDemand(null, null);
-			}
+			TryEvent(now);
 			if (st.crusadesEnabled && CanCrusadeNow(now) && Rand.MTBEventOccurs(st.crusadeMtbDays, GenDate.TicksPerDay, CheckInterval))
 			{
 				Crusades.Start(Candidates.MainHome());
@@ -81,6 +69,43 @@ namespace SettlementThreats
 				nextNewSettlementCheck = now + GenDate.TicksPerDay;
 				Outposts.Tick(outposts);
 				if (Rand.MTBEventOccurs(st.newSettlementDays, GenDate.TicksPerDay, GenDate.TicksPerDay)) { NewSettlements.TryFound(startCounts); }
+			}
+		}
+
+		public class EventPick
+		{
+			public string name;
+			public float weight;
+			public System.Func<bool> start;
+		}
+
+		// The event director: player-facing events come one at a time. After the gap (variantGapDays) one roll with
+		// mean eventMtbDays; then a kind is picked among those allowed now, weighted 1/its mean days, so a kind with a
+		// shorter mean comes more often. If the pick cannot start, the next one is tried.
+		private void TryEvent(int now)
+		{
+			Settings st = SettlementThreatsMod.Settings;
+			if (!Variants.GapOk(now) || !Rand.MTBEventOccurs(st.eventMtbDays, GenDate.TicksPerDay, CheckInterval)) { return; }
+			var picks = new List<EventPick>();
+			if (st.threatsEnabled && pending == null && problems.Count == 0 && CanDemandNow(now))
+			{
+				picks.Add(new EventPick { name = "demand", weight = 1f / st.mtbDays, start = () => TryStartDemand(null, null) });
+			}
+			if (st.contrabandEnabled && contraband == null && pending == null && CanContrabandNow(now))
+			{
+				picks.Add(new EventPick { name = "contraband", weight = 1f / st.contrabandMtbDays, start = () => Contraband.TryStart(null, null) });
+			}
+			if (st.wantedEnabled && wanted == null && CanWantedNow(now))
+			{
+				picks.Add(new EventPick { name = "wanted", weight = 1f / st.wantedMtbDays, start = () => WantedColonist.TryStart(null, null) });
+			}
+			Variants.AddPicks(now, picks);
+			while (picks.Count > 0)
+			{
+				EventPick pick = picks.RandomElementByWeight(x => x.weight);
+				if (pick.start()) { Log($"director: {pick.name}"); return; }
+				Log($"director: {pick.name} could not start");
+				picks.Remove(pick);
 			}
 		}
 

@@ -59,7 +59,7 @@ Refusing a demand turns the settlement into an active problem for **30 days** (o
 
 
 ### 10. Raid Variants
-Small events around raids, at most one major variant every **8 days**, and not right after a tribute demand, contraband or wanted case. Every gate is in the settings.
+Small events around raids. All mod events (tribute demands, contraband, wanted cases, variants) come one at a time: at least **20 days** apart, then one in about 5 days, the kind picked at random. About one mod event every 25–30 days. Every gate is in the settings.
 - **Turncoats** (12% of raids): a few raiders offer to join for silver, or to leave for half the price.
 - **Saboteurs** (day 25+, ~35-day MTB): a small group slips in at night to set fire to power and stockpiles, then runs.
 - **Blockade** (day 40+, ~40-day MTB): raiders camp near the colony for up to 4 days; no trader or visitor gets through. Pay the toll, or break the camp (half of them down) and a trader comes soon after.

@@ -161,7 +161,7 @@ namespace SettlementThreats
 		public static FireBarrage Start(Map map, Faction by, TechLevel tech)
 		{
 			Building target = map.listerBuildings.allBuildingsColonist.Where(b => b.Spawned).RandomElementWithFallback();
-			if (target == null || DefOfs.ST_FireBarrage == null) { return null; }
+			if (target == null || DefOfs.ST_FireBarrage == null) { ThreatsComponent.Log($"fire barrage by {by?.Name} skipped: colony building {target != null}, def {DefOfs.ST_FireBarrage != null}"); return null; }
 			var b = (FireBarrage)ThingMaker.MakeThing(DefOfs.ST_FireBarrage);
 			b.by = by;
 			b.shots = tech <= TechLevel.Medieval ? 8 : tech == TechLevel.Industrial ? 12 : 16;

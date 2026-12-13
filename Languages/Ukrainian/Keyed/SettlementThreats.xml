@@ -212,7 +212,8 @@
   <ST_CourierGiveHalf>Віддати їхню половину (близько {0} од. срібла)</ST_CourierGiveHalf>
   <ST_CourierTookHalf>Фракція «{0}» забрала свою частку (близько {1} од. срібла). Решта ваша.</ST_CourierTookHalf>
   <ST_ContrabandLegacyEnded>Давню історію з контрабандою з попередньої версії Settlement Threats завершено. Усе, що було скинуто, залишається вам.</ST_ContrabandLegacyEnded>
-  <ST_VariantGap>Нові варіанти рейдів: не частіше ніж раз на {0} дн.</ST_VariantGap>
+  <ST_VariantGap>Події мода: не частіше ніж раз на {0} дн.</ST_VariantGap>
+  <ST_EventMtb>Після паузи подія приходить в середньому через {0} дн.; вид обирається випадково, вид із меншим середнім приходить частіше</ST_EventMtb>
   <ST_EnableTurncoats>Перебіжчики у великих рейдах</ST_EnableTurncoats>
   <ST_TurncoatSettings>Перебіжчики: шанс {0} на рейд, ціна ×{1} від їхньої вартості</ST_TurncoatSettings>
   <ST_TurncoatTitle>Перебіжчики</ST_TurncoatTitle>

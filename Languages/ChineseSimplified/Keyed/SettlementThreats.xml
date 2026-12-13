@@ -212,7 +212,8 @@
   <ST_CourierGiveHalf>交出他们的一半（约 {0} 白银）</ST_CourierGiveHalf>
   <ST_CourierTookHalf>{0}取走了自己的那一份（约 {1} 白银）。其余归你。</ST_CourierTookHalf>
   <ST_ContrabandLegacyEnded>来自旧版 Settlement Threats 的一桩走私旧事已经了结。此前空投的东西都归你。</ST_ContrabandLegacyEnded>
-  <ST_VariantGap>新袭击变体：至少间隔 {0} 天</ST_VariantGap>
+  <ST_VariantGap>本模组的所有事件：至少间隔 {0} 天</ST_VariantGap>
+  <ST_EventMtb>间隔结束后，平均 {0} 天内发生一个事件；类型随机选择，平均天数越短的类型越常出现</ST_EventMtb>
   <ST_EnableTurncoats>大规模袭击中的叛变者</ST_EnableTurncoats>
   <ST_TurncoatSettings>叛变者：每次袭击的概率 {0}，价格为其身价的 {1} 倍</ST_TurncoatSettings>
   <ST_TurncoatTitle>叛变者</ST_TurncoatTitle>

@@ -121,7 +121,7 @@ namespace SettlementThreats
 		{
 			Map map = p.map;
 			Building target = map.listerBuildings.allBuildingsColonist.Where(b => b.Spawned).RandomElementWithFallback();
-			if (target == null) { return false; }
+			if (target == null) { ThreatsComponent.Log($"shelling by {p.faction?.Name} skipped: no colony building on {map}"); return false; }
 			TechLevel tech = p.faction.def.techLevel;
 			var b = (Bombardment)GenSpawn.Spawn(ThingDefOf.Bombardment, target.Position, map);
 			if (Imperial(p.faction))

@@ -212,7 +212,8 @@
   <ST_CourierGiveHalf>그들의 몫 넘기기 (은 약 {0}개)</ST_CourierGiveHalf>
   <ST_CourierTookHalf>{0} 세력이 자기 몫(은 약 {1}개)을 가져갔습니다. 나머지는 당신 것입니다.</ST_CourierTookHalf>
   <ST_ContrabandLegacyEnded>예전 버전 Settlement Threats의 오래된 밀수 사건이 끝났습니다. 투하된 것은 모두 당신에게 남습니다.</ST_ContrabandLegacyEnded>
-  <ST_VariantGap>새 습격 변형: 최소 {0}일 간격</ST_VariantGap>
+  <ST_VariantGap>이 모드의 모든 이벤트: 최소 {0}일 간격</ST_VariantGap>
+  <ST_EventMtb>간격 후 평균 {0}일 안에 이벤트 하나가 발생합니다. 종류는 무작위로 고르며, 평균이 짧은 종류일수록 자주 나옵니다</ST_EventMtb>
   <ST_EnableTurncoats>대규모 습격의 변절자</ST_EnableTurncoats>
   <ST_TurncoatSettings>변절자: 습격당 확률 {0}, 값은 가치의 ×{1}</ST_TurncoatSettings>
   <ST_TurncoatTitle>변절자</ST_TurncoatTitle>

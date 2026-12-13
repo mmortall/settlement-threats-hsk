@@ -212,7 +212,8 @@
   <ST_CourierGiveHalf>Отдать их половину (около {0} серебра)</ST_CourierGiveHalf>
   <ST_CourierTookHalf>{0} забрала свою долю (около {1} серебра). Остальное ваше.</ST_CourierTookHalf>
   <ST_ContrabandLegacyEnded>Старая история с контрабандой из прошлой версии Settlement Threats закончена. Всё, что было сброшено, остаётся у вас.</ST_ContrabandLegacyEnded>
-  <ST_VariantGap>Новые варианты набегов: не чаще раза в {0} дн.</ST_VariantGap>
+  <ST_VariantGap>События мода: не чаще раза в {0} дн.</ST_VariantGap>
+  <ST_EventMtb>После паузы событие приходит в среднем через {0} дн.; вид выбирается случайно, вид с меньшим средним приходит чаще</ST_EventMtb>
   <ST_EnableTurncoats>Перебежчики в больших набегах</ST_EnableTurncoats>
   <ST_TurncoatSettings>Перебежчики: шанс {0} на набег, цена x{1} от их стоимости</ST_TurncoatSettings>
   <ST_TurncoatTitle>Перебежчики</ST_TurncoatTitle>

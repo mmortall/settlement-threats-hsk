@@ -1,5 +1,33 @@
 # Changelog / Список изменений
 
+## 0.4.1-hsk — English
+
+Changes since 0.4.0-hsk (2026-12-13). Mod events come about half as often.
+
+### Changed
+- Event director: tribute demands, contraband, wanted cases and the raid variants now come one at a time. After an event the mod waits at least 20 days (was 8, and only for variants), then one event comes in about 5 days; the kind is picked at random among those allowed, a kind with a shorter mean comes more often.
+- Pace: about one mod event every 25–30 days (was 12–14): about 1.8 a year early, 2.2–2.4 later (was 2.6 / 4.7 / 4.9).
+- Rarer variants: saboteurs mean 60 days (was 35), blockade 70 (40), ransom 60 (30), scouts 50 (30); contraband 40 (30), wanted 50 (40). Scouts and ransom not before day 30 (was 10 and 15).
+- New slider for the director's mean days. Saved settings from older versions get the new pacing values once.
+
+### Fixed
+- Contraband and wanted cases were crowded out by other events once they shared one gap; the director gives every kind its share.
+- The debug log says when a shelling or a fire barrage is skipped because the colony has no building.
+
+## 0.4.1-hsk — Русский
+
+Изменения с 0.4.0-hsk (13 декабря 2026). События мода приходят примерно вдвое реже.
+
+### Изменено
+- Режиссёр событий: требования дани, контрабанда, розыск и варианты рейдов идут по одному. После события мод ждёт не меньше 20 дней (было 8 и только для вариантов), затем событие приходит в среднем через 5 дней; вид выбирается случайно среди доступных, вид с меньшим средним — чаще.
+- Темп: примерно одно событие мода раз в 25–30 дней (было 12–14): около 1.8 в год в начале, 2.2–2.4 позже (было 2.6 / 4.7 / 4.9).
+- Варианты реже: диверсанты в среднем 60 дней (было 35), блокада 70 (40), выкуп 60 (30), разведчики 50 (30); контрабанда 40 (30), розыск 50 (40). Разведчики и выкуп не раньше 30-го дня (было 10 и 15).
+- Новый ползунок среднего срока режиссёра. Старые сохранённые настройки один раз получают новые значения темпа.
+
+### Исправлено
+- Контрабанду и розыск вытесняли другие события при общей паузе; режиссёр даёт каждому виду его долю.
+- Отладочный лог пишет, когда обстрел или огненный вал пропущены, потому что у колонии нет построек.
+
 ## 0.4.0-hsk — English
 
 Changes since 0.3.0-hsk (2026-12-13).

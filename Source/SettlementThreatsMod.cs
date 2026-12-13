@@ -110,7 +110,9 @@ namespace SettlementThreats
 			l.CheckboxLabeled("ST_EnableLog".Translate(), ref s.debugLog);
 			l.NewColumn();
 			l.Label("ST_VariantGap".Translate(s.variantGapDays.ToString("F0")));
-			s.variantGapDays = Mathf.Round(l.Slider(s.variantGapDays, 0f, 30f));
+			s.variantGapDays = Mathf.Round(l.Slider(s.variantGapDays, 0f, 60f));
+			l.Label("ST_EventMtb".Translate(s.eventMtbDays.ToString("F0")));
+			s.eventMtbDays = Mathf.Round(l.Slider(s.eventMtbDays, 1f, 60f));
 			l.CheckboxLabeled("ST_EnableTurncoats".Translate(), ref s.turncoatsEnabled);
 			l.Label("ST_TurncoatSettings".Translate(s.turncoatChance.ToString("P0"), s.turncoatPriceFactor.ToString("F2")));
 			s.turncoatChance = l.Slider(s.turncoatChance, 0f, 0.5f);
@@ -187,7 +189,7 @@ namespace SettlementThreats
 		public bool contrabandEnabled = true;
 		public float contrabandMinDays = 20f;
 		public float contrabandCooldownDays = 45f;
-		public float contrabandMtbDays = 30f;
+		public float contrabandMtbDays = 40f;
 		public float contrabandValueFactor = 0.03f;
 		public int contrabandPoliceGoodwill = 50;
 		public float contrabandRaidFactor = 1.2f;
@@ -196,7 +198,7 @@ namespace SettlementThreats
 		public bool wantedEnabled = true;
 		public float wantedMinDays = 30f;
 		public float wantedCooldownDays = 60f;
-		public float wantedMtbDays = 40f;
+		public float wantedMtbDays = 50f;
 		public float wantedBountyFactor = 0.5f;
 		public int wantedGoodwill = 30;
 		public float wantedRaidFactor = 1f;
@@ -209,36 +211,40 @@ namespace SettlementThreats
 		public float outpostGrowDays = 60f;
 		public float outpostDefenderShare = 0.4f;
 		public bool contrabandAsk = false;
-		public float variantGapDays = 8f;
+		public float variantGapDays = 20f;
+		public float eventMtbDays = 5f;
 		public bool turncoatsEnabled = true;
 		public float turncoatChance = 0.12f;
 		public float turncoatPriceFactor = 1.1f;
 		public bool saboteursEnabled = true;
 		public float saboteurMinDays = 25f;
-		public float saboteurMtbDays = 35f;
+		public float saboteurMtbDays = 60f;
 		public float saboteurCooldownDays = 15f;
 		public float saboteurPointsFactor = 0.3f;
 		public bool blockadeEnabled = true;
 		public float blockadeMinDays = 40f;
-		public float blockadeMtbDays = 40f;
+		public float blockadeMtbDays = 70f;
 		public float blockadeCooldownDays = 30f;
 		public float blockadeDays = 4f;
 		public float blockadePointsFactor = 0.7f;
 		public bool ransomEnabled = true;
-		public float ransomMinDays = 15f;
-		public float ransomMtbDays = 30f;
+		public float ransomMinDays = 30f;
+		public float ransomMtbDays = 60f;
 		public float ransomCooldownDays = 20f;
 		public float ransomPriceFactor = 0.65f;
 		public bool scoutsEnabled = true;
-		public float scoutMinDays = 10f;
-		public float scoutMtbDays = 30f;
+		public float scoutMinDays = 30f;
+		public float scoutMtbDays = 50f;
 		public float scoutCooldownDays = 20f;
 		public float scoutRaidChance = 0.5f;
 		public float scoutRaidFactor = 1.1f;
 		public bool debugLog = false;
+		// 2: 0.4.1 pacing (the event director: one gap and one roll for every mod event, rarer variants); older saved values are replaced once.
+		public int settingsVersion = 2;
 
 		public override void ExposeData()
 		{
+			Scribe_Values.Look(ref settingsVersion, "settingsVersion", 0);
 			Scribe_Values.Look(ref threatsEnabled, "threatsEnabled", true);
 			Scribe_Values.Look(ref minDaysPassed, "minDaysPassed", 60f);
 			Scribe_Values.Look(ref minWealth, "minWealth", 150000f);
@@ -270,7 +276,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref contrabandEnabled, "contrabandEnabled", true);
 			Scribe_Values.Look(ref contrabandMinDays, "contrabandMinDays", 20f);
 			Scribe_Values.Look(ref contrabandCooldownDays, "contrabandCooldownDays", 45f);
-			Scribe_Values.Look(ref contrabandMtbDays, "contrabandMtbDays", 30f);
+			Scribe_Values.Look(ref contrabandMtbDays, "contrabandMtbDays", 40f);
 			Scribe_Values.Look(ref contrabandValueFactor, "contrabandValueFactor", 0.03f);
 			Scribe_Values.Look(ref contrabandPoliceGoodwill, "contrabandPoliceGoodwill", 50);
 			Scribe_Values.Look(ref contrabandRaidFactor, "contrabandRaidFactor", 1.2f);
@@ -279,7 +285,7 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref wantedEnabled, "wantedEnabled", true);
 			Scribe_Values.Look(ref wantedMinDays, "wantedMinDays", 30f);
 			Scribe_Values.Look(ref wantedCooldownDays, "wantedCooldownDays", 60f);
-			Scribe_Values.Look(ref wantedMtbDays, "wantedMtbDays", 40f);
+			Scribe_Values.Look(ref wantedMtbDays, "wantedMtbDays", 50f);
 			Scribe_Values.Look(ref wantedBountyFactor, "wantedBountyFactor", 0.5f);
 			Scribe_Values.Look(ref wantedGoodwill, "wantedGoodwill", 30);
 			Scribe_Values.Look(ref wantedRaidFactor, "wantedRaidFactor", 1f);
@@ -292,33 +298,40 @@ namespace SettlementThreats
 			Scribe_Values.Look(ref outpostGrowDays, "outpostGrowDays", 60f);
 			Scribe_Values.Look(ref outpostDefenderShare, "outpostDefenderShare", 0.4f);
 			Scribe_Values.Look(ref contrabandAsk, "contrabandAsk", false);
-			Scribe_Values.Look(ref variantGapDays, "variantGapDays", 8f);
+			Scribe_Values.Look(ref variantGapDays, "variantGapDays", 20f);
+			Scribe_Values.Look(ref eventMtbDays, "eventMtbDays", 5f);
 			Scribe_Values.Look(ref turncoatsEnabled, "turncoatsEnabled", true);
 			Scribe_Values.Look(ref turncoatChance, "turncoatChance", 0.12f);
 			Scribe_Values.Look(ref turncoatPriceFactor, "turncoatPriceFactor", 1.1f);
 			Scribe_Values.Look(ref saboteursEnabled, "saboteursEnabled", true);
 			Scribe_Values.Look(ref saboteurMinDays, "saboteurMinDays", 25f);
-			Scribe_Values.Look(ref saboteurMtbDays, "saboteurMtbDays", 35f);
+			Scribe_Values.Look(ref saboteurMtbDays, "saboteurMtbDays", 60f);
 			Scribe_Values.Look(ref saboteurCooldownDays, "saboteurCooldownDays", 15f);
 			Scribe_Values.Look(ref saboteurPointsFactor, "saboteurPointsFactor", 0.3f);
 			Scribe_Values.Look(ref blockadeEnabled, "blockadeEnabled", true);
 			Scribe_Values.Look(ref blockadeMinDays, "blockadeMinDays", 40f);
-			Scribe_Values.Look(ref blockadeMtbDays, "blockadeMtbDays", 40f);
+			Scribe_Values.Look(ref blockadeMtbDays, "blockadeMtbDays", 70f);
 			Scribe_Values.Look(ref blockadeCooldownDays, "blockadeCooldownDays", 30f);
 			Scribe_Values.Look(ref blockadeDays, "blockadeDays", 4f);
 			Scribe_Values.Look(ref blockadePointsFactor, "blockadePointsFactor", 0.7f);
 			Scribe_Values.Look(ref ransomEnabled, "ransomEnabled", true);
-			Scribe_Values.Look(ref ransomMinDays, "ransomMinDays", 15f);
-			Scribe_Values.Look(ref ransomMtbDays, "ransomMtbDays", 30f);
+			Scribe_Values.Look(ref ransomMinDays, "ransomMinDays", 30f);
+			Scribe_Values.Look(ref ransomMtbDays, "ransomMtbDays", 60f);
 			Scribe_Values.Look(ref ransomCooldownDays, "ransomCooldownDays", 20f);
 			Scribe_Values.Look(ref ransomPriceFactor, "ransomPriceFactor", 0.65f);
 			Scribe_Values.Look(ref scoutsEnabled, "scoutsEnabled", true);
-			Scribe_Values.Look(ref scoutMinDays, "scoutMinDays", 10f);
-			Scribe_Values.Look(ref scoutMtbDays, "scoutMtbDays", 30f);
+			Scribe_Values.Look(ref scoutMinDays, "scoutMinDays", 30f);
+			Scribe_Values.Look(ref scoutMtbDays, "scoutMtbDays", 50f);
 			Scribe_Values.Look(ref scoutCooldownDays, "scoutCooldownDays", 20f);
 			Scribe_Values.Look(ref scoutRaidChance, "scoutRaidChance", 0.5f);
 			Scribe_Values.Look(ref scoutRaidFactor, "scoutRaidFactor", 1.1f);
 			Scribe_Values.Look(ref debugLog, "debugLog", false);
+			if (Scribe.mode == LoadSaveMode.LoadingVars && settingsVersion < 2)
+			{
+				variantGapDays = 20f; saboteurMtbDays = 60f; blockadeMtbDays = 70f; ransomMtbDays = 60f; scoutMtbDays = 50f;
+				contrabandMtbDays = 40f; wantedMtbDays = 50f; eventMtbDays = 5f; scoutMinDays = 30f; ransomMinDays = 30f;
+				settingsVersion = 2;
+			}
 		}
 	}
 }
