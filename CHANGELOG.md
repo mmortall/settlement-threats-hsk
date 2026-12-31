@@ -1,5 +1,25 @@
 # Changelog / Список изменений
 
+## 0.4.3-hsk — English
+
+Changes since 0.4.2-hsk (2026-12-31). Shelling no longer levels a base.
+
+### Changed
+- A shelling is now one or two shells instead of 4–12 (the imperial orbital salvo too).
+- Each shell does a third of the former damage: with Combat Extended 182 instead of 546.
+- Under overhead mountain a shell no longer explodes inside. It acts like an earthquake: the ground shakes, dust and rubble fall, a few buildings nearby crack (8–16 hit points, never destroyed), people stagger and may get a light bruise. An explosion outside does not reach the rooms under the mountain next to it.
+- A shelling already in progress in an older save follows the new rules and ends after its first shell.
+
+## 0.4.3-hsk — Русский
+
+Изменения с 0.4.2-hsk (31 декабря 2026). Обстрел больше не разносит базу.
+
+### Изменено
+- За один обстрел прилетает один-два снаряда вместо 4–12 (орбитальный залп Империи тоже).
+- Урон каждого снаряда втрое меньше: с Combat Extended 182 вместо 546.
+- Под толщей горы снаряд больше не взрывается внутри. Он действует как землетрясение: трясёт, сыплются пыль и щебень, несколько построек рядом трескаются (8–16 прочности, никогда не разрушаются), люди шатаются и могут получить лёгкий ушиб. Взрыв снаружи не задевает соседние помещения под горой.
+- Обстрел, уже идущий в старом сохранении, подчиняется новым правилам и кончается после первого снаряда.
+
 ## 0.4.2-hsk — English
 
 Changes since 0.4.1-hsk (2026-12-13). The mod now follows the storyteller and the difficulty.

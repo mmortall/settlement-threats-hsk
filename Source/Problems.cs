@@ -116,7 +116,7 @@ namespace SettlementThreats
 			}
 		}
 
-		// Off-map fire: a short bombardment on a random colony building, scaled by the faction's tech level.
+		// Off-map fire: one or two shells near a random colony building; the blast size grows with the faction's tech level.
 		public static bool Shell(Problem p)
 		{
 			Map map = p.map;
@@ -124,10 +124,11 @@ namespace SettlementThreats
 			if (target == null) { ThreatsComponent.Log($"shelling by {p.faction?.Name} skipped: no colony building on {map}"); return false; }
 			TechLevel tech = p.faction.def.techLevel;
 			var b = (Bombardment)GenSpawn.Spawn(ThingDefOf.Bombardment, target.Position, map);
+			Shelling.Prepare(b);
 			if (Imperial(p.faction))
 			{
 				// The Empire's orbital salvo, as in the CallOrbitalSalvo permit.
-				b.impactAreaRadius = 7.9f; b.explosionRadiusRange = new FloatRange(5.9f, 5.9f); b.explosionCount = 6; b.bombIntervalTicks = 60;
+				b.impactAreaRadius = 7.9f; b.explosionRadiusRange = new FloatRange(5.9f, 5.9f);
 				b.randomFireRadius = 1;
 				b.warmupTicks = 120;
 				SoundDefOf.OrbitalStrike_Ordered.PlayOneShotOnCamera();
@@ -136,15 +137,15 @@ namespace SettlementThreats
 			}
 			if (tech <= TechLevel.Medieval)
 			{
-				b.impactAreaRadius = 10f; b.explosionRadiusRange = new FloatRange(1.5f, 2.5f); b.explosionCount = 4; b.bombIntervalTicks = 90;
+				b.impactAreaRadius = 10f; b.explosionRadiusRange = new FloatRange(1.5f, 2.5f);
 			}
 			else if (tech == TechLevel.Industrial)
 			{
-				b.impactAreaRadius = 12f; b.explosionRadiusRange = new FloatRange(2.5f, 3.5f); b.explosionCount = 8; b.bombIntervalTicks = 45;
+				b.impactAreaRadius = 12f; b.explosionRadiusRange = new FloatRange(2.5f, 3.5f);
 			}
 			else
 			{
-				b.impactAreaRadius = 14f; b.explosionRadiusRange = new FloatRange(3.5f, 5f); b.explosionCount = 12; b.bombIntervalTicks = 30;
+				b.impactAreaRadius = 14f; b.explosionRadiusRange = new FloatRange(3.5f, 5f);
 			}
 			b.randomFireRadius = 1;
 			b.warmupTicks = 600;
