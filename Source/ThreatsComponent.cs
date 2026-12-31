@@ -388,6 +388,7 @@ namespace SettlementThreats
 		public static LetterDef ST_VariantChoice;
 		public static ThingDef ST_ContrabandCrate;
 		public static ThingDef ST_FireBarrage;
+		public static ThingDef ST_Tremor;
 		public static GameConditionDef ST_HostileBeacon;
 		public static ThingDef ST_ProblemBattery;
 		public static ThingDef ST_ProblemBeacon;

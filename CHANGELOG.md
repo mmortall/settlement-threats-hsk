@@ -1,5 +1,21 @@
 # Changelog / Список изменений
 
+## 0.4.4-hsk — English
+
+Changes since 0.4.3-hsk (2026-12-31). A shell that hits a mountain starts a real earthquake.
+
+### Changed
+- A shell landing on overhead mountain starts an earthquake of magnitude 1–4 that lasts 5–20 in-game minutes. While it lasts, buildings under a roof across the whole base take damage and weak ones may break, wiring may catch fire in one or two places, and people under a roof may get scratches and bruises. A letter reports the magnitude at the end.
+- A second shell during an earthquake prolongs it (20 minutes at most) and keeps the higher magnitude; it does not start another one.
+
+## 0.4.4-hsk — Русский
+
+Изменения с 0.4.3-hsk (31 декабря 2026). Снаряд, попавший в гору, вызывает настоящее землетрясение.
+
+### Изменено
+- Снаряд, упавший на толщу горы, вызывает землетрясение силой 1–4 балла на 5–20 игровых минут. Пока оно идёт, постройки под крышей по всей базе получают урон, слабые могут сломаться, проводка может загореться в одном-двух местах, люди под крышей могут получить царапины и ушибы. В конце приходит письмо с силой толчков.
+- Второй снаряд во время землетрясения продлевает его (не дольше 20 минут) и оставляет большую силу, а не запускает ещё одно.
+
 ## 0.4.3-hsk — English
 
 Changes since 0.4.2-hsk (2026-12-31). Shelling no longer levels a base.

@@ -65,6 +65,18 @@
 		<altitudeLayer>MetaOverlays</altitudeLayer>
 	</ThingDef>
 
+	<ThingDef>
+		<defName>ST_Tremor</defName>
+		<label>earthquake</label>
+		<thingClass>SettlementThreats.Tremor</thingClass>
+		<category>Ethereal</category>
+		<tickerType>Normal</tickerType>
+		<useHitPoints>false</useHitPoints>
+		<drawerType>None</drawerType>
+		<selectable>false</selectable>
+		<altitudeLayer>MetaOverlays</altitudeLayer>
+	</ThingDef>
+
 	<GameConditionDef>
 		<defName>ST_HostileBeacon</defName>
 		<conditionClass>GameCondition</conditionClass>

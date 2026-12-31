@@ -11,7 +11,7 @@ namespace SettlementThreats
 {
 	// What a shell of this mod's shelling does on impact. The vanilla Bombardment ignores overhead mountain, and Combat Extended
 	// hardcodes 546 damage per explosion, so one shelling could level a base dug into a mountain. Here a shell does a third of
-	// that, and a shell that lands on overhead mountain does not explode inside: it shakes the base like an earthquake.
+	// that, and a shell that lands on overhead mountain does not explode inside: it starts an earthquake (Tremor).
 	// Bombardments of the game and of other mods are left alone.
 	public static class Shelling
 	{
@@ -19,10 +19,8 @@ namespace SettlementThreats
 		private const int CeDamage = 546;
 		private const float CePenetration = 180f;
 		private const int JoltBuildings = 4;
-		private const int RumbleGapTicks = 2500;
 		private static readonly IntRange JoltDamage = new IntRange(8, 16);
 		private static readonly IntRange RubbleDamage = new IntRange(2, 5);
-		private static int lastRumbleTick = -99999;
 
 		// Marks the bombardment as ours and sets its shells. A shell falls for 60 ticks and the strike ends after interval x count,
 		// so a shorter interval would lose the last shell in the air.
@@ -64,13 +62,7 @@ namespace SettlementThreats
 
 		private static void Quake(IntVec3 cell, Map map, float radius)
 		{
-			if (map == Find.CurrentMap)
-			{
-				Find.CameraDriver.shaker.DoShake(0.04f * radius, 50);
-				int now = Find.TickManager.TicksGame;
-				SoundDef rumble = DefDatabase<SoundDef>.GetNamedSilentFail("EqEvent"); // the HSK earthquake
-				if (rumble != null && Math.Abs(now - lastRumbleTick) > RumbleGapTicks) { lastRumbleTick = now; rumble.PlayOneShotOnCamera(); }
-			}
+			Tremor.Start(map, cell);
 			SoundDefOf.Roof_Collapse.PlayOneShot(new TargetInfo(cell, map));
 
 			List<IntVec3> cells = GenRadial.RadialCellsAround(cell, radius + 3f, true).Where(c => UnderMountain(c, map)).ToList();
@@ -80,7 +72,7 @@ namespace SettlementThreats
 				if (Rand.Chance(0.3f)) { FilthMaker.TryMakeFilth(c, map, ThingDefOf.Filth_RubbleRock); }
 			}
 
-			// Cracks only: never enough to destroy anything.
+			// At the impact point: cracks, never enough to destroy anything. The earthquake does the real damage.
 			List<Building> jolted = cells.SelectMany(c => c.GetThingList(map)).OfType<Building>().Distinct()
 				.Where(x => x.Faction == Faction.OfPlayer && x.def.useHitPoints && x.HitPoints > JoltDamage.max * 3).InRandomOrder().Take(JoltBuildings).ToList();
 			foreach (Building x in jolted)

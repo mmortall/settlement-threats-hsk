@@ -20,7 +20,7 @@
 
 ### 2. Problem Settlements
 Refusing a demand turns the settlement into an active problem for **30 days** (or until neutralized / paid off later at **1.5×** tribute):
-- **Siege Battery:** one or two shells near a random colony building every ~3 days (blast size scales with faction tech level). Under overhead mountain a shell shakes the base like an earthquake instead of exploding. Places an unclaimable 2×2 Siege Battery (900 HP) near the settlement center — destroying it ends the threat.
+- **Siege Battery:** one or two shells near a random colony building every ~3 days (blast size scales with faction tech level). Under overhead mountain a shell does not explode: it starts an earthquake (magnitude 1–4, 5–20 in-game minutes) that damages roofed buildings, may start small wiring fires and hurt people. Places an unclaimable 2×2 Siege Battery (900 HP) near the settlement center — destroying it ends the threat.
 - **Psychic Beacon:** permanent map condition and −8 mood penalty on your colony. Places an unclaimable 2×2 Hostile Psychic Beacon (600 HP) near the settlement center — destroying it ends the threat.
 - **Raider Lair:** launches a raid from that faction every ~6 days.
 - **Cannibal Raid:** a single high-intensity raid (**2.5×** points) with custom AI (`LordJob_CannibalRaid`) that never flees; raiders carry downed colonists off the map (capped at half the present colonists) and hold captives at their settlement for **5 days** before eating them. Reaching the settlement before then lets you rescue them.
